@@ -4,8 +4,8 @@ description: >-
   Organizer arranges objects using their top-down outlines so concave shapes can interlock.
   Its Fill operation adds copies of plate objects until no more fit.
   The plugin saves the arrangement as a new project and opens it in OrcaSlicer.
-  Its footprint calculation does not account for brims, supports, skirts, or travel moves.
-  Users should inspect the sliced result before printing.
+  It can reserve prime-tower space and keep parts apart for print-by-object clearance.
+  The calculation still excludes part brims, supports, skirts, and travel moves.
 repository: https://github.com/bloodf/orca_organizer
 categories:
   - modeling-and-textures
@@ -21,6 +21,6 @@ compatibility:
   requires_custom_build: false
 evidence:
   - label: README
-    url: https://github.com/bloodf/orca_organizer/blob/51348c6067f6c81e05a8060f238929ba0ca66a1c/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-20"
+    url: https://github.com/bloodf/orca_organizer/blob/9c8d5c7bbed68f50d816626eb0a77f24d6e27da6/README.md
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

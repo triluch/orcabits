@@ -1,0 +1,27 @@
+name: AnyStl
+summary: Searches online 3D model libraries from a tab inside OrcaSlicer.
+description: >-
+  AnyStl brings model search into OrcaSlicer without requiring the desktop app.
+  The tab presents matches from supported printing and CAD libraries.
+  It can search on its own or use a configured local AnyStl server.
+  Which results are available depends on the selected search sources.
+repository: https://github.com/KaNEX-01/AnyStl
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream documents the native tab and provides a standalone Python plugin file.
+installation:
+  method: python
+  url: https://github.com/KaNEX-01/AnyStl/blob/HEAD/orcaslicer/anystl.py
+  notes: Download anystl.py and install it through OrcaSlicer's local plugin installer.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.1 or newer.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README and native plugin description
+    url: https://github.com/KaNEX-01/AnyStl/blob/4f6f3772e2976e134b50a3a9eeb9bea9e49dfd88/README.md
+  - label: Plugin file and manifest
+    url: https://github.com/KaNEX-01/AnyStl/blob/4f6f3772e2976e134b50a3a9eeb9bea9e49dfd88/orcaslicer/anystl.py
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

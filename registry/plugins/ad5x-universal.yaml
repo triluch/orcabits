@@ -1,0 +1,29 @@
+name: AD5X Universal
+summary: Sends jobs to multiple Flashforge AD5X printers from one OrcaSlicer profile.
+description: >-
+  The printer agent lists configured AD5X printers by name in OrcaSlicer's print dialog.
+  Choose a printer and map the project's filaments to its four IFS slots before sending the job.
+  The Brasa tab shows printer progress, temperatures, and the loaded slots.
+  The plugin supports stock firmware and Brasa OS; camera and manual controls stay in the printer interface.
+repository: https://github.com/dmonteirosouza/ad5x-universal
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+status: available
+status_note: Upstream documents the printer-agent workflow and reports testing on OrcaSlicer 2.5.3 for macOS.
+installation:
+  method: source
+  url: https://github.com/dmonteirosouza/ad5x-universal/blob/HEAD/README.en.md#install-on-a-mac
+  notes: Copy ad5x_universal.py and brasa.html into the plugin directory and follow the printer-agent setup.
+compatibility:
+  orca_slicer: OrcaSlicer with Python printer-agent support; upstream tested 2.5.3.
+  platforms:
+    - macos
+  requires_custom_build: false
+evidence:
+  - label: README, installation, and firmware support
+    url: https://github.com/dmonteirosouza/ad5x-universal/blob/ac43af6e41f2726ad07df848021e72877a80f9cc/README.en.md
+  - label: Printer-agent source
+    url: https://github.com/dmonteirosouza/ad5x-universal/blob/ac43af6e41f2726ad07df848021e72877a80f9cc/ad5x_universal.py
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

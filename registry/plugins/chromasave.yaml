@@ -7,12 +7,12 @@ description: >-
   has a visual configuration panel for purge and hotend settings.
   The author reports physical validation on Klipper with SmartPurge.
   Bambu AMS support remains beta, and dynamic pre-cut retraction on Bambu is experimental.
-  The Creality SPARKX i7 workflow uses native G-code instead of a custom Klipper macro and is also in beta.
+  Creality support is also in beta, including the SPARKX i7, K2 series, Hi, and K1 series with CFS-C.
 repository: https://github.com/deathstroke-co/ChromaSave
 categories:
   - toolpaths-and-gcode
 status: experimental
-status_note: The author reports physical verification on Klipper and labels the Creality SPARKX i7 and Bambu integrations beta.
+status_note: The author reports physical verification on Klipper and labels the Creality and Bambu integrations beta.
 installation:
   method: wheel
   url: https://github.com/deathstroke-co/ChromaSave/blob/HEAD/README.md
@@ -26,6 +26,6 @@ evidence:
   - label: README
     url: https://github.com/deathstroke-co/ChromaSave/blob/1625b8974e44b1434a8fb002a99bb5726bfe6e93/README.md
   - label: Creality support and maturity by printer
-    url: https://github.com/deathstroke-co/ChromaSave/releases/tag/v1.1.1
-updated_at: "2026-11-25"
-reviewed_at: "2026-11-25"
+    url: https://github.com/deathstroke-co/ChromaSave/releases/tag/v1.2.1
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

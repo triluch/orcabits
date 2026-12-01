@@ -1,0 +1,27 @@
+name: Replix Check
+summary: Checks print settings and shows volumetric flow bottlenecks without changing the project.
+description: >-
+  The preflight panel checks conditions such as abrasive filament on brass, layer height, and pressure advance.
+  After slicing, it charts volumetric flow by layer and compares peaks with the filament profile limit.
+  An optional comparison accepts print telemetry from a CSV.
+  The plugin can export a PDF report and runs without a cloud connection.
+repository: https://github.com/benjamedinam/replix-check
+categories:
+  - analysis-and-costing
+status: available
+status_note: Upstream publishes a Python plugin and documents its read-only checks and Orca Cloud listing.
+installation:
+  method: python
+  url: https://github.com/benjamedinam/replix-check/releases/tag/v0.1.0
+  notes: Install replix_check_any.py from the release or subscribe through Orca Cloud.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.1 or newer with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README and diagnostic workflow
+    url: https://github.com/benjamedinam/replix-check/blob/3d6732882afb81cd5b736f6aa7c434d96c6b72cf/README.md
+  - label: Release with installable plugin
+    url: https://github.com/benjamedinam/replix-check/releases/tag/v0.1.0
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

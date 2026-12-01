@@ -1,4 +1,4 @@
-updated_at: "2026-11-27"
+updated_at: "2026-12-01"
 exclusions:
   - repository: https://github.com/zaosoula/orcaslicer-plugin-spoolman
     scope: repository
@@ -168,8 +168,8 @@ exclusions:
     note: Upstream says the plugin is not released and pairing is disabled in current Khayt app releases.
     evidence:
       - label: README availability notice
-        url: https://github.com/KhaytApp/khayt-orca/blob/4167663d0dccf19092df8b141a8b1230c421cb53/README.md
-    reviewed_at: "2026-11-22"
+        url: https://github.com/KhaytApp/khayt-orca/blob/4f16a243b6e43a1a9d39f40d55e60f1756b0436e/README.md
+    reviewed_at: "2026-12-01"
   - repository: https://github.com/jglerner/OrcaSlicer_Plugin_Lab
     scope: repository
     reason: duplicate
@@ -296,3 +296,27 @@ exclusions:
       - label: README and standalone workflow
         url: https://github.com/machinaexmente/orcaslicer-pluginator/blob/2128bcc3dea77e8e0f6d2ee901083e83293a62bc/README.md
     reviewed_at: "2026-11-27"
+  - repository: https://github.com/gccammelli/pandy-slicer-plugin
+    scope: repository
+    reason: out-of-scope
+    note: Installs in the Android app Pandy and embeds the OrcaSlicer engine there.
+    evidence:
+      - label: README and Pandy installation
+        url: https://github.com/gccammelli/pandy-slicer-plugin/blob/e64021aabd6c3c34ffb7643c5c063a910369c6f6/README.md
+    reviewed_at: "2026-12-01"
+  - repository: https://github.com/itsJaCaL/CrealityBridge
+    scope: repository
+    reason: out-of-scope
+    note: A background service on the printer host bridges Moonraker to Creality Cloud; it does not install into OrcaSlicer.
+    evidence:
+      - label: README and service installation
+        url: https://github.com/itsJaCaL/CrealityBridge/blob/5fbf06fb927be29ee3dee050fea0f8b7a0874b6a/README.md
+    reviewed_at: "2026-12-01"
+  - repository: https://github.com/cheeky-bastard/OrcaSlicer-Nonplanar
+    scope: repository
+    reason: out-of-scope
+    note: Nonplanar slicing is built into this OrcaSlicer fork rather than supplied as a separate plugin.
+    evidence:
+      - label: README and fork features
+        url: https://github.com/cheeky-bastard/OrcaSlicer-Nonplanar/blob/9723f7aa10d66d256276766e54002b0ba04074c3/README.md
+    reviewed_at: "2026-12-01"

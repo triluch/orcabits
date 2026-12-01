@@ -1,0 +1,29 @@
+name: Colour Split (0xpraet0rian)
+summary: Separates painted colors into printable parts that can be assembled after printing.
+description: >-
+  Load a painted model from the current OrcaSlicer plate and select colors or regions to separate.
+  The plugin caps the cut surfaces so the resulting parts can be printed separately.
+  Add pegs and sockets, or use plane cuts to fit large models on a smaller bed.
+  Auto-orient can place each part on a flat face before sending it back to OrcaSlicer.
+repository: https://github.com/0xpraet0rian/orca-colorsplitter
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream provides a local plugin and reports testing it on OrcaSlicer 2.5.2 on Windows 11.
+installation:
+  method: python
+  url: https://github.com/0xpraet0rian/orca-colorsplitter#install
+  notes: Install plugin/colour_split_win_x86_64.py through Plugins, then restart OrcaSlicer.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.x with Python plugins.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: Windows x64 only; direct plate handoff uses a Windows-specific API.
+evidence:
+  - label: README, installation, and limitations
+    url: https://github.com/0xpraet0rian/orca-colorsplitter/blob/3c1e46a94c887d12a9c927df40ab9e7aad85da4c/README.md
+  - label: Installable plugin
+    url: https://github.com/0xpraet0rian/orca-colorsplitter/blob/3c1e46a94c887d12a9c927df40ab9e7aad85da4c/plugin/colour_split_win_x86_64.py
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

@@ -4,6 +4,7 @@ description: >-
   OrcaSlicer's Print action sends the sliced file through a local bridge to Elegoo Cloud.
   By default, the job starts after upload, but you can turn that off in the plugin.
   The dashboard shows progress, temperatures, the camera, and Canvas filament slots, and can pause or stop a job.
+  OrcaSlicer's filament sync can import the Canvas slot materials and colors.
   Sign in through Elegoo's own page; the plugin stores the session using Windows' encryption.
 repository: https://github.com/0xpraet0rian/orca-elegoo-cc2-cloud
 categories:
@@ -22,8 +23,8 @@ compatibility:
   notes: Targets the Centauri Carbon 2, not the first-generation Centauri Carbon.
 evidence:
   - label: README, installation, and cloud workflow
-    url: https://github.com/0xpraet0rian/orca-elegoo-cc2-cloud/blob/47a9bee83b1cc5d89f6652f1bb0a32d3c15a2034/README.md
+    url: https://github.com/0xpraet0rian/orca-elegoo-cc2-cloud/blob/47b5d7f38da01e027d9c6e66772bfc730c7d458d/README.md
   - label: Installable plugin
-    url: https://github.com/0xpraet0rian/orca-elegoo-cc2-cloud/blob/47a9bee83b1cc5d89f6652f1bb0a32d3c15a2034/plugin/elegoo_cc2_cloud_win_x86_64.py
-updated_at: "2026-11-27"
-reviewed_at: "2026-11-27"
+    url: https://github.com/0xpraet0rian/orca-elegoo-cc2-cloud/blob/47b5d7f38da01e027d9c6e66772bfc730c7d458d/plugin/elegoo_cc2_cloud_win_x86_64.py
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

@@ -1,0 +1,28 @@
+name: VOSTOK Fast Tool Swaps
+summary: Rewrites tool changes for the K3D VOSTOK IDEX printer to overlap purging and printing.
+description: >-
+  While one nozzle prints, the other can clean itself on a brush rather than using a purge tower.
+  The plugin lowers the idle head's temperature and schedules reheating before it needs to purge.
+  It processes only the portion of the G-code after the marker configured in the printer profile.
+  The workflow requires a custom Klipper branch that controls the two heads independently.
+repository: https://github.com/dmitry-sorkin/fast_tool_swaps_plugin
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream provides a beta wheel and documents the required printer firmware and profile setup.
+installation:
+  method: wheel
+  url: https://github.com/dmitry-sorkin/fast_tool_swaps_plugin/releases/tag/v1.1.0b1
+  notes: Install the vostok_fast_tool_swaps wheel and add VOSTOK Fast Tool Swaps to the slicing pipeline.
+compatibility:
+  orca_slicer: A build with wheel installation and slicing pipeline plugins.
+  platforms: []
+  requires_custom_build: false
+  notes: The custom firmware requirement applies to the printer, not the slicer.
+evidence:
+  - label: README and printer requirements
+    url: https://github.com/dmitry-sorkin/fast_tool_swaps_plugin/blob/bf26be8af04141428a465c36d4690389e1a538c5/README.md
+  - label: Beta wheel and profile setup
+    url: https://github.com/dmitry-sorkin/fast_tool_swaps_plugin/releases/tag/v1.1.0b1
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

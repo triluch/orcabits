@@ -4,9 +4,8 @@ description: >-
   The monitor can open in Device or in a separate FlashForge tab. It shows job
   progress, temperatures, a 30-minute chart, and an optional camera stream. It can browse
   printer files and previews and keeps print history across OrcaSlicer restarts.
-  Pause, resume, and cancel controls are available, but the plugin does not
-  upload files or start prints. It can open the printer's web interface in your
-  browser without closing the monitor.
+  It can pause, resume, or cancel the current job and start a stored file while the printer is idle.
+  An authenticated Adventurer 5M can also receive prepared files without starting a print.
 repository: https://github.com/UshMask/flashforge-device-tab
 categories:
   - printer-connectivity
@@ -24,8 +23,10 @@ compatibility:
   notes: Windows x64 is the documented supported platform.
 evidence:
   - label: README
-    url: https://github.com/UshMask/flashforge-device-tab/blob/main/README.md
+    url: https://github.com/UshMask/flashforge-device-tab/blob/f2ccd8dc78f53f938d598721e6ca6f586833bd39/README.md
   - label: Release with optional FlashForge tab
     url: https://github.com/UshMask/flashforge-device-tab/releases/tag/v1.12.0
-updated_at: "2026-11-25"
-reviewed_at: "2026-11-25"
+  - label: Release with independent printer polling
+    url: https://github.com/UshMask/flashforge-device-tab/releases/tag/v1.14.5
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

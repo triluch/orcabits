@@ -1,0 +1,31 @@
+name: Calibration Order
+summary: Guides each of OrcaSlicer's five filament calibrations and applies the measured results to the active preset.
+description: >-
+  The calibration tab walks through OrcaSlicer's built-in tests in order.
+  It shows the menu action, inputs, and instructions for reading each result.
+  You can apply the measured value to the edited filament preset from the tab.
+  Save the preset in OrcaSlicer to retain the change.
+repository: https://github.com/minimal3dp/orcaslicer-calibration-order
+categories:
+  - profiles-and-calibration
+status: available
+status_note: The author documents Plugin Hub and manual installation and reports testing on OrcaSlicer 2.5.3 for macOS.
+installation:
+  method: python
+  url: https://github.com/minimal3dp/orcaslicer-calibration-order#install
+  notes: Subscribe through the Plugin Hub or use the documented plugin folder for calibration_order_any.py.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.2 or newer.
+  platforms:
+    - macos
+    - windows
+    - linux
+  requires_custom_build: false
+  notes: Upstream lists install paths for all three operating systems; its reported test was on macOS.
+evidence:
+  - label: README, workflow, and test scope
+    url: https://github.com/minimal3dp/orcaslicer-calibration-order/blob/ea8582d238cee45e7119fac6b9cf950585b670f8/README.md
+  - label: Installable plugin
+    url: https://github.com/minimal3dp/orcaslicer-calibration-order/blob/ea8582d238cee45e7119fac6b9cf950585b670f8/calibration_order_any.py
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

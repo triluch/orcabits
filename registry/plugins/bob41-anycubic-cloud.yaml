@@ -1,4 +1,4 @@
-name: Anycubic Cloud (Bob-41)
+name: Anycubic Cloud (mister-dhruv)
 summary: Monitors and controls Anycubic FDM printers through the global Anycubic Cloud.
 description: >-
   The Anycubic Cloud tab shows temperatures, progress, and camera feeds for printers on the account.
@@ -6,7 +6,7 @@ description: >-
   Pause, resume, stop, and starting a watched file require confirmation.
   A global Anycubic account and an online FDM printer are required; the printer cannot be in LAN-only mode.
   The dashboard displays temperatures but does not set them remotely.
-repository: https://github.com/Bob-41/anycubic-plugin
+repository: https://github.com/mister-dhruv/anycubic-plugin
 categories:
   - printer-connectivity
   - monitoring-and-print-farms
@@ -14,7 +14,7 @@ status: available
 status_note: The author provides an installable Python file and documents monitoring, upload, and printer-control workflows.
 installation:
   method: python
-  url: https://github.com/Bob-41/anycubic-plugin/releases/latest
+  url: https://github.com/mister-dhruv/anycubic-plugin/releases/latest
   notes: Install anycubic_cloud_any.py locally or subscribe through Orca Cloud. Setup requires an Anycubic Slicer Next session token.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.0 or later with Python plugin support.
@@ -26,8 +26,8 @@ compatibility:
   notes: The author lists these platforms. Camera support depends on the printer firmware and streaming provider.
 evidence:
   - label: README and requirements
-    url: https://github.com/Bob-41/anycubic-plugin/blob/032cc5c8a1fb42cf0d137bd40e7452aef52c3731/README.md
+    url: https://github.com/mister-dhruv/anycubic-plugin/blob/a7e2641b68f39b30403147d77c10cb3391c8f9d7/README.md
   - label: Installable Python release
-    url: https://github.com/Bob-41/anycubic-plugin/releases/tag/v1.0.0
-updated_at: "2026-11-25"
-reviewed_at: "2026-11-25"
+    url: https://github.com/mister-dhruv/anycubic-plugin/releases/tag/v1.0.0
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

@@ -4,6 +4,7 @@ description: >-
   The panel shows U1 toolheads, ACE spool colors, remaining weight, humidity, and drying status.
   It can edit spool records, check which nozzles are mounted, and display the printer camera.
   The plugin presents multiACE's preflight plan when exporting so you can review spool and tool assignments.
+  With multiACE 1.97, the panel can display locked spools and warn when the chosen spool's subtype differs from the profile.
   It can schedule longer drying runs by starting successive cycles while OrcaSlicer stays open.
   It is a front end for multiACE and needs that software installed on the printer.
 repository: https://github.com/Dragg30000/multiace-bridge
@@ -11,7 +12,7 @@ categories:
   - printer-connectivity
   - filament-and-spool-management
 status: available
-status_note: The author publishes an installable file and reports testing with multiACE 1.27b and multiACE+ 1.90 and 1.91.
+status_note: Upstream publishes an installable file and reports testing with multiACE 1.27b and several multiACE+ versions through the 1.97 prerelease.
 installation:
   method: python
   url: https://github.com/Dragg30000/multiace-bridge/releases/latest
@@ -25,6 +26,6 @@ evidence:
   - label: README and multiACE requirements
     url: https://github.com/Dragg30000/multiace-bridge/blob/60a60ef2707b1c3507782b4c8fa730e27f2e0f8b/README.md
   - label: Release with native plugin
-    url: https://github.com/Dragg30000/multiace-bridge/releases/tag/v0.46.3
-updated_at: "2026-11-27"
-reviewed_at: "2026-11-27"
+    url: https://github.com/Dragg30000/multiace-bridge/releases/tag/v0.59.1
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

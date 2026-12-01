@@ -7,9 +7,8 @@ description: >-
   It can save multiple sliced plates to a library and divide a production order
   among idle printers. Compatible printers can print only selected quantities
   from labeled plates; the Centauri Carbon 2 prints whole plates.
-  Hardware testing is documented for the Elegoo Centauri Carbon 2 and
-  Snapmaker U1 on Linux; Windows, macOS, broader Moonraker support, and
-  multicolor Centauri jobs are untested.
+  The plugin keeps printer access codes from OrcaSlicer presets in memory
+  and removes any it saved to disk in older versions.
 repository: https://github.com/mlugo-apx/orca-farm-send
 categories:
   - monitoring-and-print-farms
@@ -24,11 +23,11 @@ compatibility:
   platforms:
     - linux
   requires_custom_build: false
-  notes: The author tested on Linux and confirmed loading, live status, and slice capture on OrcaSlicer 2.5.2. Windows and macOS are not tested.
+  notes: Upstream tested the Centauri Carbon 2 and Snapmaker U1 on Linux. First-generation Centauri Carbon support was tested only against a stand-in; Windows, macOS, and multicolor Centauri jobs are untested.
 evidence:
   - label: README and installation
-    url: https://github.com/mlugo-apx/orca-farm-send/blob/cba83857ef9ccbe2ed75f2de548778f2442c5def/README.md
+    url: https://github.com/mlugo-apx/orca-farm-send/blob/e5f4bb168f2c51ebb00405da57c7701a26f3b1fb/README.md
   - label: Release with the plugin file
-    url: https://github.com/mlugo-apx/orca-farm-send/releases/tag/v0.3.21
-updated_at: "2026-11-27"
-reviewed_at: "2026-11-27"
+    url: https://github.com/mlugo-apx/orca-farm-send/releases/tag/v0.5.4
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

@@ -1,12 +1,12 @@
-name: Mange-3MF
-summary: Converts multicolor 3MF projects to the user's Snapmaker U1 profiles while preserving color assignments.
+name: Munch-3MF
+summary: Converts multicolor 3MF projects for the selected printer while preserving the original colors.
 description: >-
   Drop in a 3MF from MakerWorld, PrusaSlicer, or a CAD tool.
   It preserves painted colors, modifiers, layer ranges, and plate names while replacing the source printer and process settings.
-  Review each color's mapping and choose from your own filament presets or the system presets enabled for your U1.
-  You can also add extra filament colors to paint or recolor parts after conversion.
-  The converted file opens as an OrcaSlicer project for your Snapmaker U1.
-repository: https://github.com/Dragg30000/mange-3mf
+  Review each color's mapping and choose from your own filament presets or the system presets enabled for your printer.
+  You can add or merge colors or export a separate project for each plate.
+  The plugin remembers settings for each printer profile.
+repository: https://github.com/Dragg30000/munch-3mf
 categories:
   - profiles-and-calibration
   - workflow-and-integrations
@@ -14,17 +14,17 @@ status: experimental
 status_note: Upstream labels it beta and supplies a local plugin file and a documented conversion workflow.
 installation:
   method: python
-  url: https://github.com/Dragg30000/mange-3mf/releases/latest
-  notes: Install mange_3mf_any.py locally or subscribe through Orca Cloud, then save the active U1 settings in the plugin.
+  url: https://github.com/Dragg30000/munch-3mf/releases/latest
+  notes: Install mange_3mf_any.py locally or subscribe to Munch-3MF through Orca Cloud.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 with Python plugin support.
   platforms: []
   requires_custom_build: false
-  notes: The conversion targets the Snapmaker U1. Resin projects and already-sliced files are not supported.
+  notes: Supports multiple printer families. A Snapmaker U1 needs multiACE for more than four tools in a single project; separate plate files are another option when each plate fits.
 evidence:
   - label: README and setup
-    url: https://github.com/Dragg30000/mange-3mf/blob/6eeec936881a9290117b1b8cf2fb63a251b17d49/README.md
+    url: https://github.com/Dragg30000/munch-3mf/blob/3b2cf18245e7ab4c94fa8cfc7d4541cc730d3a62/README.md
   - label: Release with plugin file
-    url: https://github.com/Dragg30000/mange-3mf/releases/tag/v0.6.1
-updated_at: "2026-11-27"
-reviewed_at: "2026-11-27"
+    url: https://github.com/Dragg30000/munch-3mf/releases/tag/v0.8.3
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

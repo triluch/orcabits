@@ -1,0 +1,29 @@
+name: Kobra X Acceleration
+summary: Applies Kobra X travel and Type 2 prime-tower acceleration during G-code generation.
+description: >-
+  Enable the plugin in a Kobra X process preset's slicing pipeline.
+  It applies separate acceleration settings for travel and Type 2 prime-tower moves.
+  The changes happen during slicing so OrcaSlicer's time estimate reflects them.
+  The plugin requires the release's patched library for the matching Windows x64 OrcaSlicer build.
+repository: https://github.com/qbbyybyby/kobra-x-acceleration
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream provides an installable bundle for one exact host build and documents how to restore the stock library.
+installation:
+  method: python
+  url: https://github.com/qbbyybyby/kobra-x-acceleration/releases/tag/v0.2.0
+  notes: Follow the bundle's patched-library installation, then install kobra_x_acceleration_any.py through Plugins.
+compatibility:
+  orca_slicer: The matching OrcaSlicer 2.5.3 Windows x64 build with the upstream library patch applied.
+  platforms:
+    - windows
+  requires_custom_build: true
+  notes: The installer checks the original and patched library hashes and backs up the stock library.
+evidence:
+  - label: Repository and target platform
+    url: https://github.com/qbbyybyby/kobra-x-acceleration/blob/9024659f21059a71330fe77198c097cf1ed9cb7f/README.md
+  - label: Plugin bundle, installation, and restoration
+    url: https://github.com/qbbyybyby/kobra-x-acceleration/releases/tag/v0.2.0
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"
