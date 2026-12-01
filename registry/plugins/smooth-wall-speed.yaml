@@ -5,17 +5,16 @@ description: >-
   smoothing or configurable gradient limits. It slows faster sections rather
   than speeding up slow overhangs. The plugin provides a tab for simple and
   advanced configuration and synchronizes settings across slicing sessions.
-  The README documents OrcaCloud and local installation and lists Windows,
-  Linux, and macOS as supported platforms.
+  It can also smooth changes to the main part-cooling fan between layers without changing auxiliary fans.
 repository: https://github.com/persano/smooth-z-wall-speed-plugin
 categories:
   - toolpaths-and-gcode
 status: available
 status_note: README documents Plugin Hub and local installation, process configuration, and supported operating systems.
 installation:
-  method: native
+  method: wheel
   url: https://github.com/persano/smooth-z-wall-speed-plugin#installation
-  notes: Install from the OrcaCloud Plugin Hub or use the documented local installation method.
+  notes: Install from the Orca Cloud Plugin Hub or use the documented wheel or ZIP.
 compatibility:
   orca_slicer: OrcaSlicer 2.4+ or 2.5 nightly, as listed by the project.
   platforms:
@@ -27,5 +26,7 @@ compatibility:
 evidence:
   - label: README
     url: https://github.com/persano/smooth-z-wall-speed-plugin/blob/HEAD/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+  - label: Release with optional fan smoothing
+    url: https://github.com/persano/smooth-z-wall-speed-plugin/releases/tag/v1.6.0
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

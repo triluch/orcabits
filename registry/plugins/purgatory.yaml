@@ -1,0 +1,34 @@
+name: Purgatory
+summary: Analyzes multicolor purge waste and helps calibrate flush volumes for individual color changes.
+description: >-
+  Slice a multicolor plate to see purge weight, color changes, costs, and estimated time savings.
+  The calibration tab creates small test prints to find working flush volumes for each selected color pair.
+  Applying the chosen values creates a project copy and leaves the current project and G-code alone.
+  The current calibration method is unreliable on printers that purge into the prime tower instead of a chute.
+repository: https://github.com/danm1989/purgatory-orcaslicer
+categories:
+  - profiles-and-calibration
+  - analysis-and-costing
+status: experimental
+status_note: Upstream labels the plugin a release candidate and documents Plugin Hub installation.
+installation:
+  method: python
+  url: https://github.com/danm1989/purgatory-orcaslicer#install
+  notes: Subscribe through the Plugin Hub and activate Purgatory. The repository also contains a script to build platform-specific Python files.
+compatibility:
+  orca_slicer: OrcaSlicer 2.6 or newer, as documented upstream.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: The author targets all three operating systems on x86-64 and ARM64.
+evidence:
+  - label: README, workflow, and calibration limits
+    url: https://github.com/danm1989/purgatory-orcaslicer/blob/3eb77737ea058abbfa94ebf15512c730ab08f207/README.md
+  - label: Plugin source
+    url: https://github.com/danm1989/purgatory-orcaslicer/blob/3eb77737ea058abbfa94ebf15512c730ab08f207/plugin/purgatory/purgatory_any.py
+  - label: Local build command
+    url: https://github.com/danm1989/purgatory-orcaslicer/blob/3eb77737ea058abbfa94ebf15512c730ab08f207/scripts/build.py
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

@@ -1,0 +1,32 @@
+name: Kobra-Van-Kenorca
+summary: Manages and sends prints to supported Anycubic Kobra printers with Vanilla Klipper and ACE Pro.
+description: >-
+  The Kobra tab connects over Moonraker and shows the ACE Pro slots.
+  Map project filaments to loaded spools, review the assignments, and upload or start the job.
+  The plugin can show Spoolman inventory and identify backup spools for automatic refill.
+  It targets the Kobra S1, S1 Max, 3, and 3 Max; the author has tested only the S1.
+repository: https://github.com/Gwebster-r/Kobra-Van-Kenorca
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+status: experimental
+status_note: The author documents local installation and a test on the Kobra S1, with other supported models unverified.
+installation:
+  method: python
+  url: https://github.com/Gwebster-r/Kobra-Van-Kenorca#installation
+  notes: Install kobra_van_kenorca_plugin.py in the OrcaSlicer plugin directory and follow upstream's setup guide.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or newer with Python plugins.
+  platforms:
+    - linux
+    - macos
+    - windows
+  requires_custom_build: false
+  notes: Requires Vanilla or Tunneled Vanilla Klipper, Moonraker, and ACE Pro drivers and macros. Stock firmware is not supported.
+evidence:
+  - label: README, supported models, and setup
+    url: https://github.com/Gwebster-r/Kobra-Van-Kenorca/blob/5867a135ff57597a58e28cd48e9334e60421f18c/README.md
+  - label: Installable plugin
+    url: https://github.com/Gwebster-r/Kobra-Van-Kenorca/blob/5867a135ff57597a58e28cd48e9334e60421f18c/kobra_van_kenorca_plugin.py
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

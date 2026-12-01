@@ -1,21 +1,21 @@
-name: Orca Spoolman Presets
+name: LaneTag OrcaSync
 summary: Selects matching filament profiles for Moonraker lanes and creates profiles for unmatched Spoolman filaments.
 description: >-
   The plugin reads Moonraker lane data with spool IDs and chooses a profile
   using Spoolman spool and filament metadata rather than material alone.
   Users can define an exact profile override through a Spoolman extra field.
   It can also find unmatched filaments and create presets with temperatures,
-  density, and diameter from Spoolman. Spoolman access is through Moonraker's
-  proxy, and the printer must publish lane_data with spool IDs.
-repository: https://github.com/DIEHARDave/orca_spoolman_presets
+  density, and diameter from Spoolman. It can write filament IDs back to
+  Spoolman so native OrcaSlicer sync can pick an exact profile.
+repository: https://github.com/DIEHARDave/lanetag-orcasync
 categories:
   - filament-and-spool-management
 status: available
 status_note: The README documents installation, slot synchronization, and creation of missing presets.
 installation:
   method: python
-  url: https://github.com/DIEHARDave/orca_spoolman_presets/blob/main/orca_spoolman_presets.py
-  notes: Install the Python file through Plugins, then set the printer's Moonraker URL.
+  url: https://github.com/DIEHARDave/lanetag-orcasync#install
+  notes: Uninstall the old Orca Spoolman Presets plugin if present, then install lanetag_orcasync.py. Set the Moonraker address in the selected printer preset.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 alpha or later with Python plugin support.
   platforms: []
@@ -23,6 +23,8 @@ compatibility:
   notes: Requires Moonraker lane data with spool IDs and a configured Spoolman proxy. The plugin can apply lane colors directly when OrcaSlicer's API supports it; older builds need a separate color-only sync.
 evidence:
   - label: README and installation
-    url: https://github.com/DIEHARDave/orca_spoolman_presets/blob/6f45b96578165cccb762e665ca96fb57781e354d/README.md
-updated_at: "2026-11-27"
-reviewed_at: "2026-11-27"
+    url: https://github.com/DIEHARDave/lanetag-orcasync/blob/8adc660bf5320ba96c80e99d36cd5f81ae90cd84/README.md
+  - label: Renamed plugin file
+    url: https://github.com/DIEHARDave/lanetag-orcasync/blob/8adc660bf5320ba96c80e99d36cd5f81ae90cd84/lanetag_orcasync.py
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

@@ -1,0 +1,29 @@
+name: FF-3MF Converter
+summary: Converts OrcaSlicer projects for Flash Studio through a companion FF-3MF service.
+description: >-
+  Open the FF-3MF tab and select the active OrcaSlicer project or a local 3MF.
+  The plugin can capture unsaved project changes when the slicer exposes them.
+  It sends the project to a running FF-3MF instance for conversion to the chosen FlashForge printer profile.
+  The converted project is written to the plugin's data folder for opening in Flash Studio.
+repository: https://github.com/GhsVilela/FF-3MF-Converter
+categories:
+  - profiles-and-calibration
+  - workflow-and-integrations
+status: available
+status_note: Upstream publishes a native plugin and documents connecting it to the converter and opening the result.
+installation:
+  method: python
+  url: https://github.com/GhsVilela/FF-3MF-Converter/releases/tag/v0.5.1
+  notes: Install ff3mf_orca_0_5_1.py through Plugins and configure a running FF-3MF instance.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or newer.
+  platforms: []
+  requires_custom_build: false
+  notes: The conversion runs in the companion service, which may be on the same machine or on another host.
+evidence:
+  - label: Plugin installation, permissions, and workflow
+    url: https://github.com/GhsVilela/FF-3MF-Converter/blob/0b2940c57b26bf2e1bcc4e8078d5fb81c7ac9df8/docs/orcaslicer-plugin.md
+  - label: Release with installable plugin
+    url: https://github.com/GhsVilela/FF-3MF-Converter/releases/tag/v0.5.1
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

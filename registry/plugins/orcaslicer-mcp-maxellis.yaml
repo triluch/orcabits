@@ -10,7 +10,7 @@ categories:
   - ai-and-automation
   - workflow-and-integrations
 status: available
-status_note: The author publishes a native Python plugin and documents the companion server setup for stock OrcaSlicer.
+status_note: Upstream placed the project in maintenance mode for OrcaSlicer 2.5 and plans to archive it after 2.6 ships with built-in MCP.
 installation:
   method: python
   url: https://github.com/MaxEllis/orcaslicer-mcp/releases/latest
@@ -25,8 +25,8 @@ compatibility:
   notes: The author documents the stock plugin workflow on Windows, macOS, and Linux.
 evidence:
   - label: README and stock plugin comparison
-    url: https://github.com/MaxEllis/orcaslicer-mcp/blob/f01cc5af03067675a8f01e98ad72ccc8d9ff3a33/README.md
+    url: https://github.com/MaxEllis/orcaslicer-mcp/blob/35c6a086e1334c0f7b0b408ab4d13249c904d67e/README.md
   - label: Release with plugin and companion bundle
     url: https://github.com/MaxEllis/orcaslicer-mcp/releases/tag/v0.1.29
-updated_at: "2026-11-25"
-reviewed_at: "2026-11-25"
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

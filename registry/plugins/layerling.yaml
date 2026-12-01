@@ -1,0 +1,30 @@
+name: layerling
+summary: Opens the layerling editor inside OrcaSlicer and transfers models between the editor and build plate.
+description: >-
+  The tab opens either the hosted editor or a configured local layerling instance.
+  Send an STL, STEP, or OBJ design from the editor to the active build plate on Linux.
+  An OrcaSlicer panel can also send plate objects back to layerling.
+  Sending the same design again updates its saved file, which can be reloaded in place.
+repository: https://github.com/joaobordignon/orca-layerling
+categories:
+  - modeling-and-textures
+  - workflow-and-integrations
+status: available
+status_note: Upstream publishes a Linux plugin and documents transfer in both directions.
+installation:
+  method: python
+  url: https://github.com/joaobordignon/orca-layerling/releases/tag/v1.0.0
+  notes: Install the released layerling_linux.py file or use the repository's build and install script.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 with Python plugins.
+  platforms:
+    - linux
+  requires_custom_build: false
+  notes: Plate handoff uses Linux D-Bus; 3MF is not accepted for direct plate import.
+evidence:
+  - label: README and platform limits
+    url: https://github.com/joaobordignon/orca-layerling/blob/05e8e83ae6c4a19480caa892ba4873afa5113f3c/README.md
+  - label: Linux plugin release
+    url: https://github.com/joaobordignon/orca-layerling/releases/tag/v1.0.0
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

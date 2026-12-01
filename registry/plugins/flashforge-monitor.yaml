@@ -4,7 +4,7 @@ description: >-
   FlashForge Monitor shows job progress, temperatures, and the active material slots in an OrcaSlicer tab.
   Its dashboard can jog axes, run calibration, and load or unload filament.
   A remote file manager can upload G-code or 3MF files and start stored prints.
-  It connects over the local network and requires LAN-only mode on the printer.
+  It requires LAN-only mode on the printer and rejects public IP addresses.
 repository: https://github.com/heberdiafet/flashforge-monitor
 categories:
   - printer-connectivity
@@ -27,6 +27,6 @@ evidence:
   - label: README and installation
     url: https://github.com/heberdiafet/flashforge-monitor/blob/268c3bae500651815df1675b0ee904b40306a620/README.md
   - label: Packaged plugin
-    url: https://github.com/heberdiafet/flashforge-monitor/releases/tag/v0.10.0
-updated_at: "2026-11-22"
-reviewed_at: "2026-11-22"
+    url: https://github.com/heberdiafet/flashforge-monitor/releases/tag/v0.10.1
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

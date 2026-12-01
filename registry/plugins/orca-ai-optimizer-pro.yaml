@@ -1,0 +1,28 @@
+name: Orca AI Optimizer Pro
+summary: Suggests slicing settings, audits G-code, and estimates print prices from an OrcaSlicer panel.
+description: >-
+  The plugin reads model geometry and the active printer and filament limits to propose slicer changes.
+  It can work offline or use a configured AI provider for refinement and print-photo diagnosis.
+  A post-slice audit highlights flow peaks, short layers, and other G-code patterns.
+  The pricing panel includes labor, machine wear, and marketplace fees and can export quotes.
+repository: https://github.com/hdonin/orca-ai-optimizer-pro
+categories:
+  - ai-and-automation
+  - analysis-and-costing
+status: available
+status_note: Upstream documents Plugin Hub and local installation and provides the single-file plugin in the repository.
+installation:
+  method: python
+  url: https://github.com/hdonin/orca-ai-optimizer-pro/blob/HEAD/readme.md
+  notes: Subscribe through Orca Cloud or install the repository's orca_ai_optimizer_pro_any.py through Plugins.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or newer with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README and installation
+    url: https://github.com/hdonin/orca-ai-optimizer-pro/blob/eb0b2b7be1b26969f703e70184f6c10c55fbfff1/readme.md
+  - label: Installable plugin
+    url: https://github.com/hdonin/orca-ai-optimizer-pro/blob/eb0b2b7be1b26969f703e70184f6c10c55fbfff1/orca_ai_optimizer_pro_any.py
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"

@@ -1,0 +1,27 @@
+name: OrcaBricks
+summary: Turns a multicolor print's prime tower into stackable bricks, plates, and tiles.
+description: >-
+  OrcaBricks uses the prime tower as material for small building pieces while retaining its purging role.
+  The parts it can make depend on tower size, layer height, and flush volumes.
+  Settings let you disable individual piece types.
+  The author notes that the parts may have mixed colors, need cleanup, and vary in fit.
+repository: https://github.com/Xalies/OrcaBricks
+categories:
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream provides a local plugin and documents Plugin Hub installation and slicing.
+installation:
+  method: python
+  url: https://github.com/Xalies/OrcaBricks#install-manually
+  notes: Install OrcaBricks_any.py through Plugins or subscribe through Orca Cloud, then follow the slicing pipeline setup.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.2 with Python plugins, as used in the instructions.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README and printing workflow
+    url: https://github.com/Xalies/OrcaBricks/blob/de650a4de90ed996113a9c5c64d16463229dea85/README.md
+  - label: Installable plugin
+    url: https://github.com/Xalies/OrcaBricks/blob/de650a4de90ed996113a9c5c64d16463229dea85/OrcaBricks_any.py
+updated_at: "2026-12-01"
+reviewed_at: "2026-12-01"
