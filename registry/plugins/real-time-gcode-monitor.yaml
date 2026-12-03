@@ -1,0 +1,29 @@
+name: Real-time G-code Monitor
+summary: Plays sliced toolpaths and can follow the progress of a running Bambu Lab print.
+description: >-
+  The Playback tab times toolpaths using a motion model and the slicer's print-time estimate.
+  The live view follows printer-reported progress and shows temperatures and current state.
+  It can monitor multiple Bambu Lab printers and learn timing from past prints.
+  It is an independently maintained continuation of Real G-code Playback with additional live monitoring and camera features.
+repository: https://github.com/whipstein/real-time-gcode-monitor
+categories:
+  - monitoring-and-print-farms
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream supplies a local plugin and documents both playback and live monitoring.
+installation:
+  method: python
+  url: https://github.com/whipstein/real-time-gcode-monitor#install
+  notes: Install dist/orca_playback.py through Plugins and open Playback. Configure a compatible printer for Live.
+compatibility:
+  orca_slicer: A build with the Python plugin system.
+  platforms: []
+  requires_custom_build: false
+  notes: Live is Bambu Lab only and may need LAN mode. Linux users can open a saved file or use Latest slice instead of automatic Playback capture.
+evidence:
+  - label: README, fork history, and live workflow
+    url: https://github.com/whipstein/real-time-gcode-monitor/blob/c5f345b4b2bf0353217357f3c26119f84a9febb5/README.md
+  - label: Installable plugin file
+    url: https://github.com/whipstein/real-time-gcode-monitor/blob/c5f345b4b2bf0353217357f3c26119f84a9febb5/dist/orca_playback.py
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"

@@ -4,6 +4,7 @@ description: >-
   PlatePilot indexes model files from watched folders, archives, and files added through its interface.
   It previews STL, 3MF, and STEP parts and can arrange selected parts across multiple plates.
   Users can collect parts from several sources in a basket before arranging them together.
+  The library can sort by name, newest first, or recently opened.
   The plugin opens the generated project in OrcaSlicer, with direct project opening documented for Windows only.
   Smart layout groups parts near the center of the bed and balances them across plates.
 repository: https://github.com/GNUGiminot/platepilot-orcaslicer
@@ -28,5 +29,7 @@ evidence:
     url: https://github.com/GNUGiminot/platepilot-orcaslicer/blob/main/README.md
   - label: Wheel release and Smart layout status
     url: https://github.com/GNUGiminot/platepilot-orcaslicer/releases/tag/v0.10.5
-updated_at: "2026-11-25"
-reviewed_at: "2026-11-25"
+  - label: Library sorting and opening history
+    url: https://github.com/GNUGiminot/platepilot-orcaslicer/releases/tag/v0.10.7
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"

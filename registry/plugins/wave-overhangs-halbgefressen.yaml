@@ -1,0 +1,28 @@
+name: Wave Overhangs (halbGefressen)
+summary: Generates wave-shaped overhang paths and modifies nearby infill using OrcaSlicer's slicing pipeline.
+description: >-
+  This port changes infill regions before OrcaSlicer generates fill paths.
+  It then adds wave-shaped extrusion paths and adjusts nearby walls in the exported G-code.
+  Optional settings include corner reinforcement and Hilbert-pattern floor infill.
+  On non-Bambu profiles, inspect the exported G-code to see the completed waves.
+repository: https://github.com/halbGefressen/wave-overhangs-orca-plugin
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: The author supplies a source build and reports a few test prints, without a platform or printer test matrix.
+installation:
+  method: source
+  url: https://github.com/halbGefressen/wave-overhangs-orca-plugin#installation
+  notes: Run scripts/build_wheel.py, install the resulting wheel through Plugins, and select Wave Overhangs in the slicing pipeline.
+compatibility:
+  orca_slicer: Stock OrcaSlicer 2.5 or later with Python slicing pipeline plugins.
+  platforms: []
+  requires_custom_build: false
+  notes: The host installs NumPy and Shapely when loading the wheel.
+evidence:
+  - label: README, source build, and limitations
+    url: https://github.com/halbGefressen/wave-overhangs-orca-plugin/blob/HEAD/README.md
+  - label: Wheel build script
+    url: https://github.com/halbGefressen/wave-overhangs-orca-plugin/blob/HEAD/scripts/build_wheel.py
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"

@@ -2,7 +2,8 @@ name: U1 Control
 summary: Adds a Snapmaker U1 control tab and print setup workflow to OrcaSlicer.
 description: >-
   The plugin adds a printer tab with camera, four toolheads, RFID tags,
-  Spoolman data, file management, and firmware settings. Its print workflow
+  Spoolman data, file management, and firmware settings, and can show its
+  page in OrcaSlicer's Device tab through the printer agent. Its print workflow
   matches project filaments to toolheads and adjusts U1 G-code before sending
   jobs over the local network. When multiACE is active in supported modes,
   the plugin leaves filament routing and G-code to multiACE. On supported
@@ -26,7 +27,7 @@ compatibility:
   notes: Platform support is not specified.
 evidence:
   - label: README
-    url: https://github.com/bloodf/u1control/blob/main/README.md
+    url: https://github.com/bloodf/u1control/blob/327d7194e9b02e0f446ca0ee6a814afdce05fcc1/README.md
   - label: Orca Cloud listing
     url: https://cloud.orcaslicer.com/p/55b8c347d443
   - label: Releases
@@ -37,5 +38,5 @@ evidence:
     url: https://github.com/bloodf/u1control/releases/tag/v0.20.0
   - label: Release with multi-toolhead loading and unloading
     url: https://github.com/bloodf/u1control/releases/tag/v0.21.0
-updated_at: "2026-11-27"
-reviewed_at: "2026-11-27"
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"

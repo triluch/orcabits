@@ -1,4 +1,4 @@
-updated_at: "2026-12-01"
+updated_at: "2026-12-04"
 exclusions:
   - repository: https://github.com/zaosoula/orcaslicer-plugin-spoolman
     scope: repository
@@ -162,14 +162,6 @@ exclusions:
       - label: Fork release artifacts
         url: https://github.com/J0eB0l/Orca-AFC-Plugin/releases/tag/v2.5.0%2Bafc1
     reviewed_at: "2026-11-20"
-  - repository: https://github.com/KhaytApp/khayt-orca
-    scope: repository
-    reason: not-installable
-    note: Upstream says the plugin is not released and pairing is disabled in current Khayt app releases.
-    evidence:
-      - label: README availability notice
-        url: https://github.com/KhaytApp/khayt-orca/blob/4f16a243b6e43a1a9d39f40d55e60f1756b0436e/README.md
-    reviewed_at: "2026-12-01"
   - repository: https://github.com/jglerner/OrcaSlicer_Plugin_Lab
     scope: repository
     reason: duplicate
@@ -320,3 +312,51 @@ exclusions:
       - label: README and fork features
         url: https://github.com/cheeky-bastard/OrcaSlicer-Nonplanar/blob/9723f7aa10d66d256276766e54002b0ba04074c3/README.md
     reviewed_at: "2026-12-01"
+  - repository: https://github.com/hgschmie/ToyboxAlphaOne-OrcaSlicer
+    scope: repository
+    reason: out-of-scope
+    note: Printer presets for slicing and uploading through Toybox Creator Space; no OrcaSlicer plugin is installed.
+    evidence:
+      - label: README and workflow
+        url: https://github.com/hgschmie/ToyboxAlphaOne-OrcaSlicer/blob/60102efb886f90e7341675972fa85cbad82def53/README.md
+    reviewed_at: "2026-12-04"
+  - repository: https://github.com/fralapo/kobra-x-mcp
+    scope: repository
+    reason: out-of-scope
+    note: Standalone MCP server for Anycubic Kobra X; its README distinguishes it from the separately installed Kobra Control plugin.
+    evidence:
+      - label: README and installation
+        url: https://github.com/fralapo/kobra-x-mcp/blob/f750ad7babd57488a4154a5780cf73a43a718cd8/README.md
+    reviewed_at: "2026-12-04"
+  - repository: https://github.com/faab007nl/ElegooWeb
+    scope: repository
+    reason: out-of-scope
+    note: Standalone printer service with a Spoolman-compatible API consumed by the separately installed Spooler plugin.
+    evidence:
+      - label: README and OrcaSlicer integration
+        url: https://github.com/faab007nl/ElegooWeb/blob/61cd4517ad1b95898bf40f00e882886f99fc51cf/README.md
+    reviewed_at: "2026-12-04"
+  - repository: https://github.com/jakubd73/OrcaSlicerPatcher
+    scope: repository
+    reason: out-of-scope
+    note: Standalone patcher changes the slicer's upload timeout in its Windows library; no plugin is installed.
+    evidence:
+      - label: README and patcher workflow
+        url: https://github.com/jakubd73/OrcaSlicerPatcher/blob/a6feaefcae54fb08c3cdc93ab40df0f8a5121964/README.md
+    reviewed_at: "2026-12-04"
+  - repository: https://github.com/BaIanced/OrcaStudio-Android
+    scope: repository
+    reason: out-of-scope
+    note: Standalone Android slicer with an embedded OrcaSlicer engine and plugin runtime, not a plugin for the desktop slicer.
+    evidence:
+      - label: README and Android installation
+        url: https://github.com/BaIanced/OrcaStudio-Android/blob/92da59ebec749167c07c7058a4b0b29892d5edcd/README.md
+    reviewed_at: "2026-12-04"
+  - repository: https://github.com/sqa2022/orcaslicer-retraction-check
+    scope: repository
+    reason: out-of-scope
+    note: Test projects and a command-line slicing comparison; no plugin is installed.
+    evidence:
+      - label: README and test procedure
+        url: https://github.com/sqa2022/orcaslicer-retraction-check/blob/3758b6383f52814b3e20dd49f625370a30bb6235/README.md
+    reviewed_at: "2026-12-04"

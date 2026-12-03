@@ -1,0 +1,29 @@
+name: Real G-code Playback
+summary: Simulates the timing and motion of sliced G-code in an interactive OrcaSlicer tab.
+description: >-
+  Play a slice, scrub its timeline, or step through moves and layers.
+  The view can color toolpaths by speed, volumetric flow, filament, or line type.
+  The current layer, motion values, and corresponding G-code are shown as playback advances.
+  It can also open saved G-code and sliced 3MF files and export images or video.
+repository: https://github.com/Chungchiyu/real-gcode-playback
+categories:
+  - analysis-and-costing
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream publishes the single-file plugin and documents playback, export, and installation.
+installation:
+  method: python
+  url: https://github.com/Chungchiyu/real-gcode-playback#install
+  notes: Download dist/orca_playback.py and install it through Plugins, then open the Playback tab.
+compatibility:
+  orca_slicer: A build with Python plugins, as documented for releases after 2.4.2.
+  platforms: []
+  requires_custom_build: false
+  notes: Automatic Playback capture is blocked on Linux by the plugin sandbox; use Latest slice or open a saved file instead.
+evidence:
+  - label: README, installation, and playback workflow
+    url: https://github.com/Chungchiyu/real-gcode-playback/blob/acf3eb6fd1250ad70bf249f340ce4ea6149ac16c/README.md
+  - label: Installable source file
+    url: https://github.com/Chungchiyu/real-gcode-playback/blob/acf3eb6fd1250ad70bf249f340ce4ea6149ac16c/dist/orca_playback.py
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"

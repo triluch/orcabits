@@ -4,6 +4,7 @@ description: >-
   Sign in through the Anycubic Cloud browser window and select a printer registered to that account.
   Set AnySharik as the printer agent to upload sliced G-code from OrcaSlicer, with or without starting a print immediately.
   The plugin tab can show telemetry and start, pause, resume, or stop jobs.
+  Supported printers can also control ACE Pro drying and edit slot type and color.
   This workflow uses Anycubic Cloud rather than connecting to a printer's LAN address.
 repository: https://github.com/rkfsociety/AnySharik
 categories:
@@ -25,5 +26,7 @@ evidence:
     url: https://github.com/rkfsociety/AnySharik/blob/2c12dfb031089f638384097d8939266509408c97/README.md
   - label: Downloadable wheel and upload options
     url: https://github.com/rkfsociety/AnySharik/releases/tag/v0.3.26
-updated_at: "2026-11-27"
-reviewed_at: "2026-11-27"
+  - label: ACE Pro controls and persistent sign-in
+    url: https://github.com/rkfsociety/AnySharik/releases/tag/v0.3.31
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"
