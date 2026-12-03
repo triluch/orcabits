@@ -1,0 +1,28 @@
+name: Layerlog
+summary: Links each sliced OrcaSlicer project to the matching print in a self-hosted Layerlog history.
+description: >-
+  After slicing, the plugin sends Layerlog the project 3MF, output filename, and a G-code fingerprint.
+  Layerlog matches that fingerprint when the file runs on a connected printer.
+  The print history then shows the exact project version used for that job.
+  A reachable Layerlog server is required, and the print history relies on its Moonraker connections.
+repository: https://github.com/myst1crule/layerlog
+categories:
+  - monitoring-and-print-farms
+  - workflow-and-integrations
+status: available
+status_note: Upstream documents downloading a plugin configured for your Layerlog server and testing the connection in OrcaSlicer.
+installation:
+  method: python
+  url: https://github.com/myst1crule/layerlog#the-orcaslicer-plugin
+  notes: Download layerlog_sync.py from the Printers section of your Layerlog instance and install it through Plugins.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README, plugin installation, and project matching
+    url: https://github.com/myst1crule/layerlog/blob/3fbd839ef825e77827aa4c7fe361963a38850b10/README.md#the-orcaslicer-plugin
+  - label: Server-supplied plugin source
+    url: https://github.com/myst1crule/layerlog/blob/3fbd839ef825e77827aa4c7fe361963a38850b10/backend/layerlog/plugin_files/layerlog_sync.py
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"

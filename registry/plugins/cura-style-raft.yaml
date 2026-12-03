@@ -1,0 +1,29 @@
+name: Cura-style raft
+summary: Uses CuraEngine to build a raft underneath an OrcaSlicer model and its supports.
+description: >-
+  CuraEngine generates the raft while OrcaSlicer slices the model and supports.
+  The result is a single G-code file with the raft and print together.
+  The raft can be configured through the slicing pipeline plugin.
+  A portable Windows bundle includes the modified OrcaSlicer build, plugin, and CuraEngine.
+repository: https://github.com/Yawllen/cura-style-raft
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream provides an alpha wheel and a Windows bundle with the required raft API changes.
+installation:
+  method: wheel
+  url: https://github.com/Yawllen/cura-style-raft/releases/tag/v0.1.0a9
+  notes: Use the bundle with the plugin already installed, or install the wheel in a compatible patched build.
+compatibility:
+  orca_slicer: Patched OrcaSlicer 2.5.3 with the extended raft plugin API.
+  platforms:
+    - windows
+  requires_custom_build: true
+  notes: The downloadable build targets Windows x64.
+evidence:
+  - label: Installation and host requirements
+    url: https://github.com/Yawllen/cura-style-raft/blob/2a4be3fc6fe3aa3355cbdc657ef9995c27f1a2a3/PLUGIN_INSTALL.md
+  - label: Alpha wheel and portable build
+    url: https://github.com/Yawllen/cura-style-raft/releases/tag/v0.1.0a9
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"

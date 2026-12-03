@@ -1,0 +1,30 @@
+name: PrintBridge
+summary: Converts 3MF files for Flashforge printers through a local service from an OrcaSlicer tab.
+description: >-
+  Pick a target printer and a local 3MF in the PrintBridge tab.
+  The plugin sends the file to the companion converter and saves the result to Downloads.
+  Open the converted file manually as an OrcaSlicer project.
+  The service targets the AD5X, Adventurer 5M and 5M Pro, and Creator 5 and 5 Pro.
+repository: https://github.com/LedTV-oss/printbridge
+categories:
+  - profiles-and-calibration
+  - workflow-and-integrations
+status: experimental
+status_note: Upstream documents a local plugin file and companion service, with plugin tests using an OrcaSlicer stub.
+installation:
+  method: python
+  url: https://github.com/LedTV-oss/printbridge/tree/HEAD/plugin
+  notes: Copy printbridge.py to its own plugin directory and connect it to the running PrintBridge service.
+compatibility:
+  orca_slicer: An OrcaSlicer build with Python plugins and Pages.
+  platforms:
+    - linux
+  requires_custom_build: false
+  notes: The plugin instructions use the Linux OrcaSlicer data directory.
+evidence:
+  - label: Plugin installation and manual import
+    url: https://github.com/LedTV-oss/printbridge/blob/6d0b577f46c704b58b4d69f6c3c9177dda78b84f/plugin/README.md
+  - label: Installable plugin
+    url: https://github.com/LedTV-oss/printbridge/blob/6d0b577f46c704b58b4d69f6c3c9177dda78b84f/plugin/printbridge.py
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"

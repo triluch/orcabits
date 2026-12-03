@@ -1,0 +1,30 @@
+name: KobraDeck Cloud
+summary: Adds an Anycubic Cloud printer strip, live camera, and cloud printing inside OrcaSlicer.
+description: >-
+  The printer strip shows connected printers and estimated finish times.
+  The plugin's local print-host bridge can send sliced jobs through Anycubic Cloud.
+  The dashboard shows live video and offers confirmed pause, resume, and stop actions.
+  This fork adds the printer strip and cannot run alongside its original Anycubic Cloud plugin on the same local port.
+repository: https://github.com/andrevita/kobradeck-cloud
+categories:
+  - printer-connectivity
+  - monitoring-and-print-farms
+status: experimental
+status_note: Upstream labels it beta and reports testing a Kobra X with ACE on macOS.
+installation:
+  method: python
+  url: https://github.com/andrevita/kobradeck-cloud/blob/HEAD/dist/kobradeck_cloud_any.py
+  notes: Install kobradeck_cloud_any.py or subscribe in the Plugin Hub, then follow the Anycubic Cloud setup.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or newer with Python plugins.
+  platforms:
+    - macos
+  requires_custom_build: false
+  notes: Tested on a macOS 2.6.0 development build. Windows and Linux are untested.
+evidence:
+  - label: README, fork credit, and test scope
+    url: https://github.com/andrevita/kobradeck-cloud/blob/835b3389c91f6ca41e497640b37843bb8e1834f2/README.md
+  - label: Installable plugin file
+    url: https://github.com/andrevita/kobradeck-cloud/blob/835b3389c91f6ca41e497640b37843bb8e1834f2/dist/kobradeck_cloud_any.py
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"

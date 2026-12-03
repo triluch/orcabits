@@ -1,0 +1,32 @@
+name: Khayt for OrcaSlicer
+summary: Sends sliced projects to a Khayt shop inbox and shows its queue in OrcaSlicer.
+description: >-
+  Pair the plugin with a Khayt installation on the same network.
+  Sliced files can go to the shop's From slicer inbox along with the slicer's estimates.
+  The Khayt tab shows the shop queue without leaving OrcaSlicer.
+  Staff decide what to do with each file; sending it does not automatically create a job, quote, or print.
+repository: https://github.com/KhaytApp/khayt-orca
+categories:
+  - workflow-and-integrations
+  - monitoring-and-print-farms
+status: available
+status_note: Upstream publishes an installable wheel and documents pairing with current Khayt releases.
+installation:
+  method: wheel
+  url: https://github.com/KhaytApp/khayt-orca/releases/tag/v0.1.0
+  notes: Install the Khayt wheel in OrcaSlicer, then open the Khayt tab and follow the pairing instructions.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.1 or later with Python plugins.
+  platforms:
+    - macos
+    - windows
+    - linux
+  requires_custom_build: false
+  notes: Requires Khayt for Mac 4.0.0-beta.44 or later, or Khayt for Windows or Linux 4.13.0 or later.
+evidence:
+  - label: README, pairing, and compatibility
+    url: https://github.com/KhaytApp/khayt-orca/blob/7d1c0f1aec61e96ff3b91ab7c49942e351e9a160/README.md
+  - label: Release with plugin wheel and manifest
+    url: https://github.com/KhaytApp/khayt-orca/releases/tag/v0.1.0
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"

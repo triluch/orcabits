@@ -1,0 +1,28 @@
+name: Resin Supports
+summary: Adds tapered, resin-style support pins for filament prints.
+description: >-
+  The slicing pipeline plugin supports overhangs with tapered contacts, shared pillars, and flared feet.
+  It can also add diagonal bracing between pillars.
+  The pins appear as model walls in Preview and use the model region's material.
+  Painted supports and support blocker volumes are not supported.
+repository: https://github.com/danigt91/Gartov.OrcaSlicer.Plugin.ResinSupports
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream provides the single-file port and documents automated checks; those checks do not exercise the GUI plugin loader or start a print.
+installation:
+  method: python
+  url: https://github.com/danigt91/Gartov.OrcaSlicer.Plugin.ResinSupports#install-and-upgrade
+  notes: Install resin_supports_port.py through Plugins, then add Resin Supports to the slicing pipeline and leave native support disabled.
+compatibility:
+  orca_slicer: Stock OrcaSlicer 2.5.3 with the slicing pipeline plugin API.
+  platforms: []
+  requires_custom_build: false
+  notes: OrcaSlicer installs NumPy, Shapely, and Manifold3D on first load.
+evidence:
+  - label: README, verification, and port limits
+    url: https://github.com/danigt91/Gartov.OrcaSlicer.Plugin.ResinSupports/blob/68febc1e6ea9de11034e7b3f17e8d2a2cc22225e/README.md
+  - label: Installable source file
+    url: https://github.com/danigt91/Gartov.OrcaSlicer.Plugin.ResinSupports/blob/68febc1e6ea9de11034e7b3f17e8d2a2cc22225e/resin_supports_port.py
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"

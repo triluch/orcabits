@@ -5,6 +5,7 @@ description: >-
   It honors an explicit Spoolman preset override when one is available.
   Unlike the original Orca Spoolman Presets plugin, it does not create or modify presets; PipSpool supplies them.
   Run it after synchronizing the filament list in OrcaSlicer so the slot count and colors are set.
+  The Slot Sync tab stores a Moonraker URL per printer preset and can optionally sync on printer changes or new projects.
 repository: https://github.com/HappyPants9999/orca_spoolman_presets
 categories:
   - filament-and-spool-management
@@ -14,7 +15,7 @@ status_note: The fork has a documented local installation, but a live end-to-end
 installation:
   method: python
   url: https://github.com/HappyPants9999/orca_spoolman_presets#install
-  notes: Uninstall the original Orca Spoolman Presets plugin first, then install orca_spoolman_presets.py and configure the Moonraker URL.
+  notes: Uninstall the original Orca Spoolman Presets plugin first, then install orca_spoolman_presets.py and configure the Moonraker URL in the Slot Sync tab.
 compatibility:
   orca_slicer: Plugin-enabled OrcaSlicer 2.5 or later.
   platforms: []
@@ -22,8 +23,8 @@ compatibility:
   notes: Needs synchronized PipSpool profiles and Moonraker with Spoolman and lane data that includes the loaded spool IDs.
 evidence:
   - label: Fork differences and installation
-    url: https://github.com/HappyPants9999/orca_spoolman_presets/blob/05d0c4bd9ba2ad63fa24bd3d7e85419c9e1d8c72/README.md
+    url: https://github.com/HappyPants9999/orca_spoolman_presets/blob/80990e993292c85ea1b445a01387230b443d5006/README.md
   - label: Installable plugin source
-    url: https://github.com/HappyPants9999/orca_spoolman_presets/blob/05d0c4bd9ba2ad63fa24bd3d7e85419c9e1d8c72/orca_spoolman_presets.py
-updated_at: "2026-11-20"
-reviewed_at: "2026-11-20"
+    url: https://github.com/HappyPants9999/orca_spoolman_presets/blob/80990e993292c85ea1b445a01387230b443d5006/orca_spoolman_presets.py
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"

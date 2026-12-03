@@ -7,6 +7,7 @@ description: >-
   It can also find unmatched filaments and create presets with temperatures,
   density, and diameter from Spoolman. It can write filament IDs back to
   Spoolman so native OrcaSlicer sync can pick an exact profile.
+  Optional auto-apply changes only the affected slot when a lane gets a different spool.
 repository: https://github.com/DIEHARDave/lanetag-orcasync
 categories:
   - filament-and-spool-management
@@ -26,5 +27,7 @@ evidence:
     url: https://github.com/DIEHARDave/lanetag-orcasync/blob/8adc660bf5320ba96c80e99d36cd5f81ae90cd84/README.md
   - label: Renamed plugin file
     url: https://github.com/DIEHARDave/lanetag-orcasync/blob/8adc660bf5320ba96c80e99d36cd5f81ae90cd84/lanetag_orcasync.py
-updated_at: "2026-12-01"
-reviewed_at: "2026-12-01"
+  - label: Auto-apply and spool stock release
+    url: https://github.com/DIEHARDave/lanetag-orcasync/releases/tag/v0.5.0
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"

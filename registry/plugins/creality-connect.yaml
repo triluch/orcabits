@@ -1,0 +1,29 @@
+name: Creality Connect
+summary: Shows stock Creality printer status, CFS slots, and local print controls in OrcaSlicer.
+description: >-
+  Connect to a Creality printer to see progress, temperatures, files, and supported camera streams.
+  The tab can display and edit CFS slots where the printer permits it.
+  A printer agent can assign each sliced filament to a CFS slot before sending the job.
+  Features depend on the printer's reported capabilities, and the native print path has only emulator verification.
+repository: https://github.com/WeLizard/orca-plugins
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+status: experimental
+status_note: Upstream documents the wheel build and checks against an emulator and real K1C captures; physical checks of the current changes are pending.
+installation:
+  method: source
+  url: https://github.com/WeLizard/orca-plugins/blob/HEAD/plugins/creality-connect/README.md#install
+  notes: Build the Creality Connect wheel, install it through Plugins, and select or enter the printer address.
+compatibility:
+  orca_slicer: An OrcaSlicer build with Python plugins; native print requires printer agents.
+  platforms: []
+  requires_custom_build: false
+  notes: Targets stock firmware on the documented K1, K2 Plus, and Ender-3 V3 models and compatible LAN implementations.
+evidence:
+  - label: README, installation, and verification scope
+    url: https://github.com/WeLizard/orca-plugins/blob/47bc930c5132c9363b55ab8ad90d34acad48dd9b/plugins/creality-connect/README.md
+  - label: Wheel build script
+    url: https://github.com/WeLizard/orca-plugins/blob/47bc930c5132c9363b55ab8ad90d34acad48dd9b/plugins/creality-connect/build_package.py
+updated_at: "2026-12-04"
+reviewed_at: "2026-12-04"
