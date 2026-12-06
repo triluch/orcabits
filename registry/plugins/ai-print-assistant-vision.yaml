@@ -1,0 +1,30 @@
+name: AI Print Assistant
+summary: Diagnoses print defects from photos and suggests OrcaSlicer preset changes through cloud AI models.
+description: >-
+  The assistant can use model geometry, active presets, and print settings in its chat.
+  It supports separate text and vision models and can inspect photos or camera snapshots.
+  A connected Moonraker instance can provide selected Klipper configuration and status.
+  Settings suggestions can be reviewed and applied to active profiles, with an option to undo the last batch.
+  The plugin does not send printer commands.
+repository: https://github.com/Snopsik/AI-Print-Assistant
+categories:
+  - ai-and-automation
+status: experimental
+status_note: Upstream provides the plugin file and documents the OrcaSlicer alpha APIs it requires.
+installation:
+  method: python
+  url: https://github.com/Snopsik/AI-Print-Assistant/blob/HEAD/orca_ai_assistant_vision_win_x86_64.py
+  notes: Install the Python file through Plugins, then configure the provider and model in AI Print Assistant.
+compatibility:
+  orca_slicer: Upstream targets OrcaSlicer 2.5.0 Alpha with Python plugins; some features need newer alpha APIs.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The author lists Windows 11 as a requirement.
+evidence:
+  - label: README and installation
+    url: https://github.com/Snopsik/AI-Print-Assistant/blob/16162cd4e07dd4f9e674f5f312ff62acfe11678f/README.md
+  - label: Installable plugin
+    url: https://github.com/Snopsik/AI-Print-Assistant/blob/16162cd4e07dd4f9e674f5f312ff62acfe11678f/orca_ai_assistant_vision_win_x86_64.py
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

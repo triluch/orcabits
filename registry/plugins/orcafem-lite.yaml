@@ -1,0 +1,31 @@
+name: OrcaFEM Lite
+summary: Estimates printed-part strength, thermal distortion, and warping from a simplified physical model.
+description: >-
+  The plugin estimates layer bonding and strength using material, temperature, cooling, and print-geometry inputs.
+  It can compare slicing options and flag choices that may increase warping.
+  Post-slice estimates use the G-code extrusion bounds and do not account for every feature of the mesh.
+  The model is uncalibrated by default and is meant for comparisons rather than part certification.
+repository: https://github.com/tommasobbianchi/OrcaFem
+categories:
+  - analysis-and-costing
+status: experimental
+status_note: Upstream documents a build command and publishes the plugin template, but no release artifact.
+installation:
+  method: source
+  url: https://github.com/tommasobbianchi/OrcaFem#orcafem-lite-estimator-v11
+  notes: Run the documented build and install the generated orcafem_plugin file for your platform and architecture.
+compatibility:
+  orca_slicer: Requires an OrcaSlicer build with Python script and slicing pipeline plugins.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: The build script targets x86-64 and ARM64 on Windows, macOS, and Linux; upstream does not list tested hosts.
+evidence:
+  - label: README and build command
+    url: https://github.com/tommasobbianchi/OrcaFem/blob/181daa46c7615cb755daf9605a5c7097c0ad0a23/README.md
+  - label: OrcaSlicer plugin template
+    url: https://github.com/tommasobbianchi/OrcaFem/blob/181daa46c7615cb755daf9605a5c7097c0ad0a23/plugin_template.py
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

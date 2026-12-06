@@ -1,0 +1,30 @@
+name: BambuQueue
+summary: Queues individual OrcaSlicer plates on Bambuddy for a Bambu A1 Mini with a PlateCycler C1.
+description: >-
+  The plugin captures a finished slice and sends each plate to a local Bambuddy server as a separate job.
+  It carries over per-plate time and filament estimates.
+  The OrcaSlicer panel can reorder waiting jobs and show the current job's progress.
+  Bambuddy runs the configured swap G-code between jobs so the PlateCycler can change plates.
+repository: https://github.com/cmalcantara/BambuQueue
+categories:
+  - monitoring-and-print-farms
+  - printer-connectivity
+status: experimental
+status_note: Upstream provides a manual plugin install and documents the required Bambuddy and plate-changer configuration.
+installation:
+  method: python
+  url: https://github.com/cmalcantara/BambuQueue#install
+  notes: Copy the bambuddy_queue folder into OrcaSlicer's plugin directory and set the Bambuddy server URL.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or newer.
+  platforms:
+    - macos
+  requires_custom_build: false
+  notes: Upstream verified macOS; Windows and Linux capture paths are implemented but untested.
+evidence:
+  - label: README and plate-changer workflow
+    url: https://github.com/cmalcantara/BambuQueue/blob/d6054e8854590576ba7e10b72d5dd6b98d9f7519/README.md
+  - label: OrcaSlicer plugin
+    url: https://github.com/cmalcantara/BambuQueue/blob/d6054e8854590576ba7e10b72d5dd6b98d9f7519/bambuddy_queue/bambuddy_queue.py
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

@@ -1,0 +1,32 @@
+name: FitFix
+summary: Resizes holes and pockets for hardware and generates fit-test coupons inside OrcaSlicer.
+description: >-
+  FitFix detects holes and pockets in selected parts and previews them in a dedicated tab.
+  It offers hardware presets for features such as screw clearance holes and hex nut pockets.
+  A fit coupon can be printed and scored before applying the chosen clearance.
+  Several features can be resized differently in one corrected copy, leaving the original mesh intact.
+  Fit profiles can store clearances for a printer, filament, and nozzle combination.
+repository: https://github.com/aaronphifer/FitFix
+categories:
+  - modeling-and-textures
+  - profiles-and-calibration
+status: experimental
+status_note: Upstream provides a beta plugin with a downloadable file and reports testing on OrcaSlicer 2.5.2.
+installation:
+  method: python
+  url: https://github.com/aaronphifer/FitFix/releases/tag/v0.4.0
+  notes: Install fitfix_any.py through Plugins or subscribe through the Orca Plugin Hub.
+compatibility:
+  orca_slicer: Requires Python plugins; the current release was tested upstream on OrcaSlicer 2.5.2.
+  platforms:
+    - windows
+    - linux
+  requires_custom_build: false
+  notes: The author documents model handoff on Windows and Linux; macOS is not claimed.
+evidence:
+  - label: README and workflow
+    url: https://github.com/aaronphifer/FitFix/blob/64e47a48983e9b5ea3976a7c03615483b33f73df/README.md
+  - label: FitFix tab and local installer
+    url: https://github.com/aaronphifer/FitFix/releases/tag/v0.4.0
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

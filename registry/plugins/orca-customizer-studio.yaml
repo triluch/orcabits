@@ -1,0 +1,27 @@
+name: Orca Customizer Studio
+summary: Creates personalized signs, keychains, toppers, and other models inside OrcaSlicer.
+description: >-
+  The plugin provides parametric templates with a live preview and libraries for fonts and icons.
+  It can convert an uploaded image into separate color layers for a design.
+  Other templates create cookie cutters, embossing dies, lightboxes, and raised QR plaques.
+  Designs export as STL or as multicolor 3MF for use on the build plate.
+repository: https://github.com/hdonin/orca-customizer-studio
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes a single-file OrcaSlicer plugin and shows the template workflows.
+installation:
+  method: python
+  url: https://github.com/hdonin/orca-customizer-studio/blob/HEAD/orca_customizer_studio_any.py
+  notes: Download the Python file and select it through OrcaSlicer's local plugin installer.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or newer with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README and design templates
+    url: https://github.com/hdonin/orca-customizer-studio/blob/f7949182aa86234014430a3cb874415666a46a6c/README.md
+  - label: Installable plugin
+    url: https://github.com/hdonin/orca-customizer-studio/blob/f7949182aa86234014430a3cb874415666a46a6c/orca_customizer_studio_any.py
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

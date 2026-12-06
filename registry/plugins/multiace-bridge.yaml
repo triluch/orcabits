@@ -2,7 +2,7 @@ name: multiACE Bridge
 summary: Brings multiACE spool management and print preflight for the Snapmaker U1 into OrcaSlicer.
 description: >-
   The panel shows U1 toolheads, ACE spool colors, remaining weight, humidity, and drying status.
-  It can edit spool records, check which nozzles are mounted, and display the printer camera.
+  It can edit spool records, check mounted nozzles, and open the printer camera in a larger window.
   The plugin presents multiACE's preflight plan when exporting so you can review spool and tool assignments.
   With multiACE 1.97, the panel can display locked spools and warn when the chosen spool's subtype differs from the profile.
   It can schedule longer drying runs by starting successive cycles while OrcaSlicer stays open.
@@ -26,6 +26,6 @@ evidence:
   - label: README and multiACE requirements
     url: https://github.com/Dragg30000/multiace-bridge/blob/60a60ef2707b1c3507782b4c8fa730e27f2e0f8b/README.md
   - label: Release with native plugin
-    url: https://github.com/Dragg30000/multiace-bridge/releases/tag/v0.65.0
-updated_at: "2026-12-04"
-reviewed_at: "2026-12-04"
+    url: https://github.com/Dragg30000/multiace-bridge/releases/tag/v0.66.0
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

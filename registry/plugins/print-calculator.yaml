@@ -5,6 +5,7 @@ description: >-
   Users can add labour, shipping, tax, fees, and markup to calculate profit, margin, and break-even.
   Filament prices can come from read-only Spoolman lookups or OrcaSlicer presets.
   Quotes can be saved or exported.
+  The calculator can price an order smaller than one print run without charging for every spare part.
 repository: https://github.com/bloodf/orca_print_calculator
 categories:
   - analysis-and-costing
@@ -22,5 +23,7 @@ compatibility:
 evidence:
   - label: README
     url: https://github.com/bloodf/orca_print_calculator/blob/71449051d56c50b20fe57e54a67c73ae22dfae4f/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-27"
+  - label: Per-piece pricing for partial runs
+    url: https://github.com/bloodf/orca_print_calculator/releases/tag/v0.13.0
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

@@ -17,7 +17,7 @@ installation:
   url: https://github.com/bloodf/kobracontrol#-install
   notes: Install kobracontrol_any.whl locally or subscribe to the Orca Cloud listing.
 compatibility:
-  orca_slicer: Stock OrcaSlicer 2.5.0 or newer.
+  orca_slicer: Stock OrcaSlicer 2.5.0 or newer; upstream supports the renamed printer IDs in OrcaSlicer 2.6 development builds.
   platforms: []
   requires_custom_build: false
   notes: A tested operating-system matrix is not stated.
@@ -30,5 +30,7 @@ evidence:
     url: https://github.com/bloodf/kobracontrol/releases/tag/v0.12.4
   - label: Kobra S1 Max chamber monitoring
     url: https://github.com/bloodf/kobracontrol/releases/tag/v0.14.0
-updated_at: "2026-11-27"
-reviewed_at: "2026-11-27"
+  - label: OrcaSlicer 2.6 printer recognition
+    url: https://github.com/bloodf/kobracontrol/releases/tag/v0.25.2
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

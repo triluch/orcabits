@@ -1,0 +1,29 @@
+name: Bambu Filament Manager
+summary: Shows the Bambu cloud spool library and checks available AMS filament against the sliced plate.
+description: >-
+  The plugin adds a tab for browsing, adding, and editing spools in your Bambu account.
+  It displays the loaded AMS slots, linked spools, and estimated remaining filament.
+  An optional slicing step compares plate consumption with matching loaded spools.
+  It reuses the Bamboo Network login, and the cloud library can be used without a connected printer.
+  On stock OrcaSlicer the live AMS view reads printer state from OrcaSlicer's log.
+repository: https://github.com/RubberDingyRapids/bambu-filament-manager
+categories:
+  - filament-and-spool-management
+status: available
+status_note: Upstream provides a single-file plugin and documents how to use it with stock OrcaSlicer.
+installation:
+  method: python
+  url: https://github.com/RubberDingyRapids/bambu-filament-manager#install
+  notes: Install bambu_filament_manager_any.py or subscribe through the Plugin Hub; sign in through Bamboo Network first.
+compatibility:
+  orca_slicer: Requires OrcaSlicer with Python plugins and the Bamboo Network Plugin.
+  platforms: []
+  requires_custom_build: false
+  notes: The live AMS view on stock builds needs info-level logging and a printer connected in the Device tab.
+evidence:
+  - label: README and stock-build requirements
+    url: https://github.com/RubberDingyRapids/bambu-filament-manager/blob/64aea0ad98b77dd08c5f5d7bbe80edeb2ae0d96b/README.md
+  - label: Installable plugin
+    url: https://github.com/RubberDingyRapids/bambu-filament-manager/blob/64aea0ad98b77dd08c5f5d7bbe80edeb2ae0d96b/bambu_filament_manager_any.py
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

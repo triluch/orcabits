@@ -26,5 +26,7 @@ evidence:
     url: https://github.com/andrevita/kobradeck-cloud/blob/835b3389c91f6ca41e497640b37843bb8e1834f2/README.md
   - label: Installable plugin file
     url: https://github.com/andrevita/kobradeck-cloud/blob/835b3389c91f6ca41e497640b37843bb8e1834f2/dist/kobradeck_cloud_any.py
-updated_at: "2026-12-04"
-reviewed_at: "2026-12-04"
+  - label: Orca Cloud Plugin Hub listing
+    url: https://cloud.orcaslicer.com/app/plugins/plugin-hub/596e384f-7e35-4670-a5f8-ebd9efd5a687
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

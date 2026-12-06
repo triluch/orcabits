@@ -1,4 +1,4 @@
-updated_at: "2026-12-04"
+updated_at: "2026-12-06"
 exclusions:
   - repository: https://github.com/zaosoula/orcaslicer-plugin-spoolman
     scope: repository
@@ -132,18 +132,6 @@ exclusions:
       - label: README
         url: https://github.com/Nexus-PLM/Nexus.PLM.OrcaSlicer.Addins/blob/HEAD/README.md
     reviewed_at: "2026-11-19"
-  - repository: https://github.com/kainpl/orca-bamdude
-    scope: repository
-    reason: not-installable
-    note: A beta wheel is published, but its package contains only the host-independent core. The Orca-facing agent and tab are not implemented.
-    evidence:
-      - label: README
-        url: https://github.com/kainpl/orca-bamdude/blob/bb5899ce0f5f261307890133ef78dbfa9f156d9f/README.md
-      - label: Source package
-        url: https://github.com/kainpl/orca-bamdude/tree/bb5899ce0f5f261307890133ef78dbfa9f156d9f/src/orca_bamdude
-      - label: Beta release
-        url: https://github.com/kainpl/orca-bamdude/releases/tag/v1.0.0b1
-    reviewed_at: "2026-11-20"
   - repository: https://github.com/upy77/orcaslicer_plugin_spoolman
     scope: repository
     reason: not-installable
@@ -360,3 +348,77 @@ exclusions:
       - label: README and test procedure
         url: https://github.com/sqa2022/orcaslicer-retraction-check/blob/3758b6383f52814b3e20dd49f625370a30bb6235/README.md
     reviewed_at: "2026-12-04"
+  - repository: https://github.com/Pluraprint/orcaslicer-plugin
+    scope: repository
+    reason: not-installable
+    note: The native plugin needs compatible Pluraprint Desktop and server releases, which upstream says are not available yet.
+    evidence:
+      - label: Upstream availability and requirements
+        url: https://github.com/Pluraprint/orcaslicer-plugin/blob/569f23ccedafdea0f84835c2eb2006b5e35a6036/README.md
+    reviewed_at: "2026-12-06"
+  - repository: https://github.com/hunamandomi-byte/potwright
+    scope: repository
+    reason: not-installable
+    note: The repository contains screenshots only, with no public source, release, or installation instructions.
+    evidence:
+      - label: Repository contents
+        url: https://github.com/hunamandomi-byte/potwright/tree/84afe74e914baaebdf47529ee7c79914c66b0d31
+      - label: Releases
+        url: https://github.com/hunamandomi-byte/potwright/releases
+    reviewed_at: "2026-12-06"
+  - repository: https://github.com/dvystrcil/orca-config-cloud
+    scope: repository
+    reason: out-of-scope
+    note: Standalone command-line preset synchronization and timer; it does not install a native OrcaSlicer plugin.
+    evidence:
+      - label: README and timer setup
+        url: https://github.com/dvystrcil/orca-config-cloud/blob/55d76b612328e02ae358657f6a48fbc60f50df04/README.md
+    reviewed_at: "2026-12-06"
+  - repository: https://github.com/cyberphysystems/orca-flashforge-device
+    scope: repository
+    reason: out-of-scope
+    note: Standalone web bridge consumed by the Device tab; the package does not register with OrcaSlicer's plugin host.
+    evidence:
+      - label: Package and command-line entry point
+        url: https://github.com/cyberphysystems/orca-flashforge-device/blob/0ea6f4047a9016c333da8777765130d836cf7017/pyproject.toml
+    reviewed_at: "2026-12-06"
+  - repository: https://github.com/khoshroo/kobra3-control
+    scope: repository
+    reason: out-of-scope
+    note: A desktop application and user service with OrcaSlicer presets; no native plugin is installed.
+    evidence:
+      - label: README and installer behavior
+        url: https://github.com/khoshroo/kobra3-control/blob/76552e0ee0f0c4c3000cfd411abf6e05fd74a8c8/README.md
+    reviewed_at: "2026-12-06"
+  - repository: https://github.com/VansLover/canvas-3mf-converter
+    scope: repository
+    reason: out-of-scope
+    note: Standalone browser converter that exports projects for OrcaSlicer or Elegoo Slicer.
+    evidence:
+      - label: README and conversion workflow
+        url: https://github.com/VansLover/canvas-3mf-converter/blob/e03367050956e6bf56d890d0a2fc8bfab7975aad/README.md
+    reviewed_at: "2026-12-06"
+  - repository: https://github.com/xNoVoSx/orca-kobra
+    scope: repository
+    reason: out-of-scope
+    note: A patched OrcaSlicer AppImage; the separately installable Kobra Spoolman plugin is listed.
+    evidence:
+      - label: README and AppImage builds
+        url: https://github.com/xNoVoSx/orca-kobra/blob/5056391440746332574f1f482d0ced4019e0b2ed/README.md
+    reviewed_at: "2026-12-06"
+  - repository: https://github.com/DIEHARDave/deltakit-updater
+    scope: repository
+    reason: out-of-scope
+    note: Installs printer-host components through Mainsail, Fluidd, and Moonraker rather than installing into OrcaSlicer.
+    evidence:
+      - label: README and plugin inventory
+        url: https://github.com/DIEHARDave/deltakit-updater/blob/57fe106d70aa3e87fc9f15afe9047c68acc8d1b4/README.md
+    reviewed_at: "2026-12-06"
+  - repository: https://github.com/jakubwichnera87-byte/SpoolPilot
+    scope: repository
+    reason: out-of-scope
+    note: Standalone printer and spool manager that launches slicers; its installable plugin is for Stream Deck.
+    evidence:
+      - label: README and supported applications
+        url: https://github.com/jakubwichnera87-byte/SpoolPilot/blob/32a6ebcbf4378fec8b14e6a07e33cc88c849bfe5/README.md
+    reviewed_at: "2026-12-06"

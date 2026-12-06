@@ -1,0 +1,30 @@
+name: Inventure Filament Manager
+summary: Shows Zortrax Inventure filament and cassette status in OrcaSlicer through the printer's Moonraker host.
+description: >-
+  The Inventure tab shows tool status, RFID cassette information, and confirmed loaded material.
+  It can open the printer host's supported Load and Unload menus and forward operator prompts.
+  The panel reads lane metadata by default; an optional exporter publishes verified cassette and load information for synchronization.
+  The plugin ships with the project's OrcaSlicer presets and build-tray model.
+repository: https://github.com/MarcinKowalik-AGH/Zortrax-inventure-Orca-Slicer
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+status: experimental
+status_note: Upstream documents native installation but reports no live plugin or physical print qualification.
+installation:
+  method: source
+  url: https://github.com/MarcinKowalik-AGH/Zortrax-inventure-Orca-Slicer/blob/HEAD/docs/FILAMENT_MANAGER.md
+  notes: Use the repository installer, activate the Inventure plugin, and set the printer's Moonraker address.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.x with plugins and a compatible Inventure Klipper host.
+  platforms:
+    - macos
+  requires_custom_build: false
+  notes: Upstream documents the macOS installer; live plugin operation has not been reported.
+evidence:
+  - label: README and upstream verification limits
+    url: https://github.com/MarcinKowalik-AGH/Zortrax-inventure-Orca-Slicer/blob/c4c7eaa6480c6378c9044dccd79372427d99b83b/README.md
+  - label: Native plugin source
+    url: https://github.com/MarcinKowalik-AGH/Zortrax-inventure-Orca-Slicer/blob/c4c7eaa6480c6378c9044dccd79372427d99b83b/plugins/inventure.py
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

@@ -1,0 +1,31 @@
+name: Non-planar
+summary: Adds curved tops, tilted layers, and other nonplanar toolpaths to stock OrcaSlicer.
+description: >-
+  The slicing plugin can make top shells follow curved or sloped surfaces.
+  Its Cut planes tool assigns separate build directions to sections of a part.
+  Other modes include conformal and conical layers, curved bottoms, waves, and catenary bridges.
+  The setup uses measured print-head clearance, and the author supplies a setup guide for the Bambu Lab A1.
+repository: https://github.com/AnteDfff5/Non-Planar-Orca-Slicer-Plugin
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: A directly installable file is documented; upstream reports checks on specific OrcaSlicer builds and an A1.
+installation:
+  method: python
+  url: https://github.com/AnteDfff5/Non-Planar-Orca-Slicer-Plugin#install
+  notes: Install nonplanar_orca_plugin.py through Plugins, then select the Non-planar slicing pipeline in the process preset.
+compatibility:
+  orca_slicer: Stock OrcaSlicer 2.5 or newer with slicing pipeline plugins.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream documents the update workflow on all three platforms and reports checks on OrcaSlicer 2.5.1 and 2.5.3.
+evidence:
+  - label: README and installation
+    url: https://github.com/AnteDfff5/Non-Planar-Orca-Slicer-Plugin/blob/b082e2e70e7bbbc3b40fea63b4bc19fe808925cd/README.md
+  - label: Installable plugin
+    url: https://github.com/AnteDfff5/Non-Planar-Orca-Slicer-Plugin/blob/b082e2e70e7bbbc3b40fea63b4bc19fe808925cd/nonplanar_orca_plugin.py
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

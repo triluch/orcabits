@@ -1,0 +1,28 @@
+name: Slice Heating Inspector
+summary: Visualizes nozzle temperatures, tool changes, and exhaust fan commands from sliced G-code.
+description: >-
+  The plugin can capture the current plate automatically after slicing or load an external G-code or 3MF file.
+  Its interactive timeline shows preheating, cooldown, and individual heater tracks.
+  You can compare two slices side by side or pin one as a baseline for later runs.
+  A separate exhaust track shows chamber fan commands and labels phases added by the optional Bambu Exhaust Enforcer plugin.
+repository: https://github.com/dnevera/orca-slice-heating-inspector
+categories:
+  - analysis-and-costing
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream documents an Orca Cloud listing and a local wheel build.
+installation:
+  method: source
+  url: https://github.com/dnevera/orca-slice-heating-inspector#installation
+  notes: Subscribe through Orca Cloud or build the wheel and install it through Plugins.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or newer with Python plugin support.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README and installation
+    url: https://github.com/dnevera/orca-slice-heating-inspector/blob/914e3f9a5979d56431a9d5bc2a3e9c780206487b/README.md
+  - label: Plugin manifest
+    url: https://github.com/dnevera/orca-slice-heating-inspector/blob/914e3f9a5979d56431a9d5bc2a3e9c780206487b/plugin_manifest.json
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

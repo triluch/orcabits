@@ -4,6 +4,7 @@ description: >-
   The Kobra tab connects over Moonraker and shows the ACE Pro slots.
   Map project filaments to loaded spools, review the assignments, and upload or start the job.
   The plugin can show Spoolman inventory and identify backup spools for automatic refill.
+  It can fill project filament slots using Spoolman preset overrides, mapping rules, or the plugin's defaults.
   It targets the Kobra S1, S1 Max, 3, and 3 Max; the author has tested only the S1.
 repository: https://github.com/Gwebster-r/Kobra-Van-Kenorca
 categories:
@@ -28,5 +29,7 @@ evidence:
     url: https://github.com/Gwebster-r/Kobra-Van-Kenorca/blob/5867a135ff57597a58e28cd48e9334e60421f18c/README.md
   - label: Installable plugin
     url: https://github.com/Gwebster-r/Kobra-Van-Kenorca/blob/5867a135ff57597a58e28cd48e9334e60421f18c/kobra_van_kenorca_plugin.py
-updated_at: "2026-12-01"
-reviewed_at: "2026-12-01"
+  - label: ACE Pro profile sync and matching rules
+    url: https://github.com/Gwebster-r/Kobra-Van-Kenorca/releases/tag/v1.3.0
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

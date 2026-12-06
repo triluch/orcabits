@@ -1,0 +1,30 @@
+name: FFZ Sync
+summary: Synchronizes Flashforge Zmod filament data and tracks nozzle and extruder maintenance in OrcaSlicer.
+description: >-
+  The plugin connects to a Flashforge printer running Zmod and reads its Moonraker data.
+  It can synchronize AFC spools with Spoolman, match project filaments, and track estimated nozzle usage.
+  Physical nozzles and extruder components can be assigned and tracked separately.
+  Spoolman is needed for filament synchronization but is optional for component management.
+repository: https://github.com/SnowmanDK/FFZ-Sync
+categories:
+  - filament-and-spool-management
+  - monitoring-and-print-farms
+status: experimental
+status_note: The downloadable wheel is a diagnostic beta, and upstream documents hardware and history-tracking limitations.
+installation:
+  method: wheel
+  url: https://github.com/SnowmanDK/FFZ-Sync/releases
+  notes: Install the diagnostic wheel through Plugins; disable OrcAFC or older FFZ Sync installations before activating it.
+compatibility:
+  orca_slicer: Upstream uses OrcaSlicer 2.5.3 with plugins.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: Upstream identifies Windows and the Flashforge Creator 5 Pro as the primary test setup.
+evidence:
+  - label: README and known limitations
+    url: https://github.com/SnowmanDK/FFZ-Sync/blob/0554b1ccafda0042c4bde1f64abba248a930b934/README.md
+  - label: Diagnostic wheel
+    url: https://github.com/SnowmanDK/FFZ-Sync/releases/tag/v1.5.0-beta.20-diag.20
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

@@ -1,0 +1,30 @@
+name: Bottleneck3D
+summary: Breaks down print time and compares speed-up scenarios in an OrcaSlicer tab.
+description: >-
+  Bottleneck3D analyzes sliced G-code to show where a print spends time.
+  The plugin reads the active OrcaSlicer presets and makes the analyzer available inside the slicer.
+  Forecasts compare changes such as higher acceleration, increased hotend flow, or shorter minimum layer time.
+  The Verify in Orca workflow reslices the project to check a forecast against the slicer's actual estimate.
+repository: https://github.com/ContextForgeAI/bottleneck3d
+categories:
+  - analysis-and-costing
+  - profiles-and-calibration
+status: available
+status_note: Upstream publishes a wheel and documents the in-slicer workflow separately from the browser app.
+installation:
+  method: wheel
+  url: https://github.com/ContextForgeAI/bottleneck3d/releases/tag/v0.4.0
+  notes: Install the bottleneck3d_orca wheel through Plugins and open the Bottleneck3D tab.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0-alpha or newer with Python plugins.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: Upstream identifies Windows as the tested installation platform.
+evidence:
+  - label: README and reslice verification
+    url: https://github.com/ContextForgeAI/bottleneck3d/blob/2b9ac821612a08a1c973cea0cac99e24677bddad/README.md
+  - label: Wheel release
+    url: https://github.com/ContextForgeAI/bottleneck3d/releases/tag/v0.4.0
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

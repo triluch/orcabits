@@ -1,0 +1,27 @@
+name: Orca Mechanical Parts Studio
+summary: Generates dimensioned springs, adapters, spacers, brackets, cable clips, and hinges inside OrcaSlicer.
+description: >-
+  The panel builds printable models from dimensions entered by the user.
+  Its hose tools make reducers and funnels with adjustable diameters.
+  Washers, spacers, and bushings can be generated in batches.
+  The hinge generator offers several knuckle counts and a configurable print-in-place clearance.
+repository: https://github.com/hdonin/orca-mechanical-parts-studio
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes the installable script and documents opening it as an OrcaSlicer panel.
+installation:
+  method: python
+  url: https://github.com/hdonin/orca-mechanical-parts-studio/releases/latest
+  notes: Install orca_mechanical_parts_studio_any.py through Plugins or subscribe through Orca Cloud.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or newer with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README and generator options
+    url: https://github.com/hdonin/orca-mechanical-parts-studio/blob/44c606e5f58aa9773083f9ef0dfd9d2b821832c2/README.md
+  - label: Python release
+    url: https://github.com/hdonin/orca-mechanical-parts-studio/releases/tag/1.0.0
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"
