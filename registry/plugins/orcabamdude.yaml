@@ -1,0 +1,32 @@
+name: OrcaBamDude
+summary: Sends sliced plates to a BamDude print farm and shows printer and job status in OrcaSlicer.
+description: >-
+  The plugin connects to a BamDude server using a farm API key.
+  Its printer agent sends the active sliced plate through OrcaSlicer's Print workflow.
+  The farm panel shows printers, jobs, loaded filaments, and recent sends.
+  Older OrcaSlicer builds can use the monitoring panel but may not support sending through the printer agent.
+repository: https://github.com/kainpl/orca-bamdude
+categories:
+  - monitoring-and-print-farms
+  - printer-connectivity
+status: available
+status_note: Upstream publishes a wheel and documents the printer agent and Plugin Hub installation.
+installation:
+  method: wheel
+  url: https://github.com/kainpl/orca-bamdude/releases/latest
+  notes: Install orca_bamdude_any.whl or subscribe through the Plugin Hub, then configure the farm URL and API key.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0-rc or newer with printer agents enabled for sending.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: Upstream tried the plugin in OrcaSlicer on Windows 11; Linux and macOS coverage is limited to automated tests.
+evidence:
+  - label: README and setup
+    url: https://github.com/kainpl/orca-bamdude/blob/d6d681f31759c8fb01985c9119c478f4a3d769b8/README.md
+  - label: Printer agent source
+    url: https://github.com/kainpl/orca-bamdude/blob/d6d681f31759c8fb01985c9119c478f4a3d769b8/src/orca_bamdude/orca_adapter.py
+  - label: Wheel release
+    url: https://github.com/kainpl/orca-bamdude/releases/tag/v1.0.2
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

@@ -1,0 +1,32 @@
+name: Kobra Spoolman
+summary: Brings Spoolman profiles and live Anycubic ACE spool assignments into OrcaSlicer.
+description: >-
+  The panel connects to the project's separate ACE lane bridge and displays loaded spools.
+  It creates matching OrcaSlicer filament profiles and can synchronize slots on a compatible build.
+  Pairing with the bridge lets the plugin save profile changes back to Spoolman.
+  The normal panel works on stock plugin-enabled builds, while the post-slice usage preview needs the project's patched Linux build.
+repository: https://github.com/xNoVoSx/kobra-spoolman
+categories:
+  - filament-and-spool-management
+  - profiles-and-calibration
+status: experimental
+status_note: Upstream ships the plugin and documents the companion setup; hardware testing centers on the Kobra S1 with ACE 2 Pro.
+installation:
+  method: python
+  url: https://github.com/xNoVoSx/kobra-spoolman/blob/HEAD/docs/installation.md#6-orca-plugin-kobra-spoolman
+  notes: Copy kobra_spoolman.py to OrcaSlicer's plugin folder and configure the address of the installed ACE lane bridge.
+compatibility:
+  orca_slicer: Upstream documents plugin-enabled OrcaSlicer 2.5 nightlies, with a newer nightly needed for automatic profile selection.
+  platforms:
+    - linux
+  requires_custom_build: false
+  notes: Upstream documents Linux installation; the patched AppImage is optional and only needed for post-slice usage preview.
+evidence:
+  - label: README and hardware coverage
+    url: https://github.com/xNoVoSx/kobra-spoolman/blob/671064962a34019d9f2a205996629a90b2b14b39/README.md
+  - label: OrcaSlicer setup
+    url: https://github.com/xNoVoSx/kobra-spoolman/blob/671064962a34019d9f2a205996629a90b2b14b39/docs/installation.md#6-orca-plugin-kobra-spoolman
+  - label: Plugin file and bridge artifacts
+    url: https://github.com/xNoVoSx/kobra-spoolman/releases/tag/v4.6.2
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

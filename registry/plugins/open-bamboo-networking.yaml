@@ -6,7 +6,7 @@ description: >-
   cloud printing, remote camera streaming, and AMS slot synchronization on
   supported Bambu Lab printers. It is an unofficial installer for open-source
   native libraries and includes a recovered Bambu application client secret.
-  The bundled library also exposes read-only printer snapshots and events for
+  The bundled library also exposes printer status and supported print actions for
   third-party queue integrations; the plugin itself does not add a queue UI.
 repository: https://github.com/persano/bamboo-network-plugin
 categories:
@@ -24,13 +24,15 @@ compatibility:
     - linux
     - macos
   requires_custom_build: false
-  notes: The README lists these platforms but does not claim every printer model is tested.
+  notes: From plugin release v0.2.77, bundles no longer include library series 02.03.00 through 02.07.01; slicer builds pinned to those need an older bundle or slicer update.
 evidence:
   - label: README
-    url: https://github.com/persano/bamboo-network-plugin/blob/4d72eb63b59e94f3a8eb9ae766c9ac7336cfd1df/README.md
+    url: https://github.com/persano/bamboo-network-plugin/blob/86df970868172180d1b1899154d13a8c9bf8e7a2/README.md
   - label: Orca Cloud listing
     url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/5d35283e-0378-474d-8d3a-6d8f718fddeb
   - label: Release notes for queue integration
     url: https://github.com/persano/bamboo-network-plugin/releases/tag/v0.2.57
-updated_at: "2026-12-04"
-reviewed_at: "2026-12-04"
+  - label: Current bundles and older library compatibility
+    url: https://github.com/persano/bamboo-network-plugin/releases/tag/v0.2.77
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

@@ -5,6 +5,7 @@ description: >-
   A FilamentHub account lets you synchronize saved printer, filament, and process presets.
   Presets go into a managed local bundle, and older host builds may need a restart to load changes.
   Supported printer integrations can report filament and slot information to the FilamentHub service.
+  Long Anycubic, Elegoo, and Prusa jobs can report filament usage in increments during a print.
   A recovery code can reconnect an existing printer without losing its reporting history.
 repository: https://github.com/WeLizard/FilamentHub
 categories:
@@ -24,6 +25,6 @@ evidence:
   - label: Plugin README and synchronization behavior
     url: https://github.com/WeLizard/FilamentHub/blob/c93b9e87de325f9a60403b69529eb8732647e2e7/orca-plugin/README.md
   - label: Release with plugin wheel
-    url: https://github.com/WeLizard/FilamentHub/releases/tag/v0.3.1
-updated_at: "2026-12-01"
-reviewed_at: "2026-12-01"
+    url: https://github.com/WeLizard/FilamentHub/releases/tag/v0.3.3
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

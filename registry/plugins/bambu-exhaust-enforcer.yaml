@@ -1,0 +1,28 @@
+name: Bambu Exhaust Enforcer
+summary: Adds phase-specific exhaust fan commands to G-code for enclosed Bambu Lab printers.
+description: >-
+  The slicing step inserts exhaust commands during startup, chamber heating, printing, and tool changes.
+  Its dashboard also configures a post-print exhaust period.
+  Added commands are tagged so they can be identified in the G-code or visualized in Slice Heating Inspector.
+  H2-series firmware can block software fan control in heating mode, so the plugin alone cannot ensure exhaust behavior there.
+repository: https://github.com/dnevera/bambu-exhaust-enforcer
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream documents the plugin install and lists printer-specific exhaust limitations.
+installation:
+  method: source
+  url: https://github.com/dnevera/bambu-exhaust-enforcer#installation
+  notes: Subscribe through Orca Cloud or build and install the local wheel before enabling the slicing step.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or newer with Python slicing pipeline support.
+  platforms: []
+  requires_custom_build: false
+  notes: For enclosed Bambu Lab printers with a chamber exhaust fan; not applicable to the A1 or A1 Mini.
+evidence:
+  - label: README and printer compatibility
+    url: https://github.com/dnevera/bambu-exhaust-enforcer/blob/675320377820aba4c8940b0ccd15d22584780607/README.md
+  - label: Plugin manifest
+    url: https://github.com/dnevera/bambu-exhaust-enforcer/blob/675320377820aba4c8940b0ccd15d22584780607/plugin_manifest.json
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

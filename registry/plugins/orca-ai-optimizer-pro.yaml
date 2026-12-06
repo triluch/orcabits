@@ -5,6 +5,7 @@ description: >-
   It can work offline or use a configured AI provider for refinement and print-photo diagnosis.
   A post-slice audit highlights flow peaks, short layers, and other G-code patterns.
   A before-and-after comparison uses actual sliced time, filament weight, and peak flow.
+  It can apply suggested settings to the open process profile or save them as a separate preset.
   The pricing panel includes labor, machine wear, and marketplace fees and can export quotes.
 repository: https://github.com/hdonin/orca-ai-optimizer-pro
 categories:
@@ -14,18 +15,20 @@ status: available
 status_note: Upstream documents Plugin Hub and local installation and provides the single-file plugin in the repository.
 installation:
   method: python
-  url: https://github.com/hdonin/orca-ai-optimizer-pro/releases/latest
-  notes: Subscribe through Orca Cloud or install the release's orca_ai_optimizer_pro_any.py through Plugins.
+  url: https://github.com/hdonin/orca-ai-optimizer-pro/blob/HEAD/orca_ai_optimizer_pro_any.py
+  notes: Subscribe through Orca Cloud or download the repository's orca_ai_optimizer_pro_any.py and install it through Plugins.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 or newer with Python plugins.
   platforms: []
   requires_custom_build: false
 evidence:
   - label: README and installation
-    url: https://github.com/hdonin/orca-ai-optimizer-pro/blob/b1cef652079cee7fb2d6311702caccae902de768/readme.md
+    url: https://github.com/hdonin/orca-ai-optimizer-pro/blob/7a1d6fb24d42188f4f6ff2793a6d5563d58329a4/readme.md
   - label: Installable plugin
-    url: https://github.com/hdonin/orca-ai-optimizer-pro/blob/b1cef652079cee7fb2d6311702caccae902de768/orca_ai_optimizer_pro_any.py
+    url: https://github.com/hdonin/orca-ai-optimizer-pro/blob/7a1d6fb24d42188f4f6ff2793a6d5563d58329a4/orca_ai_optimizer_pro_any.py
   - label: Slicing comparison and local AI endpoints
     url: https://github.com/hdonin/orca-ai-optimizer-pro/releases/tag/2.0.0
-updated_at: "2026-12-04"
-reviewed_at: "2026-12-04"
+  - label: In-memory profile editing
+    url: https://github.com/hdonin/orca-ai-optimizer-pro/releases/tag/2.1.0
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

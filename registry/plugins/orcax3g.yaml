@@ -1,0 +1,28 @@
+name: OrcaX3G
+summary: Exports MakerBot Replicator 2 jobs as binary X3G files directly from OrcaSlicer.
+description: >-
+  A slicing pipeline step converts exported G-code into the printer's X3G format.
+  The project includes Replicator 2 printer, process, and PLA presets.
+  Its X3G Export tab shows metrics, warnings, and simulated playback of the exported file.
+  Upstream targets the single-extruder Replicator 2 without a heated bed.
+repository: https://github.com/BasilSaeedBari/OrcaX3G
+categories:
+  - toolpaths-and-gcode
+  - printer-connectivity
+status: experimental
+status_note: A source-build and installation workflow is documented; upstream lists software verification but no physical printer test.
+installation:
+  method: source
+  url: https://github.com/BasilSaeedBari/OrcaX3G#quick-start--orcaslicer-v252-plugin
+  notes: Build and install the wheel, then import the supplied Replicator 2 profiles and enable the X3G export step.
+compatibility:
+  orca_slicer: Upstream targets OrcaSlicer 2.5.2.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README and wheel build
+    url: https://github.com/BasilSaeedBari/OrcaX3G/blob/9a818c66220ba65f5645c31103a4bbe2af00fc52/README.md
+  - label: OrcaSlicer integration
+    url: https://github.com/BasilSaeedBari/OrcaX3G/blob/9a818c66220ba65f5645c31103a4bbe2af00fc52/src/orca_x3g/plugin.py
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

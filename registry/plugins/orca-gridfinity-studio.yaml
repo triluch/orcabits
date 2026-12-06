@@ -1,0 +1,31 @@
+name: Orca Gridfinity Studio
+summary: Designs Gridfinity bins, tool holders, labels, and drawer baseplates in OrcaSlicer.
+description: >-
+  The panel generates bins in standard, half-grid, or custom pitches.
+  Photos of tools can be used to shape shadowboard cutouts with finger access.
+  A drawer baseplate can be split into tiles sized for the active build plate.
+  The label generator exports batches of multicolor labels as 3MF projects.
+repository: https://github.com/hdonin/orca-gridfinity-studio
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream documents Orca Cloud activation and publishes the single-file plugin.
+installation:
+  method: python
+  url: https://github.com/hdonin/orca-gridfinity-studio/blob/HEAD/orca_gridfinity_studio_any.py
+  notes: Install the Python file through Plugins or subscribe to Orca Gridfinity Studio through Orca Cloud.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or newer with Python plugins.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream lists these platforms without describing separate test coverage.
+evidence:
+  - label: README and activation
+    url: https://github.com/hdonin/orca-gridfinity-studio/blob/a052ef6cbea4adf5a61a9e26311896d06e3eec6a/README.md
+  - label: Installable plugin
+    url: https://github.com/hdonin/orca-gridfinity-studio/blob/a052ef6cbea4adf5a61a9e26311896d06e3eec6a/orca_gridfinity_studio_any.py
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

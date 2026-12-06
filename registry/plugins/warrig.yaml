@@ -4,6 +4,7 @@ description: >-
   The WarRig tab reads and updates settings on a QIDI Q2 running WarRig firmware.
   It provides the printer's options for print preparation and its air system inside OrcaSlicer.
   A setup action configures the printer and process presets for the WarRig print-start step.
+  The overview can show the external spool and a live object map with controls to skip individual objects.
   The plugin leaves the G-code unchanged when the printer is not running WarRig.
 repository: https://github.com/RuntimeRangerVS/WarRig-Orcaslicer-Plugin
 categories:
@@ -25,6 +26,6 @@ evidence:
   - label: README, installation, and setup
     url: https://github.com/RuntimeRangerVS/WarRig-Orcaslicer-Plugin/blob/0c37d721a3ba0de7e3f4081efed8e5207f293a85/README.md
   - label: Release with plugin ZIP
-    url: https://github.com/RuntimeRangerVS/WarRig-Orcaslicer-Plugin/releases/tag/1.3.0
-updated_at: "2026-12-04"
-reviewed_at: "2026-12-04"
+    url: https://github.com/RuntimeRangerVS/WarRig-Orcaslicer-Plugin/releases/tag/V1.5.1
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

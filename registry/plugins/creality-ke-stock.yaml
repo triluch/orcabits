@@ -1,0 +1,27 @@
+name: Creality KE (stock firmware)
+summary: Adds a LAN printer agent for the stock Creality Ender-3 V3 KE.
+description: >-
+  The agent uploads and starts sliced jobs using the printer's factory LAN interface.
+  OrcaSlicer's Device tab can show status, progress, and temperatures.
+  It also supports the printer's camera and pause, resume, and stop controls.
+  The printer does not report filament on the external spool, so you set it in OrcaSlicer.
+repository: https://github.com/Theralley/orca-creality-agents
+categories:
+  - printer-connectivity
+status: available
+status_note: Upstream publishes a standalone agent file and reports testing on the factory-firmware Ender-3 V3 KE.
+installation:
+  method: python
+  url: https://github.com/Theralley/orca-creality-agents/releases/latest
+  notes: Install creality_ke.py, enable printer agents, and select Creality KE (stock firmware) in the printer preset.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.1 through 2.5.3 with printer agents enabled.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README and printer setup
+    url: https://github.com/Theralley/orca-creality-agents/blob/63238ecdf740681c34793724513764708f3e9ba3/README.md
+  - label: Agent release
+    url: https://github.com/Theralley/orca-creality-agents/releases/tag/v1.1
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

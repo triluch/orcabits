@@ -1,0 +1,29 @@
+name: Bambu Native PA
+summary: Writes filament-specific Bambu pressure-advance values into sliced G-code.
+description: >-
+  The plugin overrides the printer slot's stored K value using the pressure-advance value from each filament preset.
+  Run Bambu Studio's Flow Dynamics Calibration or use the K value measured by the printer.
+  OrcaSlicer's own PA Line, Pattern, and Tower values are not interchangeable with that calibration in this workflow.
+  The plugin runs as a post-slice step for Bambu Lab presets.
+repository: https://github.com/hyyz17200/OrcaSlicer-Bambu-Native-PA
+categories:
+  - profiles-and-calibration
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream ships the plugin; reported printer testing covers the original conversion on A1 and P1 models.
+installation:
+  method: python
+  url: https://github.com/hyyz17200/OrcaSlicer-Bambu-Native-PA/releases/latest
+  notes: Install bambu_native_pa_plugin_any.py through Plugins and enable the step in the process preset.
+compatibility:
+  orca_slicer: Requires Python slicing pipeline plugins with config_value support; upstream documents behavior on OrcaSlicer 2.5.3.
+  platforms: []
+  requires_custom_build: false
+  notes: Multi-material and adaptive pressure-advance workflows are not verified upstream.
+evidence:
+  - label: README and calibration requirements
+    url: https://github.com/hyyz17200/OrcaSlicer-Bambu-Native-PA/blob/f80965cb8438e504891f8a69f5848102f46e6525/README.md
+  - label: Python release
+    url: https://github.com/hyyz17200/OrcaSlicer-Bambu-Native-PA/releases/tag/v1.2.0
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

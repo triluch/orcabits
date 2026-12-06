@@ -7,7 +7,7 @@ description: >-
   can selectively apply suggested settings to slicer presets. An optional
   local MCP server lets compatible clients inspect the slicer and, if
   permitted, change settings. The server is off by default and can be
-  enabled in read-only mode.
+  enabled in read-only mode. The interface can follow OrcaSlicer's language or use a manual override.
 repository: https://github.com/Belik1982/orca-ai-assistant
 categories:
   - ai-and-automation
@@ -29,5 +29,7 @@ evidence:
     url: https://github.com/Belik1982/orca-ai-assistant/blob/0f23f3d50c83e9cbbf59860925cd35a9f80cf21a/orca_ai_assistant_any.py
   - label: Local MCP server release
     url: https://github.com/Belik1982/orca-ai-assistant/releases/tag/v3.1.0
-updated_at: "2026-11-27"
-reviewed_at: "2026-11-27"
+  - label: Slicer language synchronization
+    url: https://github.com/Belik1982/orca-ai-assistant/releases/tag/v3.2.2
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

@@ -1,0 +1,29 @@
+name: K3D Calibrators
+summary: Adds flow, pressure-advance, retraction, and dimensional-accuracy calibration tools to OrcaSlicer.
+description: >-
+  The maximum-flow tool reads values from OrcaSlicer presets and supports manual overrides.
+  The pressure-advance and retraction tools generate calibration towers for their respective settings.
+  The accuracy tool calculates XY scale and contour adjustments from measurements and applies them to a project copy.
+  All four tools are packaged in one plugin, with individual tabs that can be enabled separately.
+repository: https://github.com/dmitry-sorkin/k3d-orca-plugins
+categories:
+  - profiles-and-calibration
+status: experimental
+status_note: Upstream documents building and locally installing the combined wheel.
+installation:
+  method: source
+  url: https://github.com/dmitry-sorkin/k3d-orca-plugins/blob/HEAD/README.en.md
+  notes: Build the k3d-calibrators wheel with the supplied build script and install it through Plugins.
+compatibility:
+  orca_slicer: Upstream documents OrcaSlicer 2.5.2.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: Upstream documents automatic G-code preview on Windows; otherwise the plugin can show the generated file path.
+evidence:
+  - label: README and build instructions
+    url: https://github.com/dmitry-sorkin/k3d-orca-plugins/blob/dcd7aaabc0355054498c47ec943eb22e8615609b/README.en.md
+  - label: Combined plugin package
+    url: https://github.com/dmitry-sorkin/k3d-orca-plugins/tree/dcd7aaabc0355054498c47ec943eb22e8615609b/plugins/k3d-calibrators
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

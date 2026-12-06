@@ -1,0 +1,27 @@
+name: Orca HSW Studio
+summary: Designs bed-sized modular storage-wall tiles, connectors, and accessories inside OrcaSlicer.
+description: >-
+  The planner supports Honeycomb Storage Wall, openGrid, Multiboard, and IKEA SKÅDIS.
+  It splits walls into tiles for the active printer and can add cutouts for obstacles.
+  The panel generates connectors, clips, and multicolor labels for the chosen system.
+  A model on the current plate can also be adapted to snap onto the wall.
+repository: https://github.com/hdonin/orca-hsw-studio
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream documents Orca Cloud activation and publishes the single-file plugin.
+installation:
+  method: python
+  url: https://github.com/hdonin/orca-hsw-studio/blob/HEAD/orca_hsw_studio_any.py
+  notes: Install the Python file through Plugins or subscribe to Orca Honeycomb Storage Wall Studio through Orca Cloud.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or newer with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README and supported wall systems
+    url: https://github.com/hdonin/orca-hsw-studio/blob/eced51af1f79838b38f04ac6c1c4e703364eb363/README.md
+  - label: Installable plugin
+    url: https://github.com/hdonin/orca-hsw-studio/blob/eced51af1f79838b38f04ac6c1c4e703364eb363/orca_hsw_studio_any.py
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

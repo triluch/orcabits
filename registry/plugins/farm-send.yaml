@@ -6,7 +6,7 @@ description: >-
   matching plates on individual printers or all available printers together.
   It can save multiple sliced plates to a library and divide a production order
   among idle printers. Compatible printers can print only selected quantities
-  from labeled plates; the Centauri Carbon 2 prints whole plates.
+  from labeled plates; the Centauri Carbon 2 prints whole plates and can select a roll for single-filament jobs.
   The Maintenance tab tracks tasks due by print hours, elapsed days, or either.
   The plugin keeps printer access codes from OrcaSlicer presets in memory
   and removes any it saved to disk in older versions.
@@ -29,6 +29,6 @@ evidence:
   - label: README and installation
     url: https://github.com/mlugo-apx/orca-farm-send/blob/e5f4bb168f2c51ebb00405da57c7701a26f3b1fb/README.md
   - label: Release with the plugin file
-    url: https://github.com/mlugo-apx/orca-farm-send/releases/tag/v0.5.8
-updated_at: "2026-12-04"
-reviewed_at: "2026-12-04"
+    url: https://github.com/mlugo-apx/orca-farm-send/releases/tag/v0.6.1
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

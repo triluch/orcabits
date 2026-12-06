@@ -4,6 +4,7 @@ description: >-
   Drop in a 3MF from MakerWorld, PrusaSlicer, or a CAD tool.
   It preserves painted colors, modifiers, layer ranges, and plate names while replacing the source printer and process settings.
   Review each color's mapping and choose from your own filament presets or the system presets enabled for your printer.
+  The OrcaSlicer color picker supports solid colors and gradients.
   You can add or merge colors or export a separate project for each plate.
   You can edit the remembered filament, nozzle, process, and plate settings without changing OrcaSlicer's active selections.
 repository: https://github.com/Dragg30000/munch-3mf
@@ -25,6 +26,6 @@ evidence:
   - label: README and setup
     url: https://github.com/Dragg30000/munch-3mf/blob/17e8bcbc1ca98619e6b1a46fe64513d12cdb9125/README.md
   - label: Release with plugin file
-    url: https://github.com/Dragg30000/munch-3mf/releases/tag/v0.11.0
-updated_at: "2026-12-04"
-reviewed_at: "2026-12-04"
+    url: https://github.com/Dragg30000/munch-3mf/releases/tag/v0.13.0
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

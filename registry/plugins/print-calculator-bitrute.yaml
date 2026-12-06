@@ -5,6 +5,7 @@ description: >-
   It tracks material by color and includes electricity, printer wear, failures, labor, and packaging.
   Add your margin and tax to estimate the selling price per part.
   In multi-plate projects, the plugin retains each sliced plate's price and shows a project total.
+  Quotes can show or hide tax, print time, material type, and filament weight.
 repository: https://github.com/Bitrute/print-calculator
 categories:
   - analysis-and-costing
@@ -27,5 +28,7 @@ evidence:
     url: https://github.com/Bitrute/print-calculator/blob/d46d6e2cbf1dab344d9f331b079112665dc5da95/README.md
   - label: Release with installable plugin
     url: https://github.com/Bitrute/print-calculator/releases/tag/v2.10.0
-updated_at: "2026-11-25"
-reviewed_at: "2026-11-25"
+  - label: Quote display options
+    url: https://github.com/Bitrute/print-calculator/releases/tag/v2.13.0
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

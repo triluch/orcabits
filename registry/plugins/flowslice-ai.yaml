@@ -1,0 +1,27 @@
+name: FlowSlice AI
+summary: Adds a print-tuning chat tab that can read the current model and slicer profiles.
+description: >-
+  The assistant uses current model, printer, material, and process information when answering questions.
+  It supports several model providers and lets users configure their own OpenAI- or Anthropic-compatible endpoint.
+  Users can attach photos to a conversation with a vision-capable model.
+  The plugin can show model usage and reported cost, and it stores chat history locally.
+repository: https://github.com/FlowHack/FlowSlice-AI
+categories:
+  - ai-and-automation
+status: experimental
+status_note: Upstream publishes an early-version wheel and documents model provider setup.
+installation:
+  method: wheel
+  url: https://github.com/FlowHack/FlowSlice-AI/releases/tag/v0.1.3
+  notes: Install the flowslice_ai wheel through Plugins and configure a model provider in the tab.
+compatibility:
+  orca_slicer: Requires OrcaSlicer with Python plugin support.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README and provider configuration
+    url: https://github.com/FlowHack/FlowSlice-AI/blob/2c328353dcd5c0d4a142165acf502ae0a3528f73/README.md
+  - label: Wheel release
+    url: https://github.com/FlowHack/FlowSlice-AI/releases/tag/v0.1.3
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

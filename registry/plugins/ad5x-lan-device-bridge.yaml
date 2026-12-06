@@ -1,0 +1,28 @@
+name: AD5X LAN Device Bridge
+summary: Adds a local Device-tab interface for monitoring and controlling a LAN-enabled Flashforge AD5X.
+description: >-
+  The plugin hosts a local web interface that OrcaSlicer's Device tab can open.
+  The overview shows the camera, print progress, and heater readings.
+  It also provides controls for print jobs, motion, and the four IFS slots.
+  The files view browses jobs already on the printer and can start one with a selected slot mapping.
+repository: https://github.com/ketchupadx/orca-adx-plugin
+categories:
+  - printer-connectivity
+status: available
+status_note: The repository supplies a single-file plugin and documents how to connect its web interface to OrcaSlicer.
+installation:
+  method: python
+  url: https://github.com/ketchupadx/orca-adx-plugin#installation-orcaslicer
+  notes: Install ad5x_lan_bridge.py locally and point the printer preset's Device UI at the bridge.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or newer with Python plugins.
+  platforms: []
+  requires_custom_build: false
+  notes: Requires a Flashforge AD5X on the local network with LAN Mode enabled.
+evidence:
+  - label: README and setup
+    url: https://github.com/ketchupadx/orca-adx-plugin/blob/959f8121be439bddcda7ab415a901e28c73775fc2f4fe2f636f14c7193e8d12e/README.md
+  - label: Installable bridge
+    url: https://github.com/ketchupadx/orca-adx-plugin/blob/959f8121be439bddcda7ab415a901e28c73775fc2f4fe2f636f14c7193e8d12e/ad5x_lan_bridge.py
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"

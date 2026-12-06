@@ -1,0 +1,31 @@
+name: Wall-Anchored Slant Fin Supports
+summary: Builds removable diagonal supports from nearby walls instead of growing every support from the bed.
+description: >-
+  The slicing pipeline anchors diagonal fins in nearby walls beneath overhangs.
+  When a cavity has two opposing walls, it can use paired trusses instead.
+  The plugin honors painted support enforcers and blockers and can skip small circular holes.
+  OrcaSlicer's ordinary bed-bound supports can still cover regions the fins cannot reach.
+repository: https://github.com/n00b-3d/wall-slant-fin-support
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream provides the plugin and installation instructions; the documented verification uses a headless geometry test suite.
+installation:
+  method: python
+  url: https://github.com/n00b-3d/wall-slant-fin-support#quick-install-zero-dependencies--embedded-orcaslicer-python-312-only
+  notes: Follow the manual plugin-folder instructions for wall_slant_fin_supports.py or use the supplied installer.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or newer with the Python slicing pipeline.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream supplies installation paths for all three platforms.
+evidence:
+  - label: README and setup
+    url: https://github.com/n00b-3d/wall-slant-fin-support/blob/9c0579b7a5974f26c7b0bfdea1b070dbf64f19e90c4d18d3f3020c458451c986/README.md
+  - label: Installable plugin
+    url: https://github.com/n00b-3d/wall-slant-fin-support/blob/9c0579b7a5974f26c7b0bfdea1b070dbf64f19e90c4d18d3f3020c458451c986/wall_slant_fin_supports.py
+updated_at: "2026-12-06"
+reviewed_at: "2026-12-06"
