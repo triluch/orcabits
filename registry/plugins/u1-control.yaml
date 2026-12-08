@@ -1,15 +1,12 @@
 name: U1 Control
 summary: Adds a Snapmaker U1 control tab and print setup workflow to OrcaSlicer.
 description: >-
-  The plugin adds a printer tab with camera, four toolheads, RFID tags,
-  Spoolman data, file management, and firmware settings, and can show its
-  page in OrcaSlicer's Device tab through the printer agent. Its print workflow
-  matches project filaments to toolheads and adjusts U1 G-code before sending
-  jobs over the local network. When multiACE is active in supported modes,
-  the plugin leaves filament routing and G-code to multiACE. A guided setup
-  can discover the printer on the local network and test the connection.
-  On supported firmware the print setup warns about nozzle mismatches and previews toolhead colors on the sliced model.
-  The Toolheads card can load or unload several selected heads with one confirmation.
+  The Device tab can show the camera, toolheads, RFID tags, Spoolman data, files, and firmware settings.
+  Guided setup discovers the printer locally and tests the connection.
+  Print setup matches project filaments to toolheads and adjusts G-code for local jobs, leaving routing and G-code to multiACE in supported modes.
+  On supported firmware it warns about nozzle mismatches and previews toolhead colors on the sliced model.
+  The Printers tab shows progress, temperatures, and camera snapshots for saved printers.
+  Optional Snapmaker Cloud monitoring is experimental and read-only.
 repository: https://github.com/bloodf/u1control
 categories:
   - printer-connectivity
@@ -23,7 +20,7 @@ compatibility:
   orca_slicer: OrcaSlicer 2.5 or newer.
   platforms: []
   requires_custom_build: false
-  notes: Platform support is not specified.
+  notes: Platform support is not specified. Cloud monitoring requires Snapmaker Orca open and signed in on the same computer.
 evidence:
   - label: README
     url: https://github.com/bloodf/u1control/blob/fe8291b973469f617ec3ecb9efb4ca2c015ce8d9/README.md
@@ -39,5 +36,9 @@ evidence:
     url: https://github.com/bloodf/u1control/releases/tag/v0.21.0
   - label: Guided setup and discovery
     url: https://github.com/bloodf/u1control/releases/tag/v0.33.0
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-06"
+  - label: Optional Snapmaker Cloud monitoring
+    url: https://github.com/bloodf/u1control/releases/tag/v0.35.0
+  - label: Multi-printer status view
+    url: https://github.com/bloodf/u1control/releases/tag/v0.36.0
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

@@ -1,0 +1,28 @@
+name: Quality Analysis
+summary: Displays read-only print-quality diagnostics from exported OrcaSlicer G-code.
+description: >-
+  Select Quality Analysis in the slicing pipeline and export a G-code file.
+  A separate script action displays the latest diagnostics produced by the analysis.
+  The adapter does not modify G-code or contact a printer.
+  The analyzer requires text G-code and does not support binary G-code.
+repository: https://github.com/matthewj301/post-processing-scripts
+categories:
+  - analysis-and-costing
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream documents a local wheel build and tests it with an OrcaSlicer stand-in; native loading and export checks remain pending.
+installation:
+  method: source
+  url: https://github.com/matthewj301/post-processing-scripts/blob/HEAD/docs/orca_plugin_direction.md#analysis-adapter-2026-10-18
+  notes: Build with scripts/build_orca_plugin.py, install the resulting wheel from dist through Plugins, and select the read-only slicing step.
+compatibility:
+  orca_slicer: An OrcaSlicer build supporting the 2.5.0 alpha Python plugin API.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Build and installation instructions
+    url: https://github.com/matthewj301/post-processing-scripts/blob/b56c4154fb0eef8e3f506e5698abb5e7806a6cb2/README.md
+  - label: Adapter workflow and limitations
+    url: https://github.com/matthewj301/post-processing-scripts/blob/b56c4154fb0eef8e3f506e5698abb5e7806a6cb2/docs/orca_plugin_direction.md
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

@@ -1,0 +1,29 @@
+name: KRAP Red Zone Sync
+summary: Copies a printer's KRAP collision zones into the active OrcaSlicer printer preset.
+description: >-
+  The plugin reads zones from a Klipper or Kalico printer running KRAP.
+  It puts the zones into OrcaSlicer's toolhead collision volumes so the slicer can plan travel around them.
+  It can refresh when OrcaSlicer opens, the printer changes, or slicing starts.
+  A manual action reports synchronization results, and preset changes can be saved in OrcaSlicer.
+repository: https://github.com/SeeingREDTonight/KRAP
+categories:
+  - printer-connectivity
+  - profiles-and-calibration
+status: experimental
+status_note: Upstream documents the optional native helper and its required printer-side integration.
+installation:
+  method: python
+  url: https://github.com/SeeingREDTonight/KRAP/blob/HEAD/docs/slicer-export.md#pull-the-zones-into-orca-optional
+  notes: Install krap_orca.py through Plugins and connect to a printer with KRAP configured.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.1 or later.
+  platforms: []
+  requires_custom_build: false
+  notes: OrcaSlicer does not check movements inside firmware macros; those remain the responsibility of the printer-side KRAP integration.
+evidence:
+  - label: Zone sync and local installation
+    url: https://github.com/SeeingREDTonight/KRAP/blob/fb497eefc26e4e16d7f45a421af479d4da02b2a4/docs/slicer-export.md
+  - label: Installable Python helper
+    url: https://github.com/SeeingREDTonight/KRAP/blob/fb497eefc26e4e16d7f45a421af479d4da02b2a4/orca/krap_orca.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

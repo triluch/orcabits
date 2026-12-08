@@ -1,0 +1,29 @@
+name: Spoolman Bridge (AMS 3 Pro)
+summary: Tracks filament used by the AMS 3 Pro workflow in a self-hosted Spoolman instance.
+description: >-
+  This project supplies a patched Spoolman Bridge plugin for its four-spool AMS 3 Pro setup.
+  Configure the Spoolman server from the plugin's settings action.
+  The plugin associates OrcaSlicer filament presets with Spoolman data.
+  Its slicing integration reads estimated consumption for the spools used in a job.
+repository: https://github.com/tomfav/Active-Multifilament-System
+categories:
+  - filament-and-spool-management
+status: experimental
+status_note: Upstream documents using a patched script with the hardware project and provides Windows-specific local replacement steps.
+installation:
+  method: python
+  url: https://github.com/tomfav/Active-Multifilament-System/blob/HEAD/README.md
+  notes: Follow the Spoolman section to subscribe in Orca Cloud and apply the repository's replacement file.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 alpha or later with Python plugins.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The documented workflow uses a self-hosted Spoolman instance and the AMS 3 Pro hardware setup.
+evidence:
+  - label: Hardware project and Spoolman installation
+    url: https://github.com/tomfav/Active-Multifilament-System/blob/8526500ebc7cf01e42e92ea12d6b6e90261fd0ef/README.md
+  - label: Patched plugin source
+    url: https://github.com/tomfav/Active-Multifilament-System/blob/8526500ebc7cf01e42e92ea12d6b6e90261fd0ef/Spoolman_plugin/cloud_plugin-4c1e-6761-db57-75a96a9.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

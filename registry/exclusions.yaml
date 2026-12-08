@@ -1,4 +1,4 @@
-updated_at: "2026-12-06"
+updated_at: "2026-12-08"
 exclusions:
   - repository: https://github.com/zaosoula/orcaslicer-plugin-spoolman
     scope: repository
@@ -422,3 +422,86 @@ exclusions:
       - label: README and supported applications
         url: https://github.com/jakubwichnera87-byte/SpoolPilot/blob/32a6ebcbf4378fec8b14e6a07e33cc88c849bfe5/README.md
     reviewed_at: "2026-12-06"
+  - repository: https://github.com/ildargiv/orca-plugin-mcp
+    scope: repository
+    reason: out-of-scope
+    note: External MCP server that manages OrcaSlicer plugins; it installs into an MCP client and does not register with OrcaSlicer.
+    evidence:
+      - label: README, installation, and architecture
+        url: https://github.com/ildargiv/orca-plugin-mcp/blob/4cbbd712e048f619069c2817ae0f62316094a49e/README.md
+    reviewed_at: "2026-12-08"
+  - repository: https://github.com/Justalurker1213/u1-bridge
+    scope: repository
+    reason: out-of-scope
+    note: Installs printer profiles into Bambu Studio and runs a separate Node.js bridge; no OrcaSlicer plugin is installed.
+    evidence:
+      - label: Bambu Studio installation and requirements
+        url: https://github.com/Justalurker1213/u1-bridge/blob/0bda41f805b80a753da82dc532dede549c95455d/README.md
+    reviewed_at: "2026-12-08"
+  - repository: https://github.com/ErRoR7/u1-print-bridge
+    scope: repository
+    reason: out-of-scope
+    note: Standalone web and container workflow that slices via OrcaSlicer on the server; it does not install a slicer plugin.
+    evidence:
+      - label: README and container deployment
+        url: https://github.com/ErRoR7/u1-print-bridge/blob/4965f1a48590112f4e86ec5880d35e344a1ebb97/README.md
+    reviewed_at: "2026-12-08"
+  - repository: https://github.com/Summoned8891/Qidi_Fleet_Control
+    scope: repository
+    reason: out-of-scope
+    note: Standalone browser dashboard for QIDI fleets, installed as a Docker or Python service rather than an OrcaSlicer plugin.
+    evidence:
+      - label: README and deployment options
+        url: https://github.com/Summoned8891/Qidi_Fleet_Control/blob/3395a387b2d116e7a9a073b500977f767270eac5/README.md
+    reviewed_at: "2026-12-08"
+  - repository: https://github.com/jenchiers/brickscaler
+    scope: repository
+    reason: out-of-scope
+    note: Installs as a Claude skill and uses Fusion to export geometry for a slicer; no OrcaSlicer plugin is installed.
+    evidence:
+      - label: README and skill installation
+        url: https://github.com/jenchiers/brickscaler/blob/eea5042b8855548b32f1af286ddf307a7f8d300f/README.md
+    reviewed_at: "2026-12-08"
+  - repository: https://github.com/soumikpaul-lab/claude-3d-print-design
+    scope: repository
+    reason: out-of-scope
+    note: Installs in Claude and generates printable geometry or edits slicer project files from outside OrcaSlicer.
+    evidence:
+      - label: README and Claude workflow
+        url: https://github.com/soumikpaul-lab/claude-3d-print-design/blob/ea6c129c59c86601307358244ab219d7c7151c5d/README.md
+    reviewed_at: "2026-12-08"
+  - repository: https://github.com/IceD-cmd/Ultima-Q2
+    scope: repository
+    reason: out-of-scope
+    note: Installs printer-side tools and uses a printer preset with the built-in Moonraker agent; it does not ship a separate OrcaSlicer plugin.
+    evidence:
+      - label: README and OrcaSlicer setup
+        url: https://github.com/IceD-cmd/Ultima-Q2/blob/30117f07a064527d29e31fbf2e53c7c4dd9a7dab/README.md
+    reviewed_at: "2026-12-08"
+  - repository: https://github.com/HuyClo05/printhub
+    scope: repository
+    reason: out-of-scope
+    note: Self-hosted web workspace that uses OrcaSlicer as a slicing service; its printer agent runs separately on the printer network.
+    evidence:
+      - label: README and service architecture
+        url: https://github.com/HuyClo05/printhub/blob/c4e171b94e179cefca0889af5f8e3559a6440bdb/README.md
+    reviewed_at: "2026-12-08"
+  - repository: https://github.com/computernerder/sharkslicer
+    scope: repository
+    reason: out-of-scope
+    note: Fork of the slicer application; its printer-control customization is part of the fork, not distributed as an independently installable OrcaSlicer plugin.
+    evidence:
+      - label: Fork readme and customization
+        url: https://github.com/computernerder/sharkslicer/tree/d841c4af67d47997c9fc2b8a81c0a3d3bc4b1f1a
+    reviewed_at: "2026-12-08"
+  - repository: https://github.com/ajani190819-ops/support-fins
+    scope: plugin
+    plugin_id: support-fins
+    reason: duplicate
+    note: Another adapter for the already listed Support Fins project; retains the same geometry engine and does not establish a separate maintained product.
+    evidence:
+      - label: Support Fins adapter and install flow
+        url: https://github.com/ajani190819-ops/support-fins/blob/2b1b810422aa795e3635adc170af13cb24ac7475/support-fins/plugins/orca/README.md
+      - label: Listed Support Fins project
+        url: https://github.com/gittrahan/support-fins
+    reviewed_at: "2026-12-08"

@@ -7,14 +7,14 @@ description: >-
   The current release has no prebuilt 2.x archive and must be built from source
   into a plugin file. The author reports daily use on Windows 10/11 with an
   Elegoo Centauri Carbon; macOS and Linux are unsupported by the plate loader.
-repository: https://github.com/ValenokMC/OrcaSlicer-Calibration-Plugin
+repository: https://github.com/ValenokMC/Filament-Lab
 categories:
   - profiles-and-calibration
 status: experimental
 status_note: Preview release; verified end to end on Windows with one printer, and no 2.x release archive is published.
 installation:
   method: source
-  url: https://github.com/ValenokMC/OrcaSlicer-Calibration-Plugin#install
+  url: https://github.com/ValenokMC/Filament-Lab#install
   notes: Build the single plugin file from source; there is no 2.x release archive.
 compatibility:
   orca_slicer: OrcaSlicer 2.5; older versions lack the required plugin API.
@@ -24,6 +24,6 @@ compatibility:
   notes: Windows 10/11 is used daily; macOS and Linux are unsupported by the current plate loader.
 evidence:
   - label: README
-    url: https://github.com/ValenokMC/OrcaSlicer-Calibration-Plugin/blob/main/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+    url: https://github.com/ValenokMC/Filament-Lab/blob/aaab03c84a520595bf87c6cfff7feba827306797/README.md
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

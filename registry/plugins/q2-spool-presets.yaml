@@ -1,0 +1,29 @@
+name: Q2 Spool Presets
+summary: Makes the spools loaded in a Qidi Q2 Box available as filament presets in OrcaSlicer.
+description: >-
+  The Q2 Box tab reads which spools the q2-offload printer setup reports.
+  It installs a filament preset for each loaded spool.
+  Presets update when the printer connects and while the tab is open.
+  The separately configured printer-side system handles the Box and tracks the loaded spools.
+repository: https://github.com/cedbossneo/q2-offload
+categories:
+  - filament-and-spool-management
+  - profiles-and-calibration
+status: available
+status_note: Upstream supplies a single installable Python file and documents the required Q2 and Box configuration.
+installation:
+  method: python
+  url: https://github.com/cedbossneo/q2-offload/blob/HEAD/docs/install/slicer.md
+  notes: Install q2_spool_presets.py through Plugins, enable it, and follow the Q2 Box setup in the slicer guide.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later.
+  platforms: []
+  requires_custom_build: false
+  notes: Requires a Qidi Q2 with a Box configured through q2-offload.
+evidence:
+  - label: Slicer setup and installation
+    url: https://github.com/cedbossneo/q2-offload/blob/785336a50477f82d7cfe720d793afbcb6eb3b71f/docs/install/slicer.md
+  - label: Installable Python plugin
+    url: https://github.com/cedbossneo/q2-offload/blob/785336a50477f82d7cfe720d793afbcb6eb3b71f/slicer/orca/plugins/q2_spool_presets.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

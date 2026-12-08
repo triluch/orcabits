@@ -1,0 +1,34 @@
+name: Design Hub
+summary: Sends OrcaSlicer jobs to shared Bambu Lab printers reserved through Studio Manager.
+description: >-
+  Members sign in through a browser and see the printers they can reserve, with status, filament, and camera information.
+  The plugin submits the sliced job to Studio Manager.
+  The server checks the reservation and print duration before forwarding the job to a Bambu Fleet Hub or Bambuddy.
+  When a job needs technician approval, OrcaSlicer shows the reason before submission can proceed.
+repository: https://github.com/Zepherian04/studio-manager-print-farm
+categories:
+  - printer-connectivity
+  - monitoring-and-print-farms
+status: experimental
+status_note: Earlier versions were tested in OrcaSlicer on Windows and Linux; upstream has not tested the current version in a real OrcaSlicer build.
+installation:
+  method: python
+  url: https://github.com/Zepherian04/studio-manager-print-farm/blob/HEAD/docs/install-orcaslicer.md
+  notes: Download the site-specific installer from a Studio Manager instance with the print farm module configured.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.1 or later with experimental printer agents enabled.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream provides installers for Windows, macOS, and Linux with the Flathub build. The macOS installer is untested.
+evidence:
+  - label: README, architecture, and test scope
+    url: https://github.com/Zepherian04/studio-manager-print-farm/blob/51e7adff58e1fc8a9693e24f2264136bfd090199/README.md
+  - label: Server module setup and installer delivery
+    url: https://github.com/Zepherian04/studio-manager-print-farm/blob/51e7adff58e1fc8a9693e24f2264136bfd090199/docs/install-studio-manager.md
+  - label: OrcaSlicer printer-agent source
+    url: https://github.com/Zepherian04/studio-manager-print-farm/blob/51e7adff58e1fc8a9693e24f2264136bfd090199/orca-plugin/print_farm.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

@@ -1,0 +1,30 @@
+name: Flashforge Cloud for OrcaSlicer
+summary: Sends prints to a Creator 5 Pro through Flashforge Cloud from OrcaSlicer on Apple Silicon.
+description: >-
+  The printer agent submits sliced 3MF files and previews through the signed-in Flashforge account.
+  Its C5 Pro tab shows four toolheads, temperatures, progress, and the camera.
+  The tab also offers light and print controls, material synchronization, and file and timelapse lists.
+  The plugin expects one printer bound to the account.
+repository: https://github.com/Antonilphoto/flashforge-cloud-for-orcaslicer
+categories:
+  - printer-connectivity
+  - monitoring-and-print-farms
+status: experimental
+status_note: Upstream publishes an Apple Silicon installer and reports confirmed connections on M1 Pro and M4 Pro.
+installation:
+  method: native
+  url: https://github.com/Antonilphoto/flashforge-cloud-for-orcaslicer/releases/latest
+  notes: Extract the installer ZIP, quit OrcaSlicer, and run the installer. Sign in through the C5 Pro tab after reopening OrcaSlicer.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.3 with the experimental printer-agent API.
+  platforms:
+    - macos
+  requires_custom_build: false
+  notes: Requires Apple Silicon and macOS 26.0 or later. The installer uses an ad-hoc signature and is not notarized.
+evidence:
+  - label: README and compatibility notes
+    url: https://github.com/Antonilphoto/flashforge-cloud-for-orcaslicer/blob/82c50cb5f1f5954d410d665d7b1ed7b1203ed248/README.md
+  - label: Installer and release notes
+    url: https://github.com/Antonilphoto/flashforge-cloud-for-orcaslicer/releases/tag/v0.5.20
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

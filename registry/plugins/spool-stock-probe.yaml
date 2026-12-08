@@ -27,4 +27,4 @@ evidence:
   - label: Separately installable probe
     url: https://github.com/jwilss/spool-stock/blob/421a0c716abbde8a84b4e19c8094695cb426fe49/orca-plugin/probe/spoolstock_probe.py
 updated_at: "2026-11-20"
-reviewed_at: "2026-11-20"
+reviewed_at: "2026-12-08"

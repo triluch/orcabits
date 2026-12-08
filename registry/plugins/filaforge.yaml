@@ -1,0 +1,33 @@
+name: FilaForge
+summary: Builds filament presets from technical datasheets, public databases, and your own OrcaSlicer calibration results.
+description: >-
+  FilaForge shows where each suggested setting comes from and prioritizes your measurements.
+  It can save a new filament preset without replacing the original and write selected settings to Spoolman.
+  Before printing, it checks sliced G-code for flow, retraction, and available filament by slot.
+  Its preset history lets you compare and restore previous values.
+repository: https://github.com/xtronets/filaforge
+categories:
+  - profiles-and-calibration
+  - filament-and-spool-management
+  - analysis-and-costing
+status: available
+status_note: Upstream publishes a wheel and documents automated tests in OrcaSlicer on Linux.
+installation:
+  method: wheel
+  url: https://github.com/xtronets/filaforge/releases/latest
+  notes: Install filaforge_any.whl through Plugins, activate it, and restart OrcaSlicer.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream lists Windows, macOS, and Linux support. The tests that start OrcaSlicer run on Linux.
+evidence:
+  - label: README, installation, and platform coverage
+    url: https://github.com/xtronets/filaforge/blob/0ef163062e4042ca00b1001f758745404a78c5e2/README.en.md
+  - label: Installable wheel
+    url: https://github.com/xtronets/filaforge/releases/tag/v0.9.6
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

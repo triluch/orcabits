@@ -1,11 +1,11 @@
-updated_at: 2026-12-06
-checked_at: 2026-12-06
+updated_at: 2026-12-08
+checked_at: 2026-12-08
 repositories:
   0xpraet0rian/orca-colorsplitter:
-    stars: 1
+    stars: 2
     archived: false
   0xpraet0rian/orca-elegoo-cc2-cloud:
-    stars: 1
+    stars: 2
     archived: false
   aaronphifer/fitfix:
     stars: 0
@@ -13,11 +13,17 @@ repositories:
   adilo-maker/task-multiplier:
     stars: 1
     archived: false
+  adityagaur77/next-step-26:
+    stars: 0
+    archived: false
   ahmedbebars/klipper-sync:
     stars: 0
     archived: false
   ahmedbebars/print-memory:
     stars: 1
+    archived: false
+  ajani190819-ops/tests:
+    stars: 0
     archived: false
   alexx-powered/layer-time-smoother:
     stars: 0
@@ -31,7 +37,13 @@ repositories:
   androettojuan/orca-nube-creality-anycubic:
     stars: 0
     archived: false
+  angelescalonabueno/platelink:
+    stars: 0
+    archived: false
   antedfff5/non-planar-orca-slicer-plugin:
+    stars: 2
+    archived: false
+  antonilphoto/flashforge-cloud-for-orcaslicer:
     stars: 0
     archived: false
   bacoj913/arrange-plugin-for-orca-slicer:
@@ -55,14 +67,17 @@ repositories:
   bastimila/tigertag-orca-plugin:
     stars: 0
     archived: false
-  belik1982/orca-ai-assistant:
+  beiri/bambu-connect-plugin:
     stars: 0
+    archived: false
+  belik1982/orca-ai-assistant:
+    stars: 1
     archived: false
   ben0551/orca-3mf-converter:
     stars: 0
     archived: false
   ben0551/orca-flashforge-c5:
-    stars: 2
+    stars: 3
     archived: false
   benjamedinam/replix-check:
     stars: 0
@@ -74,10 +89,10 @@ repositories:
     stars: 1
     archived: false
   bloodf/embedder:
-    stars: 2
+    stars: 3
     archived: false
   bloodf/kobracontrol:
-    stars: 10
+    stars: 11
     archived: false
   bloodf/orca_organizer:
     stars: 4
@@ -86,10 +101,10 @@ repositories:
     stars: 2
     archived: false
   bloodf/spooler:
-    stars: 10
+    stars: 11
     archived: false
   bloodf/u1control:
-    stars: 13
+    stars: 15
     archived: false
   bmelton/flotilla:
     stars: 1
@@ -115,6 +130,9 @@ repositories:
   cathome1/orcacubic:
     stars: 1
     archived: false
+  cedbossneo/q2-offload:
+    stars: 21
+    archived: false
   cheeky-bastard/adaptive_temperature-orcaslicer_plugin:
     stars: 1
     archived: false
@@ -135,6 +153,9 @@ repositories:
     archived: false
   cichr/laserca-orcaslicer_plugin:
     stars: 3
+    archived: false
+  cl-tim/klippee-web:
+    stars: 0
     archived: false
   cmalcantara/bambuqueue:
     stars: 0
@@ -170,7 +191,7 @@ repositories:
     stars: 2
     archived: false
   desishe/qidi-box-sync:
-    stars: 3
+    stars: 4
     archived: false
   dhumpf/orca-git-sync:
     stars: 1
@@ -230,7 +251,7 @@ repositories:
     stars: 7
     archived: false
   fleeceflames/orca_makerworld_importer:
-    stars: 1
+    stars: 2
     archived: false
   fleeceflames/orca_print_advisor:
     stars: 0
@@ -241,7 +262,13 @@ repositories:
   flowhack/flowslice-ai:
     stars: 1
     archived: false
+  flowhack/hackretraction:
+    stars: 1
+    archived: false
   fraqtl/orca-ams-custom-profiles:
+    stars: 0
+    archived: false
+  ftvkyo/keycap:
     stars: 0
     archived: false
   furutsubaki/orcaslicer-hole-reinforcement-plugin:
@@ -259,8 +286,11 @@ repositories:
   ghsvilela/ff-3mf-converter:
     stars: 15
     archived: false
+  ghzserg/zmod_orca:
+    stars: 0
+    archived: false
   gittrahan/support-fins:
-    stars: 1131
+    stars: 1141
     archived: false
   gnugiminot/platepilot-orcaslicer:
     stars: 1
@@ -275,7 +305,10 @@ repositories:
     stars: 0
     archived: false
   gwebster-r/kobra-van-kenorca:
-    stars: 1
+    stars: 2
+    archived: false
+  hahihula/printspots:
+    stars: 3
     archived: false
   halbgefressen/wave-overhangs-orca-plugin:
     stars: 1
@@ -301,11 +334,14 @@ repositories:
   hdonin/orca-hsw-studio:
     stars: 0
     archived: false
+  hdonin/orca-image-to-3mf-studio:
+    stars: 0
+    archived: false
   hdonin/orca-mechanical-parts-studio:
     stars: 0
     archived: false
   heberdiafet/flashforge-monitor:
-    stars: 0
+    stars: 1
     archived: false
   heydemoura/creality-orca-integration:
     stars: 2
@@ -321,6 +357,9 @@ repositories:
     archived: false
   ianloic/anycubic-orca-plugin:
     stars: 3
+    archived: false
+  jazzcat007/first-layer-pattern-lab:
+    stars: 0
     archived: false
   jeffersonraimon/filamentstandard:
     stars: 0
@@ -341,6 +380,9 @@ repositories:
     stars: 1
     archived: false
   jwilss/spool-stock:
+    stars: 0
+    archived: false
+  kaguya-dev/tetolator:
     stars: 0
     archived: false
   kainpl/orca-bamdude:
@@ -388,8 +430,11 @@ repositories:
   marcopiazza83/print-doctor:
     stars: 0
     archived: false
+  matthewj301/post-processing-scripts:
+    stars: 0
+    archived: false
   maxellis/orcaslicer-mcp:
-    stars: 137
+    stars: 138
     archived: false
   micatlkw/waveoverhangsplugin:
     stars: 0
@@ -436,6 +481,12 @@ repositories:
   nokoliko/kobrax_plugin:
     stars: 0
     archived: false
+  odggg/orca-arc-overhangs:
+    stars: 2
+    archived: false
+  oishiicha/openpolyprint:
+    stars: 0
+    archived: false
   okamisolutions/kobra3v2-orca-plugin:
     stars: 0
     archived: false
@@ -446,7 +497,7 @@ repositories:
     stars: 1
     archived: false
   persano/bamboo-network-plugin:
-    stars: 31
+    stars: 33
     archived: false
   persano/smooth-z-wall-speed-plugin:
     stars: 2
@@ -461,6 +512,9 @@ repositories:
     stars: 0
     archived: false
   qbbyybyby/kobra-x-acceleration:
+    stars: 0
+    archived: false
+  recoi1er/orcaslicer-25-mcp:
     stars: 0
     archived: false
   rjaudas/orcaslicer-lan-cameras:
@@ -487,10 +541,16 @@ repositories:
   ruivalim/orca-profiles-git:
     stars: 0
     archived: false
+  rukasos/workbench-orca-kobra-x:
+    stars: 0
+    archived: false
   runtimerangervs/warrig-orcaslicer-plugin:
     stars: 2
     archived: false
   schirrel/orcaslicer-plugin-custom-gcode:
+    stars: 0
+    archived: false
+  seeingredtonight/krap:
     stars: 0
     archived: false
   shiratsuyudachi/multicolor-batching:
@@ -532,6 +592,12 @@ repositories:
   thijse/orcaslicer-plugin-prusa:
     stars: 0
     archived: false
+  thompsonfabco/spoolwarden:
+    stars: 1
+    archived: false
+  tomfav/active-multifilament-system:
+    stars: 1
+    archived: false
   tommasobbianchi/interfinity-orca-plugin:
     stars: 0
     archived: false
@@ -553,7 +619,7 @@ repositories:
   ushmask/flashforge-device-tab:
     stars: 2
     archived: false
-  valenokmc/orcaslicer-calibration-plugin:
+  valenokmc/filament-lab:
     stars: 1
     archived: false
   venku122/printlint:
@@ -584,10 +650,16 @@ repositories:
     stars: 0
     archived: false
   xalies/orcabricks:
-    stars: 30
+    stars: 32
+    archived: false
+  xanjip32/openprintdeck:
+    stars: 0
     archived: false
   xnovosx/kobra-spoolman:
     stars: 2
+    archived: false
+  xtronets/filaforge:
+    stars: 3
     archived: false
   yahya-tamur/orca_slicer_to_prusa_usb:
     stars: 0
@@ -598,10 +670,16 @@ repositories:
   yazdannl/orcad-plugin:
     stars: 6
     archived: false
+  yugo-dev/orca-svg-ring-infill:
+    stars: 0
+    archived: false
   zacharyinserra/support_probe:
     stars: 0
     archived: false
   zed-0xff/orca-edit-in-blender:
+    stars: 0
+    archived: false
+  zepherian04/studio-manager-print-farm:
     stars: 0
     archived: false
   zfdt/orca-vendor-source-plugin:

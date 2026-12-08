@@ -1,0 +1,32 @@
+name: Anycubic Cloud Workbench
+summary: Adds an Anycubic Cloud dashboard and color-mapped print submission for the Kobra X.
+description: >-
+  This fork of Anycubic Cloud adds a dashboard for print progress, temperatures, and the live camera.
+  Its print dialog maps project colors to ACE Pro channels and lets you choose calibration options.
+  It can browse and start jobs already saved on the printer, a USB drive, or in the cloud.
+  The documented Windows setup creates a printer preset that sends jobs through the plugin's local bridge.
+repository: https://github.com/rukasos/workbench-orca-kobra-x
+categories:
+  - printer-connectivity
+  - monitoring-and-print-farms
+status: available
+status_note: Upstream ships the plugin and a documented Windows installer in the repository.
+installation:
+  method: python
+  url: https://github.com/rukasos/workbench-orca-kobra-x#quick-installation-1-click-on-windows
+  notes: Use the repository's Windows installer and activate the plugin. The guided sign-in can read the user's Anycubic Slicer Next login from its local logs.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later with Python plugins.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The repository documents sign-in on macOS and Linux, but the bundled installer is Windows-only. Disable other plugins that use the same local bridge port.
+evidence:
+  - label: Upstream credit, features, and setup
+    url: https://github.com/rukasos/workbench-orca-kobra-x/blob/1bd812769249efc68d6bcc3d2acbf1b282070c33/README.md
+  - label: Installable plugin source
+    url: https://github.com/rukasos/workbench-orca-kobra-x/blob/1bd812769249efc68d6bcc3d2acbf1b282070c33/anycubic_cloud_workbench.py
+  - label: Eight-channel ACE Pro support
+    url: https://github.com/rukasos/workbench-orca-kobra-x/releases/tag/v1.5.5
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

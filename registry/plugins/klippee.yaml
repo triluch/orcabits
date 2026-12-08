@@ -1,0 +1,30 @@
+name: Klippee
+summary: Backs up OrcaSlicer presets to Klippee and restores them after review.
+description: >-
+  Pair OrcaSlicer with a Klippee account or server using a code from Orca Workspace.
+  The plugin can back up the local preset library or save the active printer, process, and filament setup.
+  The restore view shows the changes before it writes them.
+  It keeps replaced local presets in a rollback folder and asks for an OrcaSlicer restart after restoring.
+repository: https://github.com/cl-tim/klippee-web
+categories:
+  - profiles-and-calibration
+  - workflow-and-integrations
+status: available
+status_note: Upstream publishes a local Python file and documents Windows verification in OrcaSlicer.
+installation:
+  method: python
+  url: https://github.com/cl-tim/klippee-web/blob/HEAD/docs/guides/orcaslicer-plugin.md
+  notes: Install klippee_orca.py through Plugins, then pair it with the Klippee website or a compatible self-hosted instance.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.2 per the installation guide.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The published OrcaSlicer verification describes Windows.
+evidence:
+  - label: Installation, backup, and restore guide
+    url: https://github.com/cl-tim/klippee-web/blob/b281b79e72179952d0cd3cf878182ba70b476a7e/docs/guides/orcaslicer-plugin.md
+  - label: Installable Python plugin
+    url: https://github.com/cl-tim/klippee-web/blob/b281b79e72179952d0cd3cf878182ba70b476a7e/public/install/klippee_orca.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

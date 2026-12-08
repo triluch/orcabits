@@ -27,4 +27,4 @@ evidence:
   - label: Release with plugin wheel
     url: https://github.com/d-carrigg/mesh-splitter/releases/tag/v0.3.21
 updated_at: "2026-11-25"
-reviewed_at: "2026-11-25"
+reviewed_at: "2026-12-08"
