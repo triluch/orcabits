@@ -1,11 +1,12 @@
 name: 3D Maker Generators
 summary: Turns images into multicolor models or paints them onto existing meshes.
 description: >-
-  Generators turn artwork into printable trays, tokens, keychains, and other shapes with separate parts for each color.
+  Generators turn artwork into trays, signs, soap-holder plates, and other printable shapes with separate parts for each color.
   The painting tool projects artwork onto an STL or 3MF without changing its shape.
   The OrcaSlicer tab reads the active filament slots and lets you map colors before exporting.
   Send to plate imports a multicolor 3MF with those assignments; use Import geometry only to keep objects already on the plate.
   Flat models can carry selected colors through the base instead of placing them only on top.
+  They can also add a flush background pattern such as wood grain, stripes, or honeycomb.
 repository: https://github.com/MagnusPerditor/3DMakerGenerators
 categories:
   - modeling-and-textures
@@ -29,6 +30,6 @@ evidence:
   - label: Plugin source
     url: https://github.com/MagnusPerditor/3DMakerGenerators/blob/db9139285221b45043950ca59669ecea56368ea1/plugin/plugin_template.py
   - label: Release with the plugin artifact
-    url: https://github.com/MagnusPerditor/3DMakerGenerators/releases/tag/v2.0.1
-updated_at: "2026-11-25"
-reviewed_at: "2026-11-25"
+    url: https://github.com/MagnusPerditor/3DMakerGenerators/releases/tag/v2.1.0
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

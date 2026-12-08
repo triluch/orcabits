@@ -1,0 +1,32 @@
+name: Z-Mod Printer Agent
+summary: Sends prints to Flashforge printers running Z-Mod and shows their status in OrcaSlicer.
+description: >-
+  The agent connects over the local network to Z-Mod's Moonraker service.
+  The native print dialog can map filaments and send either G-code or a sliced 3MF.
+  The Device tab shows temperatures, print progress, and the camera and can pause, resume, or cancel a print.
+  Supported multicolor printers can also report slots and load or unload filament.
+repository: https://github.com/ghzserg/zmod_orca
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+status: experimental
+status_note: Upstream reports basic integration testing on Creator 5 Pro; other models and newer features still need hardware testing.
+installation:
+  method: python
+  url: https://github.com/ghzserg/zmod_orca/releases/latest
+  notes: Install zmod_orca_any.py from the release or subscribe in Plugin Hub. Enable experimental printer agents and configure the Moonraker connection.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.3 or later with Python printer-agent support.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream declares Windows, macOS, and Linux support with incomplete test coverage. Requires Z-Mod on Adventurer 5M or 5M Pro, AD5X, Creator 5, or Creator 5 Pro.
+evidence:
+  - label: README, supported printers, and setup
+    url: https://github.com/ghzserg/zmod_orca/blob/a0ede621ae2c1cafa794a01d45325a35528b1926/README.md
+  - label: Installable Python release
+    url: https://github.com/ghzserg/zmod_orca/releases/tag/v0.1.6
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

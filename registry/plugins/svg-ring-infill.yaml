@@ -1,0 +1,31 @@
+name: SVG Ring Infill
+summary: Turns SVG outlines into bands of infill around the drawn lines.
+description: >-
+  Select this slicing step to replace sparse infill with rings that follow the outlines of an SVG.
+  The settings preview lets you move, rotate, and scale the pattern before slicing.
+  You can set different SVGs and ring spacing for objects on the same plate.
+  If you leave spacing on automatic, it follows the infill density set in OrcaSlicer.
+repository: https://github.com/Yugo-Dev/orca-svg-ring-infill
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream publishes an installable ZIP and reports testing a macOS development build.
+installation:
+  method: python
+  url: https://github.com/Yugo-Dev/orca-svg-ring-infill/releases/latest
+  notes: Extract the ZIP, install svg_ring_infill.py through Plugins, and activate it. The first run needs internet access to install dependencies.
+compatibility:
+  orca_slicer: Tested on OrcaSlicer 2.6.0-dev. OrcaSlicer 2.5 is unverified.
+  platforms:
+    - macos
+    - windows
+    - linux
+  requires_custom_build: false
+  notes: Upstream documents installation on all three platforms and reports testing macOS.
+evidence:
+  - label: README, installation, and test scope
+    url: https://github.com/Yugo-Dev/orca-svg-ring-infill/blob/99905a62185dba081552f5f0182f0d8a5cb16c0a/README.md
+  - label: Packaged plugin
+    url: https://github.com/Yugo-Dev/orca-svg-ring-infill/releases/tag/v0.3.4
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

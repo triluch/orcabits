@@ -1,12 +1,12 @@
 name: Kobra Control
-summary: Adds LAN printing and a control dashboard for Anycubic Kobra printers.
+summary: Adds printing and a control dashboard for Anycubic Kobra printers on the LAN or through Anycubic Cloud.
 description: >-
   The plugin registers a printer agent for OrcaSlicer's Print and Send dialogs
   and adds a Kobra Control tab with status, camera, files, and ACE slot data.
   It also documents Spoolman integration and controls for the local printer.
   It can share ACE slot data with Spooler without opening a second connection to the printer.
-  On the Kobra S1 Max, the tab displays the chamber temperature when the printer reports it.
-  Upstream lists Kobra X as verified and Kobra 3, S1, and 4 variants as experimental.
+  Setup can add Anycubic Cloud printers and show live video on supported models.
+  The Printers tab shows local and cloud jobs together, and supported Rinkhals printers can connect through Moonraker.
 repository: https://github.com/bloodf/kobracontrol
 categories:
   - printer-connectivity
@@ -20,7 +20,7 @@ compatibility:
   orca_slicer: Stock OrcaSlicer 2.5.0 or newer; upstream supports the renamed printer IDs in OrcaSlicer 2.6 development builds.
   platforms: []
   requires_custom_build: false
-  notes: A tested operating-system matrix is not stated.
+  notes: The cloud camera is unavailable on Linux. Some controls are disabled or experimental through Anycubic Cloud or Rinkhals.
 evidence:
   - label: README
     url: https://github.com/bloodf/kobracontrol/blob/c414db4f36d4c96f2b232c368ad6cfe56e3d0408/README.md
@@ -32,5 +32,9 @@ evidence:
     url: https://github.com/bloodf/kobracontrol/releases/tag/v0.14.0
   - label: OrcaSlicer 2.6 printer recognition
     url: https://github.com/bloodf/kobracontrol/releases/tag/v0.25.2
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-06"
+  - label: Anycubic Cloud and shared printer status
+    url: https://github.com/bloodf/kobracontrol/releases/tag/v0.28.0
+  - label: Cloud and Rinkhals control limits
+    url: https://github.com/bloodf/kobracontrol/releases/tag/v0.27.1
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

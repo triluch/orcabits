@@ -4,8 +4,8 @@ description: >-
   Runs the printfins.com geometry engine on the model being sliced and merges
   generated fin cross-sections into OrcaSlicer's layer polygons. Fins follow
   model transforms when resliced, and the plugin can skip objects that already
-  have OrcaSlicer supports enabled. The settings page exposes the fin controls
-  in OrcaSlicer. The plugin must be enabled in the process preset, and automatic
+  have OrcaSlicer supports enabled. The settings page can add feet where model-supported fins reach the build plate.
+  The plugin must be enabled in the process preset, and automatic
   brim behavior can differ from a model with fins already included.
 repository: https://github.com/gittrahan/support-fins
 categories:
@@ -27,5 +27,7 @@ evidence:
     url: https://github.com/gittrahan/support-fins/blob/529d28b4cd35fc32a236bd4a4af9963ce47b4ecf/plugins/orca/README.md
   - label: Orca Cloud listing
     url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/42520a1e-e6fd-47d6-956f-e18c2e108522
-updated_at: "2026-11-20"
-reviewed_at: "2026-11-20"
+  - label: Release with optional build-plate feet
+    url: https://github.com/gittrahan/support-fins/releases/tag/v1.0.16
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

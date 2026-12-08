@@ -1,0 +1,33 @@
+name: OpenPolyPrint Bridge
+summary: Sends OrcaSlicer job data and presets to OpenPolyPrint for analysis.
+description: >-
+  Connect the plugin to a running OpenPolyPrint server using the address from its Slicer Bridge page.
+  The server can receive exported G-code and information about slicer presets and settings.
+  OpenPolyPrint can use the submitted data for an AI review if a Gemini API key has been configured there.
+  The server's dashboard shows which slicer instances are connected.
+repository: https://github.com/OishiiCha/OpenPolyPrint
+categories:
+  - analysis-and-costing
+  - ai-and-automation
+  - workflow-and-integrations
+status: available
+status_note: Upstream supplies the native Python plugin and documents deployment through a companion server.
+installation:
+  method: python
+  url: https://github.com/OishiiCha/OpenPolyPrint/blob/HEAD/orcaslicer-plugin/README.md#install-on-the-orcaslicer-machine
+  notes: Obtain the installer or plugin file from the OpenPolyPrint Slicer Bridge page and follow its connection instructions.
+compatibility:
+  orca_slicer: OrcaSlicer with Python plugin support.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream documents Windows, macOS, and Linux setup. OpenPolyPrint must be reachable from the slicer.
+evidence:
+  - label: Installation and shared slicer data
+    url: https://github.com/OishiiCha/OpenPolyPrint/blob/343a409698490012086713b9166b762eabab8f99/orcaslicer-plugin/README.md
+  - label: Native OrcaSlicer plugin
+    url: https://github.com/OishiiCha/OpenPolyPrint/blob/343a409698490012086713b9166b762eabab8f99/orcaslicer-plugin/OpenPolyPrintBridge/plugin.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

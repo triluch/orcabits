@@ -3,9 +3,9 @@ summary: Converts multicolor SVG artwork into filament-assigned printable parts 
 description: >-
   SVG Multicolor converts SVG colors into aligned printable parts with filament assignments and an optional base.
   It can project decals onto curved objects as OrcaSlicer color painting or apply raised or inlaid artwork to a saved project.
-  The plugin can trace PNG or JPG images into flat SVG colors and generate lettering from a font.
-  A stepped relief can use a separate height for each color.
-  Applying artwork updates or copies a saved project rather than changing an unsaved plate directly.
+  The plugin can trace PNG or JPG images, generate lettering and QR codes, and use separate heights for each color.
+  Several designs can be applied together as engraving, embossing, or press-fit inlays.
+  It updates or copies a saved project and can restore a project backup from its tab.
 repository: https://github.com/opoeta/orca-svg-multicor
 categories:
   - modeling-and-textures
@@ -26,5 +26,7 @@ evidence:
     url: https://github.com/opoeta/orca-svg-multicor/releases/tag/v3.19.0
   - label: Image tracing, lettering, and relief
     url: https://github.com/opoeta/orca-svg-multicor/releases/tag/v3.21.0
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-06"
+  - label: Multiple designs, engraving, and project restore
+    url: https://github.com/opoeta/orca-svg-multicor/releases/tag/v3.22.0
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

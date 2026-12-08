@@ -1,0 +1,28 @@
+name: Keycap Layers
+summary: Slices Keycap 3MF exports from their traced model layers instead of their placement meshes.
+description: >-
+  Keycap exports a 3MF with layer contours traced directly from its model.
+  The plugin reads those contours when OrcaSlicer slices the object.
+  It substitutes the traced polygons before wall and infill generation.
+  The original mesh remains useful for arranging the part on the plate and editing the project.
+repository: https://github.com/ftvkyo/keycap
+categories:
+  - toolpaths-and-gcode
+  - modeling-and-textures
+status: experimental
+status_note: Upstream provides a local plugin file and reports testing against a stand-in rather than live OrcaSlicer.
+installation:
+  method: python
+  url: https://github.com/ftvkyo/keycap/blob/HEAD/orca/keycap_layers.py
+  notes: Install keycap_layers.py through Plugins, select it in the process slicing pipeline, and open a Keycap 3MF with traced layers.
+compatibility:
+  orca_slicer: Written against the OrcaSlicer 2.5.1 Python plugin API.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Plugin source, installation, and limits
+    url: https://github.com/ftvkyo/keycap/blob/cc4f52379caf045004622c6437e9cefcf01ed859/orca/keycap_layers.py
+  - label: Companion Keycap project
+    url: https://github.com/ftvkyo/keycap/blob/cc4f52379caf045004622c6437e9cefcf01ed859/README.md
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

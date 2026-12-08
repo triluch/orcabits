@@ -1,12 +1,10 @@
 name: Farm Send
 summary: Slices for multiple printer types and uploads or starts matching jobs from one OrcaSlicer panel.
 description: >-
-  Farm Send keeps a sliced plate for each printer type and shows live status
-  for configured printers in a docked panel. Users can upload or start
-  matching plates on individual printers or all available printers together.
-  It can save multiple sliced plates to a library and divide a production order
-  among idle printers. Compatible printers can print only selected quantities
-  from labeled plates; the Centauri Carbon 2 prints whole plates and can select a roll for single-filament jobs.
+  Farm Send keeps sliced plates by printer type and shows live printer status in a docked panel.
+  Upload matching plates to individual printers or all available printers together.
+  Save plates to the library, remove or restore held plates, and split production orders across idle printers using labeled quantities on compatible printers.
+  The send dialog offers a roll for each color on the Centauri Carbon 2 or a toolhead for each color on the Snapmaker U1.
   The Maintenance tab tracks tasks due by print hours, elapsed days, or either.
   The plugin keeps printer access codes from OrcaSlicer presets in memory
   and removes any it saved to disk in older versions.
@@ -27,8 +25,10 @@ compatibility:
   notes: Upstream tested the Centauri Carbon 2 and Snapmaker U1 on Linux. First-generation Centauri Carbon support was tested only against a stand-in; Windows, macOS, and multicolor Centauri jobs are untested.
 evidence:
   - label: README and installation
-    url: https://github.com/mlugo-apx/orca-farm-send/blob/e5f4bb168f2c51ebb00405da57c7701a26f3b1fb/README.md
+    url: https://github.com/mlugo-apx/orca-farm-send/blob/04088af7cfcf1fef747b8ba6480ea207fab62b71/README.md
+  - label: Per-color routing and plate restore
+    url: https://github.com/mlugo-apx/orca-farm-send/releases/tag/v0.6.2
   - label: Release with the plugin file
-    url: https://github.com/mlugo-apx/orca-farm-send/releases/tag/v0.6.1
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-06"
+    url: https://github.com/mlugo-apx/orca-farm-send/releases/tag/v0.6.3
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

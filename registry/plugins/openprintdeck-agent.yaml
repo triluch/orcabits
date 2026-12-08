@@ -1,0 +1,29 @@
+name: OpenPrintDeck Printer Agent
+summary: Sends sliced jobs from OrcaSlicer to an OpenPrintDeck print farm.
+description: >-
+  Choose a printer agent that queues jobs or one that starts them immediately.
+  The Device tab can display the dashboard's printer list, print status, and queue information.
+  You can choose a printer at print time or tie the preset to one printer.
+  Queue mode can use OpenPrintDeck's optional bed check and automatic start.
+repository: https://github.com/Xanjip32/OpenPrintDeck
+categories:
+  - printer-connectivity
+  - monitoring-and-print-farms
+status: experimental
+status_note: Upstream labels the agent beta and reports testing it against a stand-in for OrcaSlicer.
+installation:
+  method: python
+  url: https://github.com/Xanjip32/OpenPrintDeck/blob/HEAD/orca_plugin/openprintdeck_printer_agent_any.py
+  notes: Install the Python file through Plugins, enable experimental printer agents, and configure the dashboard address and an OpenPrintDeck API token.
+compatibility:
+  orca_slicer: Upstream requires an OrcaSlicer nightly with Python printer agents.
+  platforms: []
+  requires_custom_build: false
+  notes: Requires a running OpenPrintDeck dashboard. Upstream does not report testing the agent in OrcaSlicer on any operating system.
+evidence:
+  - label: Plugin installation and compatibility
+    url: https://github.com/Xanjip32/OpenPrintDeck/blob/d8a8dc0bb5ec641bdc3a4e4a8f729a75625ba84e/docs/ORCA_PLUGIN.md
+  - label: Installable script
+    url: https://github.com/Xanjip32/OpenPrintDeck/blob/d8a8dc0bb5ec641bdc3a4e4a8f729a75625ba84e/orca_plugin/openprintdeck_printer_agent_any.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

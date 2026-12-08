@@ -1,0 +1,29 @@
+name: HackRetraction
+summary: Generates a calibration tower for tuning retraction from inside OrcaSlicer.
+description: >-
+  Choose printer, filament, and process presets to calculate starting values.
+  The tower varies retraction distance around its perimeter and can vary retraction speed, nozzle temperature, or cooling by height.
+  A live preview shows which settings apply to each section.
+  The plugin can copy the resulting G-code or save it to a file.
+repository: https://github.com/FlowHack/HackRetraction
+categories:
+  - profiles-and-calibration
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream publishes a universal wheel and documents local and Orca Cloud installation.
+installation:
+  method: wheel
+  url: https://github.com/FlowHack/HackRetraction/releases/latest
+  notes: Install the HackRetraction wheel using the upstream local installation steps, or subscribe in Orca Cloud and activate the tab from Plugins.
+compatibility:
+  orca_slicer: OrcaSlicer with Python plugin support and Python 3.12 or later.
+  platforms: []
+  requires_custom_build: false
+  notes: The wheel is platform-independent; upstream does not specify which operating systems it tested.
+evidence:
+  - label: README and calibration workflow
+    url: https://github.com/FlowHack/HackRetraction/blob/e414ce0f3bd6f27e8377d8f530d9edc0a45a9a88/README.md
+  - label: Installable wheel
+    url: https://github.com/FlowHack/HackRetraction/releases/tag/v0.2.2
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

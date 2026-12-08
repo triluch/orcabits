@@ -1,0 +1,30 @@
+name: PlateLink
+summary: Shows the surface of an inventoried build plate in OrcaSlicer.
+description: >-
+  Operators record which physical plate and face are installed in the PlateLink dashboard.
+  The OrcaSlicer plugin checks that assignment for the selected printer and shows its surface as a bed texture.
+  The dashboard keeps plate history and care information separately from the slicer's presets.
+  The texture does not change OrcaSlicer's selected bed category.
+repository: https://github.com/ANGELESCALONABUENO/PlateLink
+categories:
+  - profiles-and-calibration
+  - workflow-and-integrations
+status: experimental
+status_note: Upstream labels the GitHub version beta and documents a local wheel build.
+installation:
+  method: source
+  url: https://github.com/ANGELESCALONABUENO/PlateLink#orcaslicer-plugin
+  notes: Build and install the wheel using the repository instructions, then connect it to a PlateLink server.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later with Python Script plugins and the preset API.
+  platforms:
+    - macos
+  requires_custom_build: false
+  notes: Upstream tested the macOS UI. Windows end-to-end and Linux UI verification are pending.
+evidence:
+  - label: README, installation, and test scope
+    url: https://github.com/ANGELESCALONABUENO/PlateLink/blob/25aaeaeb52986f55fc0c7e507724b4c1768f9fa1/README.md
+  - label: Native plugin registration
+    url: https://github.com/ANGELESCALONABUENO/PlateLink/blob/25aaeaeb52986f55fc0c7e507724b4c1768f9fa1/src/inmateriis_platelink/__init__.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

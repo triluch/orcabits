@@ -1,0 +1,29 @@
+name: Undahang
+summary: Replaces eligible overhang bridges with wave-shaped paths that grow out from supported edges.
+description: >-
+  The plugin rewrites exposed bridge paths at G-code export using a separate port of the WaveOverhangs algorithm.
+  It retains bridge fragments that the generated waves cannot cover.
+  Its settings guide checks the process setup from inside OrcaSlicer.
+  Select Wave Overhangs in the process preset to use Undahang; that menu name remains for compatibility with saved presets.
+repository: https://github.com/ajani190819-ops/Tests
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream marks the plugin experimental and documents an installer and a setup check.
+installation:
+  method: python
+  url: https://github.com/ajani190819-ops/Tests#install
+  notes: Use the documented Orca-Plugins.bat installer and select Wave Overhangs in the slicing pipeline.
+compatibility:
+  orca_slicer: Plugin-enabled OrcaSlicer 2.5 with the G-code export hook.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The documented installer runs on Windows. The plugin caps the primary part-fan command in affected exports.
+evidence:
+  - label: README, naming, and print safeguards
+    url: https://github.com/ajani190819-ops/Tests/blob/60118c727456d7b0d8d07c6ff198c9028e844c53/plugins/wave-overhangs/README.md
+  - label: Installable plugin and separate registration
+    url: https://github.com/ajani190819-ops/Tests/blob/60118c727456d7b0d8d07c6ff198c9028e844c53/plugins/wave-overhangs/wave_overhangs_orca.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

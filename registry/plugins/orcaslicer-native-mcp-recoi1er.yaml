@@ -1,0 +1,30 @@
+name: OrcaSlicer Native MCP Bridge (recoi1er)
+summary: Connects MCP clients to the open OrcaSlicer project through a native Python plugin.
+description: >-
+  The plugin runs inside OrcaSlicer and exposes project and preset information to its companion MCP server.
+  An MCP client can inspect the open object and change selected preset values.
+  The companion provides printability checks and offscreen model or G-code previews.
+  The installer sets up both the plugin and the companion server on macOS.
+repository: https://github.com/recoi1er/orcaslicer-25-mcp
+categories:
+  - ai-and-automation
+  - workflow-and-integrations
+status: experimental
+status_note: Upstream documents installation on macOS; broader platform support is not established.
+installation:
+  method: source
+  url: https://github.com/recoi1er/orcaslicer-25-mcp#installation
+  notes: Follow the source installer instructions, activate the plugin in OrcaSlicer, and configure the MCP client.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later with Python plugins.
+  platforms:
+    - macos
+  requires_custom_build: false
+  notes: The documented installer requires uv and an OrcaSlicer app installed in Applications.
+evidence:
+  - label: README, features, and setup
+    url: https://github.com/recoi1er/orcaslicer-25-mcp/blob/5ec2adb191321928f8075aa3707247e687c54bf5/README.md
+  - label: Installer for the plugin and companion server
+    url: https://github.com/recoi1er/orcaslicer-25-mcp/blob/5ec2adb191321928f8075aa3707247e687c54bf5/install.sh
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

@@ -1,0 +1,29 @@
+name: First Layer Pattern Lab
+summary: Adds a repeating two-color inlay to the first layer of a saved OrcaSlicer project.
+description: >-
+  Choose a Hero Patterns design and set its repeat size and position in millimeters.
+  The First Layer Lab tab can export a filled SVG or write a new project with the pattern as a mesh modifier.
+  An optional inlay setup adjusts first-layer speeds and can add a two-loop skirt.
+  Automatic inlays require an editable single-plate project with fixed layer heights and the decorative face against the bed.
+repository: https://github.com/jazzcat007/first-layer-pattern-lab
+categories:
+  - modeling-and-textures
+  - profiles-and-calibration
+status: available
+status_note: Upstream publishes a standalone Python plugin and reports testing the OrcaSlicer workflow by slicing an exported project.
+installation:
+  method: python
+  url: https://github.com/jazzcat007/first-layer-pattern-lab/blob/HEAD/docs/downloads/first-layer-pattern-lab-orca.py
+  notes: Install first-layer-pattern-lab-orca.py through Plugins, then open the First Layer Lab tab.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms: []
+  requires_custom_build: false
+  notes: Upstream does not specify which operating system it tested.
+evidence:
+  - label: README, project requirements, and installation
+    url: https://github.com/jazzcat007/first-layer-pattern-lab/blob/477711cb8e0c70906a4de3eacee3be7bac6ed60f/README.md
+  - label: Installable plugin and registration
+    url: https://github.com/jazzcat007/first-layer-pattern-lab/blob/477711cb8e0c70906a4de3eacee3be7bac6ed60f/docs/downloads/first-layer-pattern-lab-orca.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

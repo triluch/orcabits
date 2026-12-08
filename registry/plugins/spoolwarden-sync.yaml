@@ -1,0 +1,30 @@
+name: Spool Sync (Spoolwarden)
+summary: Applies OrcaSlicer filament presets based on the spools loaded in a Klipper printer.
+description: >-
+  Open the Spool Sync tab or use its docked Sync button.
+  It reads Moonraker lane data for a toolchanger or the active spool for a single-tool printer.
+  The plugin first looks for a preset named by the lane, then for a matching filament ID in preset notes.
+  If neither is available, it looks for a compatible preset by vendor and material.
+repository: https://github.com/thompsonfabco/Spoolwarden
+categories:
+  - filament-and-spool-management
+  - profiles-and-calibration
+status: experimental
+status_note: Upstream provides the native script and documents tests using an OrcaSlicer stand-in.
+installation:
+  method: python
+  url: https://github.com/thompsonfabco/Spoolwarden/blob/HEAD/integrations/orca-spool-sync/README.md
+  notes: Copy spool_sync.py into the documented plugin folder, activate it in OrcaSlicer, and configure the Moonraker host.
+compatibility:
+  orca_slicer: OrcaSlicer with the Python preset API, documented for nightlies after October 23, 2026.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The installation guide gives the Windows path. Requires Moonraker spool data.
+evidence:
+  - label: Plugin README and installation
+    url: https://github.com/thompsonfabco/Spoolwarden/blob/c7c75ac846803696537dbbee84cc8e9071b21661/integrations/orca-spool-sync/README.md
+  - label: Native plugin and registration
+    url: https://github.com/thompsonfabco/Spoolwarden/blob/c7c75ac846803696537dbbee84cc8e9071b21661/integrations/orca-spool-sync/spool_sync.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

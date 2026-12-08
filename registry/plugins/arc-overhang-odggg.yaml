@@ -1,0 +1,28 @@
+name: Arc Overhang (odggg)
+summary: Replaces eligible bridge extrusion with arcs or wave-shaped paths during G-code export.
+description: >-
+  Choose Arc or experimental Wave mode in the OrcaSlicer plugin settings.
+  Arc paths can overlap inner walls and use anchoring rings for enclosed roofs.
+  The plugin lets you control part and auxiliary cooling independently on affected layers.
+  Its tab previews eligible bridges after slicing, while the pipeline writes the final changes at export.
+repository: https://github.com/odggg/orca-arc-overhangs
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream provides a wheel and documents automated G-code checks; native GUI and physical print testing remain outstanding.
+installation:
+  method: wheel
+  url: https://github.com/odggg/orca-arc-overhangs/releases/latest
+  notes: Install the Arc Overhang wheel and enable the step in the process slicing pipeline.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 with Python slicing-pipeline support.
+  platforms: []
+  requires_custom_build: false
+  notes: It can only replace paths that OrcaSlicer marks as bridges or internal bridges.
+evidence:
+  - label: README, installation, and toolpath limits
+    url: https://github.com/odggg/orca-arc-overhangs/blob/ea99ef0db95bd1eca5aa7ee7621939e305a501eb/README.md
+  - label: Installable wheel
+    url: https://github.com/odggg/orca-arc-overhangs/releases/tag/v1.0.1
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

@@ -5,6 +5,7 @@ description: >-
   Each band uses a different pressure-advance value, and seams progress in a spiral.
   The skirt labels identify the tested values next to the corresponding seams.
   OrcaSlicer's G-code preview can show the bands by pressure advance before printing.
+  Series mode can generate up to four towers, one per process role, for adaptive pressure advance measurements.
 repository: https://github.com/gri3lee/OrcaPATower
 categories:
   - profiles-and-calibration
@@ -23,6 +24,6 @@ evidence:
   - label: README and calibration workflow
     url: https://github.com/gri3lee/OrcaPATower/blob/0862a7e1cb856c3f4fd9cae3d08b5518e7a81875/README.md
   - label: Script release
-    url: https://github.com/gri3lee/OrcaPATower/releases/tag/v0.7.0
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-06"
+    url: https://github.com/gri3lee/OrcaPATower/releases/tag/v0.8.4
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

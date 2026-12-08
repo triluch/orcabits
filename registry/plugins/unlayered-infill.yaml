@@ -1,0 +1,29 @@
+name: Unlayered Infill
+summary: Rewrites sparse infill to rise and fall in Z so adjacent layers interlock.
+description: >-
+  The plugin applies a sine wave to sparse-infill toolpaths during G-code export.
+  The wave tapers to zero at the solid skin so those layers remain flat.
+  It requires relative extrusion and leaves the exported paths untouched when that requirement is not met.
+  A Check setup action reports whether the export step ran and shows the active prerequisites.
+repository: https://github.com/ajani190819-ops/Tests
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream documents an installer and a setup check and recommends starting with a small test part.
+installation:
+  method: python
+  url: https://github.com/ajani190819-ops/Tests#install
+  notes: Use the documented Orca-Plugins.bat installer, enable relative extrusion, and select Unlayered Infill in the slicing pipeline.
+compatibility:
+  orca_slicer: Plugin-enabled OrcaSlicer 2.5 with the G-code export hook.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The documented installer runs on Windows. Relative extrusion is required.
+evidence:
+  - label: README and setup
+    url: https://github.com/ajani190819-ops/Tests/blob/60118c727456d7b0d8d07c6ff198c9028e844c53/plugins/unlayered-infill/README.md
+  - label: Installable plugin and export behavior
+    url: https://github.com/ajani190819-ops/Tests/blob/60118c727456d7b0d8d07c6ff198c9028e844c53/plugins/unlayered-infill/unlayered_infill_orca.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

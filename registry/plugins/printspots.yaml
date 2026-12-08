@@ -1,0 +1,31 @@
+name: PrintSpots
+summary: Turns photos into layered grayscale prints through an OrcaSlicer tool window.
+description: >-
+  Run PrintSpots from Plugins to open its image conversion window.
+  It can read the colors of the currently loaded filament slots and the first layer height.
+  The plugin converts the image into geometry for layered grayscale with the selected filament palette.
+  It can send the resulting model back to the running OrcaSlicer instance.
+repository: https://github.com/Hahihula/printspots
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes platform-specific OrcaSlicer wheels separately from the standalone application.
+installation:
+  method: wheel
+  url: https://github.com/Hahihula/printspots/releases/tag/v0.5.0
+  notes: Install the printspots_orca wheel matching your platform through OrcaSlicer's Plugins window.
+compatibility:
+  orca_slicer: OrcaSlicer with native Python plugin support and Python 3.12.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: The release has Windows and Linux wheels for x86-64 and ARM64, and a universal macOS wheel.
+evidence:
+  - label: Installable OrcaSlicer wheels
+    url: https://github.com/Hahihula/printspots/releases/tag/v0.5.0
+  - label: OrcaSlicer tool implementation
+    url: https://github.com/Hahihula/printspots/blob/ab8858ccabad35ed472aa52f45bec322bcf9b6fb/orca-plugin/python/printspots_orca/capability.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

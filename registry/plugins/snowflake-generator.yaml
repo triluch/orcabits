@@ -25,4 +25,4 @@ evidence:
   - label: Native plugin build script
     url: https://github.com/kar883/Ultimate-Snowflake-Generator/blob/97312c6f1135ff62c7762d8fb8ef16f8460940ba/scripts/build-orca-plugin.mjs
 updated_at: "2026-11-25"
-reviewed_at: "2026-11-25"
+reviewed_at: "2026-12-08"

@@ -1,0 +1,29 @@
+name: Tetolator
+summary: Logs sliced prints and their material use to a Tetolator cost-tracking server.
+description: >-
+  After G-code export the plugin reads the filament weight and print-time estimates in the header.
+  It sends a record to Tetolator, where the final cost is calculated.
+  The plugin remembers previous records to avoid logging the same slice twice.
+  It does not modify the exported G-code.
+repository: https://github.com/kaguya-dev/tetolator
+categories:
+  - analysis-and-costing
+  - workflow-and-integrations
+status: experimental
+status_note: Upstream provides the Python file and a configuration guide; documented verification uses a stand-in for OrcaSlicer.
+installation:
+  method: python
+  url: https://github.com/kaguya-dev/tetolator/blob/HEAD/plugins/orcaslicer/README.md#install
+  notes: Copy tetolator.py to the plugin directory as documented, enable it, and configure a reachable Tetolator instance.
+compatibility:
+  orca_slicer: Upstream documents OrcaSlicer 2.4.x with the Python slicing-pipeline API.
+  platforms: []
+  requires_custom_build: false
+  notes: Compatibility with newer OrcaSlicer versions is not documented.
+evidence:
+  - label: README and installation
+    url: https://github.com/kaguya-dev/tetolator/blob/eb3feaa9aaa3b72c8ef99229810f47e7721bc0d4/plugins/orcaslicer/README.md
+  - label: Installable export plugin
+    url: https://github.com/kaguya-dev/tetolator/blob/eb3feaa9aaa3b72c8ef99229810f47e7721bc0d4/plugins/orcaslicer/tetolator.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

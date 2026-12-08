@@ -3,8 +3,8 @@ summary: Adds local printing and a monitoring dashboard for the FlashForge Adven
 description: >-
   The plugin adds an Adventurer 4 tab with a temperature graph, camera, and snapshot history.
   Its printer agent supports direct Print Plate and printer controls in OrcaSlicer's Device tab.
-  The project can also provide a local OctoPrint-compatible bridge for a print-host workflow.
-  In printer-agent mode the bridge can be turned off while keeping the native dashboard and camera relay.
+  It can convert sliced G-code to FlashPrint-compatible GX with metadata and layer comments for progress.
+  Connect directly or share the printer and camera connection with Home Assistant through the companion proxy.
 repository: https://github.com/niratama/flashforge-adv4-orca-support
 categories:
   - printer-connectivity
@@ -14,7 +14,7 @@ status_note: The author documents a source build and native Windows setup but do
 installation:
   method: source
   url: https://github.com/niratama/flashforge-adv4-orca-support/blob/HEAD/README.md
-  notes: Follow section 4 to build the plugin bundle and copy it into OrcaSlicer's plugin directory.
+  notes: Follow the OrcaSlicer plugin instructions to build the bundle and copy it into the plugin directory.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.0 or later with Python plugins.
   platforms:
@@ -23,8 +23,8 @@ compatibility:
   notes: The native plugin instructions are for Windows; the separate server is not the OrcaSlicer plugin.
 evidence:
   - label: README and native installation
-    url: https://github.com/niratama/flashforge-adv4-orca-support/blob/0996d0906cbb03ded92028f764aa6149c27a1112/README.md
+    url: https://github.com/niratama/flashforge-adv4-orca-support/blob/695ae70c66344b7f3205875824833ebc7ddd2b3d/README.md
   - label: Native plugin manifest
     url: https://github.com/niratama/flashforge-adv4-orca-support/blob/0996d0906cbb03ded92028f764aa6149c27a1112/orca_plugin/orca-plugin.json
-updated_at: "2026-11-22"
-reviewed_at: "2026-11-22"
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"

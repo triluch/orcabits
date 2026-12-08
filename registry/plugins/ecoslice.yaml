@@ -1,0 +1,28 @@
+name: EcoSlice
+summary: Uses a load simulation to plan local wall and infill reinforcement while slicing.
+description: >-
+  Describe how the part is loaded and supported, then select EcoSlice as a slicing step.
+  The plugin uses a voxel-based finite-element analysis to estimate where stress concentrates.
+  It plans reinforcement around those regions instead of applying the same settings throughout the part.
+  The project can report estimated material and print time for the resulting G-code.
+repository: https://github.com/AdityaGaur77/next-step-26
+categories:
+  - toolpaths-and-gcode
+  - analysis-and-costing
+status: experimental
+status_note: Upstream publishes a local plugin bundle, but the end-to-end comparison and physical load test remain outstanding.
+installation:
+  method: python
+  url: https://github.com/AdityaGaur77/next-step-26#install-into-orcaslicer-nightly--242
+  notes: Install plugin/ecoslice_core.py through Plugins, activate it, and select EcoSlice in the process slicing pipeline.
+compatibility:
+  orca_slicer: Upstream documents OrcaSlicer nightlies from 2.4.2 with the Python slicing pipeline.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README, installation, and validation status
+    url: https://github.com/AdityaGaur77/next-step-26/blob/fed5dbaf952bb62d7ff2cfcae1dc36ae001fdbae/README.md
+  - label: Installable plugin bundle
+    url: https://github.com/AdityaGaur77/next-step-26/blob/fed5dbaf952bb62d7ff2cfcae1dc36ae001fdbae/plugin/ecoslice_core.py
+updated_at: "2026-12-08"
+reviewed_at: "2026-12-08"
