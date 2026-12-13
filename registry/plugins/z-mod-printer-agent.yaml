@@ -16,7 +16,7 @@ installation:
   url: https://github.com/ghzserg/zmod_orca/releases/latest
   notes: Install zmod_orca_any.py from the release or subscribe in Plugin Hub. Enable experimental printer agents and configure the Moonraker connection.
 compatibility:
-  orca_slicer: OrcaSlicer 2.5.3 or later with Python printer-agent support.
+  orca_slicer: OrcaSlicer 2.6.0 nightly recommended; OrcaSlicer 2.5.3 is supported with limitations.
   platforms:
     - windows
     - macos
@@ -25,8 +25,8 @@ compatibility:
   notes: Upstream declares Windows, macOS, and Linux support with incomplete test coverage. Requires Z-Mod on Adventurer 5M or 5M Pro, AD5X, Creator 5, or Creator 5 Pro.
 evidence:
   - label: README, supported printers, and setup
-    url: https://github.com/ghzserg/zmod_orca/blob/a0ede621ae2c1cafa794a01d45325a35528b1926/README.md
+    url: https://github.com/ghzserg/zmod_orca/blob/edc5ae9a40e5b412eef068d9e4c6fc70755241fb/README.md
   - label: Installable Python release
-    url: https://github.com/ghzserg/zmod_orca/releases/tag/v0.1.6
-updated_at: "2026-12-08"
-reviewed_at: "2026-12-08"
+    url: https://github.com/ghzserg/zmod_orca/releases/tag/v0.1.9
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

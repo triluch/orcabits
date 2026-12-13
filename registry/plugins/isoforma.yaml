@@ -1,0 +1,33 @@
+name: IsoForma
+summary: Pre-compensates sliced toolpaths for predicted thermal shrinkage in printed parts.
+description: >-
+  IsoForma reads material, temperature, enclosure, fan, and layer information from exported G-code and simulates print cooling.
+  It moves toolpath coordinates to compensate for predicted shrinkage in part dimensions, holes, and first-layer height.
+  Optional measurements from a test part or other prints refine the model for individual filament profiles and printers.
+  The plugin also provides a measurement tab and stores its calibration data separately from its program files.
+  The author reports testing on one Klipper printer with PLA and documents relative extrusion and disabled arc fitting as profile requirements.
+repository: https://github.com/Tesla31180/isoforma
+categories:
+  - toolpaths-and-gcode
+  - profiles-and-calibration
+status: available
+status_note: The repository provides a ready-to-install OrcaSlicer plugin file and documents OrcaSlicer 2.5 support.
+installation:
+  method: python
+  url: https://github.com/Tesla31180/isoforma/blob/14d45be5284bafb7fd333ffbaf769b2bdc497a7c/orca_thermal.py
+  notes: Install orca_thermal.py through Plugins > Install plugin, or place it alone in an orca_thermal folder under OrcaSlicer's orca_plugins directory.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 with plugin support.
+  platforms:
+    - linux
+  requires_custom_build: false
+  notes: The author reports checking the plugin on one Klipper printer and confirms the test-part loading button on Linux; other platform testing is not documented.
+evidence:
+  - label: README, installation, and documented testing
+    url: https://github.com/Tesla31180/isoforma/blob/14d45be5284bafb7fd333ffbaf769b2bdc497a7c/README.md
+  - label: Plugin pipeline implementation and registration
+    url: https://github.com/Tesla31180/isoforma/blob/14d45be5284bafb7fd333ffbaf769b2bdc497a7c/orca_thermal/plugin.py
+  - label: Single-file plugin build script
+    url: https://github.com/Tesla31180/isoforma/blob/14d45be5284bafb7fd333ffbaf769b2bdc497a7c/tools/build_plugin.py
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

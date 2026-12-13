@@ -17,7 +17,7 @@ status_note: The README documents a current release and installation; Bambu Stud
 installation:
   method: wheel
   url: https://github.com/Gadonk/pipspool-orcaslicer/releases/latest
-  notes: Download the PipSpool wheel and install it directly through OrcaSlicer; do not unpack or run pip.
+  notes: Install the PipSpool wheel directly through OrcaSlicer; do not unpack or run pip. Version 3.0.1 scopes imports to the package and migrates settings from known prior install folders.
 compatibility:
   orca_slicer: OrcaSlicer with wheel-capable Python plugin support; minimum version not specified in the install section.
   platforms:
@@ -28,10 +28,10 @@ compatibility:
   notes: The same release wheel is documented for Windows x86-64, Linux x86-64/ARM64, and macOS Intel/Apple Silicon.
 evidence:
   - label: README and installation
-    url: https://github.com/Gadonk/pipspool-orcaslicer/blob/main/README.md
+    url: https://github.com/Gadonk/pipspool-orcaslicer/blob/4a70448dce550cd6e8ce948161023ec0af4a70ce/README.md
   - label: Extruder variant sync and temperature handling
     url: https://github.com/Gadonk/pipspool-orcaslicer/releases/tag/v2.2.34
   - label: Variant-specific fan speed and flow handling
-    url: https://github.com/Gadonk/pipspool-orcaslicer/releases/tag/v2.2.35
-updated_at: "2026-12-01"
-reviewed_at: "2026-12-01"
+    url: https://github.com/Gadonk/pipspool-orcaslicer/releases/tag/v3.0.1
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

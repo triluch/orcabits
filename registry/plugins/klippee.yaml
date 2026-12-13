@@ -27,4 +27,4 @@ evidence:
   - label: Installable Python plugin
     url: https://github.com/cl-tim/klippee-web/blob/b281b79e72179952d0cd3cf878182ba70b476a7e/public/install/klippee_orca.py
 updated_at: "2026-12-08"
-reviewed_at: "2026-12-08"
+reviewed_at: "2026-12-13"

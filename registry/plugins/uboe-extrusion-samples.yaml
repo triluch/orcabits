@@ -1,0 +1,31 @@
+name: Uboe Extrusion Samples
+summary: Adds extrusion samples to OrcaSlicer G-code so Uboe can estimate upcoming spool changes.
+description: >-
+  At export or send, the plugin samples print progress, layer, extruder, and extruded volume.
+  It inserts the samples as a structured marker in the finished G-code.
+  The Uboe spool change estimator combines those samples with Spoolman data and live printer position.
+  The workflow requires a Uboe process profile that writes the metadata and progress markers.
+repository: https://github.com/CooperGerman/uboe_moonraker_plugins
+categories:
+  - filament-and-spool-management
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream publishes the native slicing plugin and documents how it works with its Moonraker components.
+installation:
+  method: python
+  url: https://github.com/CooperGerman/uboe_moonraker_plugins/blob/HEAD/doc/uboe-extrusion-samples.md
+  notes: Subscribe in Orca Cloud and activate the plugin through Plugins. Use a compatible Uboe process profile.
+compatibility:
+  orca_slicer: OrcaSlicer with Python slicing-pipeline support.
+  platforms: []
+  requires_custom_build: false
+  notes: The spool change estimator is a separate Moonraker component.
+evidence:
+  - label: Installation and required G-code markers
+    url: https://github.com/CooperGerman/uboe_moonraker_plugins/blob/63bb41c71b6aa0266a6c0b39c46414e621ee35a0/doc/uboe-extrusion-samples.md
+  - label: Native plugin source
+    url: https://github.com/CooperGerman/uboe_moonraker_plugins/blob/63bb41c71b6aa0266a6c0b39c46414e621ee35a0/orca_plugins/uboe_extrusion_samples_any.py
+  - label: Orca Cloud listing
+    url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/3e705a41-68c8-465a-95ac-d4da1f09feda
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

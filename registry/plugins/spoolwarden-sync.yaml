@@ -27,4 +27,4 @@ evidence:
   - label: Native plugin and registration
     url: https://github.com/thompsonfabco/Spoolwarden/blob/c7c75ac846803696537dbbee84cc8e9071b21661/integrations/orca-spool-sync/spool_sync.py
 updated_at: "2026-12-08"
-reviewed_at: "2026-12-08"
+reviewed_at: "2026-12-13"

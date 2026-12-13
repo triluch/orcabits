@@ -27,4 +27,4 @@ evidence:
   - label: Source package builder
     url: https://github.com/amitkuzi/OrcaPlugin/blob/b8d5ab062ba273b301298c0ea3b81dafbea673a3/CentauriSync/scripts/build_release.py
 updated_at: "2026-12-01"
-reviewed_at: "2026-12-01"
+reviewed_at: "2026-12-13"

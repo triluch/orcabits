@@ -1,0 +1,32 @@
+name: Profile Bridge for Creality Print
+summary: Converts Creality Print machine, filament and process profiles into OrcaSlicer presets.
+description: >-
+  Finds Creality Print user and base profile folders and resolves inherited
+  profiles. Maps Creality settings to OrcaSlicer preset keys. Lets users
+  review and edit mapped values in memory, with colours showing their origin.
+  Writes presets only after the user chooses Save & Import. The documented
+  profile-folder discovery path is for Windows.
+repository: https://github.com/itsJaCaL/orca-plugins
+categories:
+  - profiles-and-calibration
+status: available
+status_note: Upstream documents Orca Cloud subscription and local plugin installation.
+installation:
+  method: python
+  url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Creality%20Print%20Profile%20Bridge/README.md#install
+  notes: Subscribe through the Orca Cloud listing or install Creality_Profile_Bridge_any_any.py locally.
+compatibility:
+  orca_slicer: OrcaSlicer with native Python plugin support; upstream does not state a minimum version.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The README describes Windows Creality Print profile locations; other platforms are not documented.
+evidence:
+  - label: Plugin README
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Creality%20Print%20Profile%20Bridge/README.md
+  - label: Plugin source
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Creality%20Print%20Profile%20Bridge/Creality_Profile_Bridge_any_any.py
+  - label: Orca Cloud listing
+    url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/52f6c3bb-a15e-40a9-9d78-bc07eaa9778f
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

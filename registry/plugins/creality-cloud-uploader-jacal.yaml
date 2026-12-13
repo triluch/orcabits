@@ -1,0 +1,31 @@
+name: Cloud Uploader for Creality
+summary: Uploads sliced G-code to Creality Cloud and can start a print on a bound printer.
+description: >-
+  Signs in to Creality Cloud and lists printers bound to the account. Reads
+  print metadata from G-code to build the uploaded file name. Its slicing
+  pipeline step uploads the final G-code after other post-processing plugins
+  and can start the print on a selected printer. If the printer is offline or
+  busy, the uploaded file remains in the Creality Cloud library.
+repository: https://github.com/itsJaCaL/orca-plugins
+categories:
+  - printer-connectivity
+  - monitoring-and-print-farms
+status: available
+status_note: Upstream documents Orca Cloud subscription, local installation, and pipeline setup.
+installation:
+  method: python
+  url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Creality%20Cloud%20Uploader/README.md#install
+  notes: Subscribe through the Orca Cloud listing or install creality_cloud_direct_uploader_any_any.py locally; add its step to the slicing pipeline.
+compatibility:
+  orca_slicer: OrcaSlicer with native Python plugin and slicing-pipeline support; upstream does not state a minimum version.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Plugin README
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Creality%20Cloud%20Uploader/README.md
+  - label: Plugin source
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Creality%20Cloud%20Uploader/creality_cloud_direct_uploader_any_any.py
+  - label: Orca Cloud listing
+    url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/56485060-8704-482c-bc19-b7a6ab3368df
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

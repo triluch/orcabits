@@ -26,4 +26,4 @@ evidence:
   - label: Installable Python plugin
     url: https://github.com/cedbossneo/q2-offload/blob/785336a50477f82d7cfe720d793afbcb6eb3b71f/slicer/orca/plugins/q2_spool_presets.py
 updated_at: "2026-12-08"
-reviewed_at: "2026-12-08"
+reviewed_at: "2026-12-13"

@@ -28,4 +28,4 @@ evidence:
   - label: Platform and version metadata
     url: https://github.com/hdonin/orca-image-to-3mf-studio/blob/38be96c1e56310a83597de5023c46282da1114e2/metadata.json
 updated_at: "2026-12-08"
-reviewed_at: "2026-12-08"
+reviewed_at: "2026-12-13"

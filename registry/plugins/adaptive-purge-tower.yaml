@@ -1,0 +1,30 @@
+name: Adaptive Purge Tower
+summary: Diverts filament-change flush into selected objects or an automatically placed tower.
+description: >-
+  Adaptive Purge Tower reads Bambu filament-change flush blocks and redirects available material into marked objects' infill.
+  It raises infill density only on layers that need the flush and distributes the added material across marked objects by capacity.
+  If no object is marked, it can place a small tower in free bed space; remaining overflow stays in the printer's chute flush.
+  The plugin reports diverted and remaining material in the G-code header and leaves unmarked objects unchanged.
+repository: https://github.com/dwright/adaptive-purge-tower
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Version 0.1.1 is explicitly marked experimental and has not been validated by printing production plates.
+installation:
+  method: python
+  url: https://github.com/dwright/adaptive-purge-tower/releases/tag/v0.1.1
+  notes: Install adaptive_purge_tower.py through Plugins, then enable it in the process slicing pipeline.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later; author documents slice checks on 2.5.3.
+  platforms: []
+  requires_custom_build: false
+  notes: Tested slice output uses Bambu Lab A1 with AMS; the generic multi-extruder path is not author-tested on real G-code.
+evidence:
+  - label: README, installation, and validation limits
+    url: https://github.com/dwright/adaptive-purge-tower/blob/f3d3f9e7d6aa74531a1848440545bf9c3f14d17b/README.md
+  - label: Plugin entry point and capability registration
+    url: https://github.com/dwright/adaptive-purge-tower/blob/f3d3f9e7d6aa74531a1848440545bf9c3f14d17b/plugin_main.py
+  - label: Installable prerelease
+    url: https://github.com/dwright/adaptive-purge-tower/releases/tag/v0.1.1
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

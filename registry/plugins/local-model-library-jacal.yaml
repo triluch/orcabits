@@ -1,0 +1,34 @@
+name: Local Model Library
+summary: Indexes local 3D models and opens selected files on the OrcaSlicer build plate.
+description: >-
+  Indexes STL, 3MF, OBJ, STEP, AMF and PLY files in selected folders or across
+  fixed drives, and can list models inside ZIP archives. Provides folder
+  browsing, search, filters, favourites, recent files and thumbnails. Supports
+  adding one or multiple models to the build plate and opening a file's folder.
+  Requires a current OrcaSlicer Nightly and a restart after adding folders so
+  the plugin can request their file permissions.
+repository: https://github.com/itsJaCaL/orca-plugins
+categories:
+  - modeling-and-textures
+  - workflow-and-integrations
+status: experimental
+status_note: The README requires a current OrcaSlicer Nightly and reports that several features remain untested in OrcaSlicer.
+installation:
+  method: python
+  url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Local%20Model%20Library/README.md#install
+  notes: Install Local_Model_Library_any_any.py locally through OrcaSlicer's Plugins window.
+compatibility:
+  orca_slicer: Current OrcaSlicer Nightly with native Python plugin support.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: Upstream reports in-Orca testing on Windows; it documents Windows, macOS and Linux file hand-off paths but not testing on those other platforms.
+evidence:
+  - label: Plugin README
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Local%20Model%20Library/README.md
+  - label: Plugin source
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Local%20Model%20Library/Local_Model_Library_any_any.py
+  - label: Orca Cloud listing
+    url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/547349b5-7598-40ba-80dc-bc7ed65e0aad
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

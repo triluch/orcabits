@@ -1,0 +1,32 @@
+name: Filament Code Stamp
+summary: Engraves a filament identification code into a printed part during slicing.
+description: >-
+  Enter a code in the filament preset's Notes field.
+  Place a named modifier where the code should appear on a top, bottom, or side face.
+  The plugin can also stamp the bottom automatically when enabled globally or in the filament preset.
+  On the first layer it changes the fill direction under the stamp to make the code easier to read.
+repository: https://github.com/Summoned8891/orca-filament-code
+categories:
+  - filament-and-spool-management
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream publishes a wheel and documents the slicing workflow and modifier placement.
+installation:
+  method: wheel
+  url: https://github.com/Summoned8891/orca-filament-code/releases/latest
+  notes: Install the orca_filament_code wheel through Plugins, activate it, and select Filament Code Stamp in the process slicing pipeline.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python slicing-pipeline support.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream documents installation on all three platforms.
+evidence:
+  - label: README, requirements, and placement workflow
+    url: https://github.com/Summoned8891/orca-filament-code/blob/02b3b1ff5e9c918482fe463971f3c17d16e6002e/README.md
+  - label: Installable wheel
+    url: https://github.com/Summoned8891/orca-filament-code/releases/tag/v0.5.3
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

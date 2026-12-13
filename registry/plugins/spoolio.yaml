@@ -1,14 +1,11 @@
 name: Spoolio
 summary: Manages Spoolman or Bambu Cloud spools, printer links, print progress, and filament usage from OrcaSlicer.
 description: >-
-  Spoolio displays spool inventory and can add or edit Spoolman records from
-  its OrcaSlicer tab. Its printer view tracks loaded spools and job progress,
-  while Slice Sync checks whether selected spools have enough filament. For
-  Spoolman, it can book filament consumption after a print finishes and
-  provides print and usage statistics. Stats-only tracking records prints
-  without deducting filament from Spoolman. Optional two-way preset sync can
-  save edited filament settings back to Spoolman after slicing. Live-link support for Klipper,
-  PrusaLink, and OctoPrint is not hardware-tested according to the README.
+  Spoolio displays spool inventory and lets users manage Spoolman records from its OrcaSlicer tab.
+  Its printer view tracks loaded spools and job progress, checks selected spools before slicing, and can book filament use after printing, including for spools assigned without RFID tags.
+  It supports live links to Bambu Cloud and Creality K1/K2 printers on stock firmware, while Happy Hare can map sliced tools to gates on Klipper printers.
+  Optional two-way preset sync can save edited filament settings back to Spoolman after slicing.
+  Klipper, PrusaLink, and OctoPrint live links remain untested on hardware.
 repository: https://github.com/danm1989/spoolio-orcaslicer
 categories:
   - filament-and-spool-management
@@ -28,10 +25,10 @@ compatibility:
   notes: Release files are listed for Windows, macOS, and Linux on x86-64 and ARM64; Bambu Cloud requires LAN mode for printer links.
 evidence:
   - label: README and installation
-    url: https://github.com/danm1989/spoolio-orcaslicer/blob/main/README.md
+    url: https://github.com/danm1989/spoolio-orcaslicer/blob/2b7d436d7bebe5455ecb75707944abd7e808093d/README.md
   - label: Stats-only tracking release
     url: https://github.com/danm1989/spoolio-orcaslicer/releases/tag/v0.12.0
   - label: Release with two-way preset settings sync
-    url: https://github.com/danm1989/spoolio-orcaslicer/releases/tag/v0.14.0
-updated_at: "2026-12-01"
-reviewed_at: "2026-12-01"
+    url: https://github.com/danm1989/spoolio-orcaslicer/releases/tag/v0.15.0
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

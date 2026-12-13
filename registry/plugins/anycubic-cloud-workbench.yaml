@@ -5,6 +5,7 @@ description: >-
   Its print dialog maps project colors to ACE Pro channels and lets you choose calibration options.
   It can browse and start jobs already saved on the printer, a USB drive, or in the cloud.
   The documented Windows setup creates a printer preset that sends jobs through the plugin's local bridge.
+  The bridge key now follows the signed-in Anycubic account across PCs and plugin updates.
 repository: https://github.com/rukasos/workbench-orca-kobra-x
 categories:
   - printer-connectivity
@@ -28,5 +29,7 @@ evidence:
     url: https://github.com/rukasos/workbench-orca-kobra-x/blob/1bd812769249efc68d6bcc3d2acbf1b282070c33/anycubic_cloud_workbench.py
   - label: Eight-channel ACE Pro support
     url: https://github.com/rukasos/workbench-orca-kobra-x/releases/tag/v1.5.5
-updated_at: "2026-12-08"
-reviewed_at: "2026-12-08"
+  - label: Cross-device bridge key and recent features
+    url: https://github.com/rukasos/workbench-orca-kobra-x/releases/tag/v1.6.6
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

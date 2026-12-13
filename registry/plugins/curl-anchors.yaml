@@ -1,0 +1,30 @@
+name: Curl Anchors
+summary: Adds printed ties beneath overhanging edges to help hold shrink-prone parts to the bed.
+description: >-
+  Curl Anchors detects overhanging edges in sliced objects and builds drop-shaped ties between those edges and the bed.
+  The ties are added to the G-code as a separate Anchor line type without changing the model or 3MF project.
+  A configurable brim can be added around each tie's bed contact, with an adjustable gap.
+  The plugin runs as two slicing-pipeline steps and requires OrcaSlicer's bundled Python packages.
+  Its author documents testing with OrcaSlicer 2.5.3 and recommends running it before Even Speed when both are enabled.
+repository: https://github.com/akaspin/orca-curl-anchors
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Version 0.1.0 is installable through a locally built wheel; the author documents testing with OrcaSlicer 2.5.3.
+installation:
+  method: source
+  url: https://github.com/akaspin/orca-curl-anchors/blob/52f817e8311c511f83f9cc84972e34562b65de5c/README.md#install
+  notes: Build and install with python3 build.py --install, or build a wheel and install it through OrcaSlicer's Plugins window.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 with plugin support; author tested 2.5.3.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README and installation
+    url: https://github.com/akaspin/orca-curl-anchors/blob/52f817e8311c511f83f9cc84972e34562b65de5c/README.md
+  - label: Plugin registration and pipeline implementation
+    url: https://github.com/akaspin/orca-curl-anchors/blob/52f817e8311c511f83f9cc84972e34562b65de5c/curl_anchors/__init__.py
+  - label: Wheel build and installation script
+    url: https://github.com/akaspin/orca-curl-anchors/blob/52f817e8311c511f83f9cc84972e34562b65de5c/build.py
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

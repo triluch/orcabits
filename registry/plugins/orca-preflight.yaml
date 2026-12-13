@@ -1,0 +1,33 @@
+name: Orca Preflight
+summary: Checks model, filament, and process settings against a chosen print-quality level before slicing.
+description: >-
+  Orca Preflight analyzes printable objects, selected filaments, and process settings against Standard, HQ, or UHQ targets.
+  Findings include current and proposed values with reasons, and selected changes can be applied together without saving presets.
+  Checks cover model support and bed-contact risks, setting ranges, filament and plate temperatures, and drift from inherited presets.
+  Users can edit built-in rules or add checks for other Process and Filament settings.
+  The README documents macOS testing, fake-Orca unit tests, and an optional self-test in OrcaSlicer 2.5.3.
+repository: https://github.com/daseed/orca-preflight
+categories:
+  - analysis-and-costing
+  - profiles-and-calibration
+status: experimental
+status_note: Version 0.2.0 has a documented wheel build and install path; the author reports testing on macOS only.
+installation:
+  method: wheel
+  url: https://github.com/daseed/orca-preflight/blob/fa6bbb45560fae476130a7a5fd3298cd725a20f8/README.md#installation
+  notes: Build the wheel with the documented development command or scripts/dev_install.sh, then install it in an orca-preflight folder under OrcaSlicer's orca_plugins directory.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.3 or later.
+  platforms:
+    - macos
+  requires_custom_build: false
+  notes: The author reports macOS testing; Windows and Linux are described as expected to work but are not tested.
+evidence:
+  - label: README, installation, and test scope
+    url: https://github.com/daseed/orca-preflight/blob/fa6bbb45560fae476130a7a5fd3298cd725a20f8/README.md
+  - label: Plugin capability registration
+    url: https://github.com/daseed/orca-preflight/blob/fa6bbb45560fae476130a7a5fd3298cd725a20f8/src/orca_preflight/__init__.py
+  - label: Wheel build and local installation script
+    url: https://github.com/daseed/orca-preflight/blob/fa6bbb45560fae476130a7a5fd3298cd725a20f8/scripts/dev_install.sh
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

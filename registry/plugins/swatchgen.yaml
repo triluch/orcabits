@@ -1,0 +1,32 @@
+name: Swatchgen
+summary: Creates OrcaSlicer filament-swatch plate projects from Spoolman filament and spool data.
+description: >-
+  Swatchgen reads Spoolman records to identify filaments without a current swatch and groups them into four-chip plate projects.
+  Each chip carries a filament identifier and material label inlaid in a contrasting color, with optional settings for ironing and label fit.
+  Its OrcaSlicer tab can preview and write 3MF projects, while a companion CLI supports dry runs and optional slicing checks.
+  The plugin reads Spoolman and does not change presets or submit prints; the generated projects are opened and sliced by the user.
+  The author describes the templates as built for a Bambu Lab X2D setup and notes that adapting the project may require settings or code changes.
+repository: https://github.com/jedijashwa/swatchgen
+categories:
+  - filament-and-spool-management
+  - modeling-and-textures
+status: experimental
+status_note: Version 0.3.1 has a documented local wheel build, but the author describes the project as setup-specific and not polished.
+installation:
+  method: wheel
+  url: https://github.com/jedijashwa/swatchgen/blob/74578c438da1a1bfbfe1349b20e0f76bbde4d104/README.md#orcaslicer-plugin
+  notes: Configure settings.json, build a wheel with uv build --wheel, and install it through OrcaSlicer's local plugin installer.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 with plugin support.
+  platforms: []
+  requires_custom_build: false
+  notes: The supplied project templates and documented slicing check target a Bambu Lab X2D; other printer setups require adaptation.
+evidence:
+  - label: README, wheel installation, and hardware requirements
+    url: https://github.com/jedijashwa/swatchgen/blob/74578c438da1a1bfbfe1349b20e0f76bbde4d104/README.md
+  - label: Plugin capability registration and Spoolman access
+    url: https://github.com/jedijashwa/swatchgen/blob/74578c438da1a1bfbfe1349b20e0f76bbde4d104/swatchgen/plugin.py
+  - label: Wheel packaging configuration
+    url: https://github.com/jedijashwa/swatchgen/blob/74578c438da1a1bfbfe1349b20e0f76bbde4d104/pyproject.toml
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

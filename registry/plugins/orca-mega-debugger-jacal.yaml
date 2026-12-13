@@ -1,0 +1,32 @@
+name: Orca Mega Debugger
+summary: Inspects OrcaSlicer's plugin API, live state, events, pipeline and logs.
+description: >-
+  Provides an API explorer, live project and preset state, lifecycle-event
+  feed, and plugin inventory. Its optional pipeline probe records slicing
+  steps and sampled configuration values without changing G-code. It can show
+  Orca log errors and permission blocks and generate a Markdown debug report.
+  Upstream tested the plugin in OrcaSlicer 2.5.1 Nightly on Windows.
+repository: https://github.com/itsJaCaL/orca-plugins
+categories:
+  - workflow-and-integrations
+status: available
+status_note: Upstream documents Orca Cloud publication, local installation, and in-Orca testing.
+installation:
+  method: python
+  url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Orca%20Mega%20Debugger/README.md#install
+  notes: Install Orca_Mega_Debugger_any_any.py locally through OrcaSlicer's Plugins window.
+compatibility:
+  orca_slicer: OrcaSlicer with native Python plugin support; tested by upstream in 2.5.1 Nightly.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: Upstream reports in-Orca testing on Windows.
+evidence:
+  - label: Plugin README
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Orca%20Mega%20Debugger/README.md
+  - label: Plugin source
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Orca%20Mega%20Debugger/Orca_Mega_Debugger_any_any.py
+  - label: Orca Cloud listing
+    url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/58199527-b821-47ba-abe8-401b34c98155
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"
