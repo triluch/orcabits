@@ -26,4 +26,4 @@ evidence:
   - label: Wheel build script
     url: https://github.com/WeLizard/orca-plugins/blob/47bc930c5132c9363b55ab8ad90d34acad48dd9b/plugins/creality-connect/build_package.py
 updated_at: "2026-12-04"
-reviewed_at: "2026-12-04"
+reviewed_at: "2026-12-13"

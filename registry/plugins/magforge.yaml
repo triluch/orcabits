@@ -1,0 +1,34 @@
+name: MagForge
+summary: Detects magnet holes, plans pockets and adds pauses for inserting magnets during a print.
+description: >-
+  Finds round, hexagonal and rectangular holes and sealed voids in models, then
+  matches them against a library of magnets and printer clearances. Plans
+  press-fit, glue, sealed or side-slot pockets and provides dimensions or STL
+  negative parts for adding them in OrcaSlicer. Its slicing-pipeline step adds
+  pauses and messages for sealed pockets. OrcaSlicer 2.5's plugin API cannot
+  add parts directly, so users add the planned negative parts in OrcaSlicer.
+repository: https://github.com/itsJaCaL/orca-plugins
+categories:
+  - modeling-and-textures
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream documents a build command and local installation of the generated plugin file.
+installation:
+  method: source
+  url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/MagForge/README.md#install-local-testing
+  notes: Run python tools/build.py in the MagForge folder, then install MagForge_any_any.py locally; first load installs numpy through OrcaSlicer's bundled uv.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with native Python plugin support.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Plugin README
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/MagForge/README.md
+  - label: Plugin source
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/MagForge/MagForge_any_any.py
+  - label: Repository plugin index
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/README.md#plugins
+  - label: Orca Cloud listing
+    url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/55759785-848b-4abe-8942-3d4d456f3f01
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

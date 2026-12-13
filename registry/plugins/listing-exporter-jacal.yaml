@@ -1,0 +1,32 @@
+name: Listing Exporter
+summary: Builds model listings from a sliced plate and helps submit them to model-sharing sites.
+description: >-
+  Reads sliced G-code to fill in listing details such as print settings,
+  filament use, totals, tags and a preview image. Saves listings as Markdown
+  with their picture and can prepare model files for upload. It can publish to
+  Thingiverse through its official API after user confirmation; an optional
+  browser helper fills forms on Printables, MakerWorld, Creality Cloud and
+  Cults3D but does not click Publish. The README says in-Orca testing and
+  real Thingiverse uploads have not yet been completed.
+repository: https://github.com/itsJaCaL/orca-plugins
+categories:
+  - workflow-and-integrations
+status: experimental
+status_note: Upstream documents local installation but reports that in-Orca testing and real Thingiverse uploads are not yet done.
+installation:
+  method: python
+  url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Listing%20Exporter/README.md#install
+  notes: Install Listing_Exporter_any_any.py locally through OrcaSlicer's Plugins window; the browser helper optionally requires Tampermonkey.
+compatibility:
+  orca_slicer: OrcaSlicer with native Python plugin support.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Plugin README
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Listing%20Exporter/README.md
+  - label: Plugin source
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Listing%20Exporter/Listing_Exporter_any_any.py
+  - label: Orca Cloud listing
+    url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/56775fdc-ead0-45b8-84ab-c7bf9d11f8e8
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

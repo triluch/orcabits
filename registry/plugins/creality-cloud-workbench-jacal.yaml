@@ -1,0 +1,33 @@
+name: Creality Cloud Workbench
+summary: Monitors and controls Creality Cloud printers from an OrcaSlicer tab.
+description: >-
+  Lists printers on a Creality Cloud account and polls their live status.
+  Shows CFS slot colours, printer-stored files and print history. Provides
+  controls for pause, stop, lights, temperatures, fan, feed rate and G-code
+  commands. Users can save macros and run them for selected printers. The
+  plugin also supports local installation through OrcaSlicer's Plugins window.
+repository: https://github.com/itsJaCaL/orca-plugins
+categories:
+  - printer-connectivity
+  - monitoring-and-print-farms
+status: available
+status_note: Upstream lists an Orca Cloud subscription and documents local installation.
+installation:
+  method: python
+  url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Workbench%20for%20Creality%20Cloud/README.md#install
+  notes: Subscribe through the Orca Cloud listing or install Workbench_for_Creality_Cloud_any_any.py locally.
+compatibility:
+  orca_slicer: OrcaSlicer with native Python plugin support; upstream does not state a minimum version.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Plugin README
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Workbench%20for%20Creality%20Cloud/README.md
+  - label: Plugin source
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Workbench%20for%20Creality%20Cloud/Workbench_for_Creality_Cloud_any_any.py
+  - label: Orca Cloud listing
+    url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/5f958c86-6a2e-4998-b31f-57b3d1ced411
+  - label: Repository plugin index
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/README.md#plugins
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

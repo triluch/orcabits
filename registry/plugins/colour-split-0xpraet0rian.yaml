@@ -5,6 +5,7 @@ description: >-
   The plugin caps the cut surfaces so the resulting parts can be printed separately.
   Add pegs and sockets, or use plane cuts to fit large models on a smaller bed.
   Auto-orient can place each part on a flat face before sending it back to OrcaSlicer.
+  Platform-specific plugin files are now provided for Windows, Linux, and macOS.
 repository: https://github.com/0xpraet0rian/orca-colorsplitter
 categories:
   - modeling-and-textures
@@ -13,17 +14,19 @@ status_note: Upstream provides a local plugin and reports testing it on OrcaSlic
 installation:
   method: python
   url: https://github.com/0xpraet0rian/orca-colorsplitter#install
-  notes: Install plugin/colour_split_win_x86_64.py through Plugins, then restart OrcaSlicer.
+  notes: Install the platform-specific file from plugin/ through Plugins, then restart OrcaSlicer. Available files cover Windows x86_64, Linux x86_64/ARM64, and macOS Intel/Apple Silicon.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.x with Python plugins.
   platforms:
     - windows
+    - linux
+    - macos
   requires_custom_build: false
-  notes: Windows x64 only; direct plate handoff uses a Windows-specific API.
+  notes: Windows is the tested platform; Linux and macOS builds are explicitly marked untested. Windows hands the file off with WM_COPYDATA; Linux and macOS launch OrcaSlicer with the file so it forwards it to the running instance.
 evidence:
   - label: README, installation, and limitations
-    url: https://github.com/0xpraet0rian/orca-colorsplitter/blob/3c1e46a94c887d12a9c927df40ab9e7aad85da4c/README.md
+    url: https://github.com/0xpraet0rian/orca-colorsplitter/blob/58ac0bbf3101971a7c5b492b91f8d8ae65275c03/README.md
   - label: Installable plugin
-    url: https://github.com/0xpraet0rian/orca-colorsplitter/blob/3c1e46a94c887d12a9c927df40ab9e7aad85da4c/plugin/colour_split_win_x86_64.py
-updated_at: "2026-12-01"
-reviewed_at: "2026-12-01"
+    url: https://github.com/0xpraet0rian/orca-colorsplitter/tree/58ac0bbf3101971a7c5b492b91f8d8ae65275c03/plugin
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

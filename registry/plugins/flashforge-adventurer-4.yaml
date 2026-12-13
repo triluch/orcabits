@@ -27,4 +27,4 @@ evidence:
   - label: Native plugin manifest
     url: https://github.com/niratama/flashforge-adv4-orca-support/blob/0996d0906cbb03ded92028f764aa6149c27a1112/orca_plugin/orca-plugin.json
 updated_at: "2026-12-08"
-reviewed_at: "2026-12-08"
+reviewed_at: "2026-12-13"

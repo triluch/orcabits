@@ -1,0 +1,31 @@
+name: Lithophane Studio
+summary: Turns photos into printable white or multicolor lithophanes from an OrcaSlicer tab.
+description: >-
+  Lithophane Studio converts a photo into a relief panel whose thickness represents image tones when lit from behind.
+  It supports flat and curved panels, lamps, keychains, grayscale prints, and multicolor prints with an AMS.
+  The plugin previews models, writes 3MF projects, and can suggest process-setting changes for lithophane prints.
+  Color output uses white, cyan, magenta, and yellow parts and can be calibrated with printable strips.
+  The author documents slicing checks in OrcaSlicer 2.5.2 with a Bambu Lab X1 Carbon profile; only lithophanes are reported printed.
+repository: https://github.com/barismert98/orcaslicer-lithophane-studio
+categories:
+  - modeling-and-textures
+status: available
+status_note: Version 2.2.1 is available as a downloadable wheel and through Orca Cloud's Plugin Hub.
+installation:
+  method: wheel
+  url: https://github.com/barismert98/orcaslicer-lithophane-studio/releases/latest
+  notes: Install the release wheel locally or subscribe through Orca Cloud and activate the plugin in OrcaSlicer.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later.
+  platforms: []
+  requires_custom_build: false
+  notes: The documented slicing checks use a Bambu Lab X1 Carbon profile; platform testing is not specified.
+evidence:
+  - label: Plugin documentation, workflow, and test scope
+    url: https://github.com/barismert98/orcaslicer-lithophane-studio/blob/4f166a045394b969be8275b21cfc8d514b51eaf8/docs/PLUGIN.md
+  - label: Release and wheel installation
+    url: https://github.com/barismert98/orcaslicer-lithophane-studio/releases/tag/v2.2.1
+  - label: Plugin capability registration
+    url: https://github.com/barismert98/orcaslicer-lithophane-studio/blob/4f166a045394b969be8275b21cfc8d514b51eaf8/src/lithophane_studio/__init__.py
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

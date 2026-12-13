@@ -1,4 +1,4 @@
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 exclusions:
   - repository: https://github.com/zaosoula/orcaslicer-plugin-spoolman
     scope: repository
@@ -351,11 +351,11 @@ exclusions:
   - repository: https://github.com/Pluraprint/orcaslicer-plugin
     scope: repository
     reason: not-installable
-    note: The native plugin needs compatible Pluraprint Desktop and server releases, which upstream says are not available yet.
+    note: Both modes need a compatible Pluraprint server and kiosks also need Pluraprint Desktop. Upstream says compatible releases are not yet available.
     evidence:
       - label: Upstream availability and requirements
-        url: https://github.com/Pluraprint/orcaslicer-plugin/blob/569f23ccedafdea0f84835c2eb2006b5e35a6036/README.md
-    reviewed_at: "2026-12-06"
+        url: https://github.com/Pluraprint/orcaslicer-plugin/blob/a1428c61850802e731f34015dbbf598d270255f5/README.md
+    reviewed_at: "2026-12-13"
   - repository: https://github.com/hunamandomi-byte/potwright
     scope: repository
     reason: not-installable
@@ -505,3 +505,149 @@ exclusions:
       - label: Listed Support Fins project
         url: https://github.com/gittrahan/support-fins
     reviewed_at: "2026-12-08"
+  - repository: https://github.com/gregose/print-review
+    scope: repository
+    reason: out-of-scope
+    note: Installs into Copilot and invokes OrcaSlicer externally for slicing.
+    evidence:
+      - label: Copilot installation and slicing workflow
+        url: https://github.com/gregose/print-review/blob/b236f175e408b8a0c419c64f1d0c2857b508018c/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/reztierk/solidcraft-3mf-color-plugin
+    scope: repository
+    reason: out-of-scope
+    note: Installs into SolidCraft as a WebAssembly importer for 3MF files.
+    evidence:
+      - label: SolidCraft installation and requirements
+        url: https://github.com/reztierk/solidcraft-3mf-color-plugin/blob/3b36a0240b14424fa069104690c105a7ad9a1aac/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/djvalic/taglet
+    scope: repository
+    reason: out-of-scope
+    note: Installs into Kiln OS on the printer, not into OrcaSlicer.
+    evidence:
+      - label: Kiln OS workflow
+        url: https://github.com/djvalic/taglet/blob/2d6be6986c709243bdb0aa92c8e09c823efd6031/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/bnis73/AnycubicBridge-GitHub
+    scope: repository
+    reason: out-of-scope
+    note: The Windows bridge uses an external post-processing hook and OrcaSlicer's built-in Moonraker agent.
+    evidence:
+      - label: OrcaSlicer integration methods
+        url: https://github.com/bnis73/AnycubicBridge-GitHub/blob/7ac521473d30a5621dbc7877063cbea0b5b5f3fc/docs/OrcaSlicer_configuration.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/painlessjeff2016/KilnBridge
+    scope: repository
+    reason: out-of-scope
+    note: Standalone Python post-processor with no OrcaSlicer plugin API integration.
+    evidence:
+      - label: README and post-processing setup
+        url: https://github.com/painlessjeff2016/KilnBridge/blob/88f3d6c78f64848b1f090a8eb3ed8f919fc2d3f0/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/Estcool9/orcaslicer-mcp
+    scope: repository
+    reason: out-of-scope
+    note: External MCP service uses the headless OrcaSlicer AppImage; no plugin installs into OrcaSlicer.
+    evidence:
+      - label: README and MCP service installation
+        url: https://github.com/Estcool9/orcaslicer-mcp/blob/76b142b996e6e1ac97ea1236032ba826b118dc46/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/Menisk7/LocalOrcaCloud
+    scope: repository
+    reason: out-of-scope
+    note: Self-hosted server integrates with OrcaSlicer's cloud sign-in and distributes other plugins; the server itself is not a native plugin.
+    evidence:
+      - label: README and server installation
+        url: https://github.com/Menisk7/LocalOrcaCloud/blob/c92fc38f14a8ecd8941e40b38b2ef072284be0c5/README.md
+      - label: Distribution of separate plugins
+        url: https://github.com/Menisk7/LocalOrcaCloud/blob/c92fc38f14a8ecd8941e40b38b2ef072284be0c5/docs/plugins.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/OnQuill/Platewright-Studio
+    scope: repository
+    reason: out-of-scope
+    note: Standalone Windows application converts saved slicer projects; no native OrcaSlicer plugin is installed.
+    evidence:
+      - label: README and supported project formats
+        url: https://github.com/OnQuill/Platewright-Studio/blob/1ad716636f5ee832064d3fdf289a570911ea8c8c/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/3devangelist/blender-3mf-multimaterial
+    scope: repository
+    reason: out-of-scope
+    note: Installs into Blender and exports 3MF files that OrcaSlicer can open.
+    evidence:
+      - label: README and add-on workflow
+        url: https://github.com/3devangelist/blender-3mf-multimaterial/blob/2f1f25711532430b09d56ccb4eba4edb1bd4b9c9/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/woaishanzha-debug/ZeroSeam-PostProcess
+    scope: repository
+    reason: out-of-scope
+    note: External Python G-code post-processor for Bambu Studio and OrcaSlicer.
+    evidence:
+      - label: README and post-processing workflow
+        url: https://github.com/woaishanzha-debug/ZeroSeam-PostProcess/blob/0e15d0e2a4e0f8bee38aa426d0ac82dc8bf8db26/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/ngominhtam1998/u1-swapopt
+    scope: repository
+    reason: out-of-scope
+    note: Browser tool and external post-processing script for Snapmaker U1 G-code.
+    evidence:
+      - label: README and supported workflows
+        url: https://github.com/ngominhtam1998/u1-swapopt/blob/288bc1e30122869d938db701acdaf54ab99ba07e/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/coffandro/orca-plugin-api-tests
+    scope: repository
+    reason: out-of-scope
+    note: Developer fixtures test individual API pull requests against their branch builds; the repository does not provide an end-user plugin.
+    evidence:
+      - label: Test fixture workflow
+        url: https://github.com/coffandro/orca-plugin-api-tests/blob/bac2b15028e90af760cf37621f917be1b12dba3a/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/Booyaka101/amspaint
+    scope: repository
+    reason: out-of-scope
+    note: Standalone Windows application and CLI export painted 3MF projects to open in OrcaSlicer.
+    evidence:
+      - label: README and export workflow
+        url: https://github.com/Booyaka101/amspaint/blob/6c6d270f03a796da79ec0e2faefb1e210e2b3b25/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/chuckkay/BambuOrca-Studio
+    scope: repository
+    reason: out-of-scope
+    note: Standalone Bambu Studio fork ports OrcaSlicer features into its own slicer application.
+    evidence:
+      - label: README and slicer features
+        url: https://github.com/chuckkay/BambuOrca-Studio/blob/5ae58de82cd4a0b824bd4ed46a4729a9d158e02e/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/ffalcinelli/sashimi
+    scope: repository
+    reason: out-of-scope
+    note: Standalone file previewer integrates with desktop file managers rather than OrcaSlicer.
+    evidence:
+      - label: README and desktop integration
+        url: https://github.com/ffalcinelli/sashimi/blob/99bfaf52b001f9588946ad3e4ae1d81cb769615f/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/sjkelly/OpenK2OS
+    scope: repository
+    reason: out-of-scope
+    note: Printer firmware supplies Moonraker data to OrcaSlicer's built-in printer agent.
+    evidence:
+      - label: README and OrcaSlicer connection
+        url: https://github.com/sjkelly/OpenK2OS/blob/a68d4bc6f50a2e52454669e34a60bb54a94ea738/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/Ach-Mav/Kobra_X_bed_ramper_-_KX_bridge_Plugin
+    scope: repository
+    reason: out-of-scope
+    note: Installs into KX-Bridge to control the printer's bed warmup; no OrcaSlicer plugin is installed.
+    evidence:
+      - label: README and KX-Bridge installation
+        url: https://github.com/Ach-Mav/Kobra_X_bed_ramper_-_KX_bridge_Plugin/blob/f6d328a045b611fe7c19c26b3b4a1ebdf729a7c5/README.md
+    reviewed_at: "2026-12-13"
+  - repository: https://github.com/jeffrudd51/ForgeControl
+    scope: repository
+    reason: out-of-scope
+    note: Standalone Windows printer manager bundles its own OrcaSlicer-derived slicer.
+    evidence:
+      - label: README and Windows application setup
+        url: https://github.com/jeffrudd51/ForgeControl/blob/9146a383fd3841adcd0012a267a0970f5766877a/README.md
+    reviewed_at: "2026-12-13"

@@ -30,4 +30,4 @@ evidence:
   - label: Release with Windows, Linux, and Apple Silicon wheels
     url: https://github.com/RubberDingyRapids/bambu-multi-account/releases/tag/v0.3.31
 updated_at: "2026-12-06"
-reviewed_at: "2026-12-06"
+reviewed_at: "2026-12-13"

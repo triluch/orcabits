@@ -1,0 +1,28 @@
+name: Orca 3MF Cleaner & Color Splitter
+summary: Removes foreign project settings from 3MF files and separates parts by color or disconnected shell.
+description: >-
+  The cleaner keeps geometry, part names, and 3MF color groups while removing foreign printer and plate settings.
+  Export parts for one color or bundle separate color exports in a ZIP.
+  The plugin can also extract disconnected shells from STL or 3MF and arrange them flat on a plate.
+  A mesh report shows dimensions, volume, and open edges.
+repository: https://github.com/hdonin/orca-3mf-cleaner-splitter
+categories:
+  - modeling-and-textures
+  - workflow-and-integrations
+status: experimental
+status_note: Upstream provides a native Python entry file without a published platform test matrix.
+installation:
+  method: python
+  url: https://github.com/hdonin/orca-3mf-cleaner-splitter/blob/HEAD/orca_3mf_cleaner_splitter_any.py
+  notes: Install orca_3mf_cleaner_splitter_any.py through Plugins. The script declares NumPy, lxml, and rectpack.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: README and conversion features
+    url: https://github.com/hdonin/orca-3mf-cleaner-splitter/blob/44652e75bd01987942fb170afe23da38cc128c25/README.md
+  - label: Installable Python file
+    url: https://github.com/hdonin/orca-3mf-cleaner-splitter/blob/44652e75bd01987942fb170afe23da38cc128c25/orca_3mf_cleaner_splitter_any.py
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

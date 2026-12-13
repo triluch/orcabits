@@ -1,0 +1,30 @@
+name: MRiscoC Ender 3 V2 Bridge
+summary: Controls and monitors an Ender 3 V2 running MRiscoC firmware through an ESP32-S3 bridge.
+description: >-
+  The MRiscoC Panel shows the bridge connection, printer state, and live nozzle and bed temperatures.
+  It provides bed mesh, tramming, and probe controls in OrcaSlicer.
+  The panel can also browse files stored on the printer's SD card.
+  The bridge supports wireless job upload and print start through OrcaSlicer's OctoPrint connection.
+repository: https://github.com/djnrg/ESP32_Ender_Bridge
+categories:
+  - printer-connectivity
+  - profiles-and-calibration
+status: available
+status_note: Upstream documents local plugin installation and reports testing the bridge and panel on the specified hardware.
+installation:
+  method: python
+  url: https://github.com/djnrg/ESP32_Ender_Bridge/blob/HEAD/docs/en/PLUGIN_GUIDE.md
+  notes: Install mrisoc_ender_bridge.py through Plugins and connect it to the ESP32-S3 bridge.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.2 with Python plugins.
+  platforms:
+    - macos
+  requires_custom_build: false
+  notes: The panel guide documents macOS and requires the project's ESP32-S3 bridge and a compatible MRiscoC printer.
+evidence:
+  - label: Plugin installation and panel controls
+    url: https://github.com/djnrg/ESP32_Ender_Bridge/blob/771824c9e12fddb0cdee41075c4b32bd67de0500/docs/en/PLUGIN_GUIDE.md
+  - label: Installable plugin and registration
+    url: https://github.com/djnrg/ESP32_Ender_Bridge/blob/771824c9e12fddb0cdee41075c4b32bd67de0500/orca_plugin/mrisoc_ender_bridge/mrisoc_ender_bridge.py
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

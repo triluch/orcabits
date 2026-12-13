@@ -1,0 +1,29 @@
+name: Spoolman for OrcaSlicer
+summary: Adds individual Spoolman spools to OrcaSlicer's filament picker with their remaining weights.
+description: >-
+  Pick a spool to use its synchronized temperatures, flow, pressure advance, and retraction settings.
+  Saving an edit to a synchronized preset can write the settings back to Spoolman.
+  Klipper can account for actual filament used, while other printers use the slicer's estimate when exporting or sending G-code.
+  The OrcaSlicer 2.6 nightly can update presets without a restart and show Spoolman in a dedicated tab.
+repository: https://github.com/Igloczek/spoolman-for-orcaslicer
+categories:
+  - filament-and-spool-management
+  - profiles-and-calibration
+status: experimental
+status_note: Upstream publishes a preview release and reports all documented features working on the 2.6 nightly.
+installation:
+  method: python
+  url: https://github.com/Igloczek/spoolman-for-orcaslicer/releases/latest
+  notes: Install spoolman_for_orcaslicer.py through Plugins, activate it, and enter a reachable Spoolman server address.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later; the full workflow requires a 2.6 nightly.
+  platforms: []
+  requires_custom_build: false
+  notes: The 2.5 series needs a restart to see changed presets and does not have the Spoolman tab.
+evidence:
+  - label: README, installation, and version differences
+    url: https://github.com/Igloczek/spoolman-for-orcaslicer/blob/6e04f56216aab85799e63f1bf4f7787e009100d2/README.md
+  - label: Installable Python release
+    url: https://github.com/Igloczek/spoolman-for-orcaslicer/releases/tag/v0.2.1
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

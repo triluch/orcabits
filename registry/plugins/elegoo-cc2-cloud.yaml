@@ -10,21 +10,23 @@ repository: https://github.com/0xpraet0rian/orca-elegoo-cc2-cloud
 categories:
   - printer-connectivity
 status: experimental
-status_note: The author labels it experimental and provides a Windows x64 plugin file.
+status_note: The author labels it experimental; Windows has been tested on a real printer, while Linux is reviewed but unrun in OrcaSlicer and macOS is experimental.
 installation:
   method: python
   url: https://github.com/0xpraet0rian/orca-elegoo-cc2-cloud#install
-  notes: Install elegoo_cc2_cloud_win_x86_64.py and follow the in-tab guide for cloud sign-in and print setup.
+  notes: Choose the Windows x86_64 or Linux x86_64 file from plugin/; macOS builds are experimental, and upstream has not confirmed the local-install filename Orca expects. Enable printer agents and follow the in-tab guide for cloud sign-in and print setup.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.x with Python plugins.
   platforms:
     - windows
+    - linux
+    - macos
   requires_custom_build: false
-  notes: Targets the Centauri Carbon 2, not the first-generation Centauri Carbon.
+  notes: Windows is the tested platform; Linux code is reviewed but not run with OrcaSlicer, and the macOS build is experimental and untested. LAN mode is not supported.
 evidence:
   - label: README, installation, and cloud workflow
-    url: https://github.com/0xpraet0rian/orca-elegoo-cc2-cloud/blob/47b5d7f38da01e027d9c6e66772bfc730c7d458d/README.md
+    url: https://github.com/0xpraet0rian/orca-elegoo-cc2-cloud/blob/04a1fbba810c372fc9a4ed9f559f3114642d5b90/README.md
   - label: Installable plugin
-    url: https://github.com/0xpraet0rian/orca-elegoo-cc2-cloud/blob/47b5d7f38da01e027d9c6e66772bfc730c7d458d/plugin/elegoo_cc2_cloud_win_x86_64.py
-updated_at: "2026-12-01"
-reviewed_at: "2026-12-01"
+    url: https://github.com/0xpraet0rian/orca-elegoo-cc2-cloud/tree/04a1fbba810c372fc9a4ed9f559f3114642d5b90/plugin
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

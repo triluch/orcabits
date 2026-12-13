@@ -3,6 +3,7 @@ summary: Splits color-painted models into printable parts assigned to separate f
 description: >-
   Color Split reads OrcaSlicer's color painting and separates painted regions into mesh parts.
   It supports raised details and inlays as well as splitting features from the base model.
+  Optional dowel joints add matching holes and printable pins, and the plugin can lay color parts flat for printing.
   The plugin exports individual STLs and a split 3MF, and can add the result to the plate on Windows.
   Other platforms can import the generated 3MF manually.
   Support, seam, and fuzzy-skin painting are not used by the splitter.
@@ -23,6 +24,8 @@ compatibility:
   notes: Windows is the tested platform; other systems use manual 3MF import.
 evidence:
   - label: README
-    url: https://github.com/barismert98/orcaslicer-color-split/blob/main/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-27"
+    url: https://github.com/barismert98/orcaslicer-color-split/blob/7a19837a0939d15726a3f647c8485f91f0629178/README.md
+  - label: Release with dowel joints and flat-part layout
+    url: https://github.com/barismert98/orcaslicer-color-split/releases/tag/v1.4.0
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

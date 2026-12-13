@@ -1,0 +1,33 @@
+name: Model Browser for Creality Cloud
+summary: Searches Creality Cloud models and opens selected downloads on the OrcaSlicer build plate.
+description: >-
+  Searches Creality Cloud by keyword and category, with Free, VIP, Paid,
+  Trending and Newest filters. Shows model details, image galleries and print
+  settings embedded in 3MF profiles. Supports Creality Cloud sign-in to access
+  personal and VIP downloads. Downloads selected models into plugin storage
+  and hands them to the running OrcaSlicer to open on the plate. Requires a
+  Creality Cloud account for account-restricted downloads.
+repository: https://github.com/itsJaCaL/orca-plugins
+categories:
+  - modeling-and-textures
+  - workflow-and-integrations
+status: available
+status_note: Upstream documents Orca Cloud subscription and local plugin installation.
+installation:
+  method: python
+  url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Creality%20Cloud%20Browser/README.md#install
+  notes: Subscribe through the Orca Cloud listing or install Creality_Cloud_Browser_any_any.py locally.
+compatibility:
+  orca_slicer: OrcaSlicer with native Python plugin support; upstream does not state a minimum version.
+  platforms: []
+  requires_custom_build: false
+  notes: The README documents Windows, macOS and Linux file hand-off paths but does not state which platforms were tested.
+evidence:
+  - label: Plugin README
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Creality%20Cloud%20Browser/README.md
+  - label: Plugin source
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Creality%20Cloud%20Browser/Creality_Cloud_Browser_any_any.py
+  - label: Orca Cloud listing
+    url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/58125aac-0db4-4f11-891a-692891cb2708
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

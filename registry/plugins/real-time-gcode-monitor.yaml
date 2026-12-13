@@ -26,4 +26,4 @@ evidence:
   - label: Installable plugin file
     url: https://github.com/whipstein/real-time-gcode-monitor/blob/c5f345b4b2bf0353217357f3c26119f84a9febb5/dist/orca_playback.py
 updated_at: "2026-12-04"
-reviewed_at: "2026-12-04"
+reviewed_at: "2026-12-13"

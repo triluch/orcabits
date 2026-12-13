@@ -1,0 +1,27 @@
+name: Orca Home Repair & Spare Parts Studio
+summary: Generates customizable household replacement parts and packs them onto a printable plate.
+description: >-
+  Choose a template for a part such as a furniture cap, drawer handle, cable grommet, or hose adapter.
+  Adjust its dimensions to fit the item being repaired.
+  Queue multiple copies or mix parts from several templates in one repair kit.
+  The plugin packs the kit onto a plate and exports it as 3MF or STL.
+repository: https://github.com/hdonin/orca-home-repair-studio
+categories:
+  - modeling-and-textures
+status: experimental
+status_note: Upstream provides the single-file plugin without a published platform test matrix.
+installation:
+  method: python
+  url: https://github.com/hdonin/orca-home-repair-studio/blob/HEAD/orca_home_repair_studio_any.py
+  notes: Install orca_home_repair_studio_any.py through Plugins. The script declares NumPy and rectpack.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Templates and repair kit workflow
+    url: https://github.com/hdonin/orca-home-repair-studio/blob/00904759a24676315391fc2e2226f7711e8ef46e/README.md
+  - label: Installable Python file and dependencies
+    url: https://github.com/hdonin/orca-home-repair-studio/blob/00904759a24676315391fc2e2226f7711e8ef46e/orca_home_repair_studio_any.py
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

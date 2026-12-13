@@ -1,0 +1,29 @@
+name: MakerWorld to Anycubic Converter
+summary: Converts MakerWorld 3MF projects to stock Anycubic printer profiles.
+description: >-
+  Pick an Anycubic machine profile from the plugin's tab and load a MakerWorld project.
+  The converter replaces the source machine settings while preserving process choices such as layer height, supports, and infill.
+  It keeps multicolor painting and maps the original material types to Anycubic system presets.
+  It also normalizes incompatible settings from newer Bambu Studio projects and removes conflicting plate overrides.
+repository: https://github.com/rukasos/makerworld-to-kobra-x
+categories:
+  - profiles-and-calibration
+  - workflow-and-integrations
+status: available
+status_note: Upstream provides the single-file plugin in the repository and documents the conversion behavior.
+installation:
+  method: python
+  url: https://github.com/rukasos/makerworld-to-kobra-x/blob/HEAD/makerworld_kobra_x_any.py
+  notes: Download makerworld_kobra_x_any.py, install and activate it through Plugins, then open the MakerWorld to Anycubic tab.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later with Python plugins.
+  platforms: []
+  requires_custom_build: false
+  notes: Upstream describes it as cross-platform but does not name tested operating systems.
+evidence:
+  - label: README and conversion workflow
+    url: https://github.com/rukasos/makerworld-to-kobra-x/blob/f796b1e2bbde9d59fe11489b542e03448ab9dda8/README.md
+  - label: Installable Python file
+    url: https://github.com/rukasos/makerworld-to-kobra-x/blob/f796b1e2bbde9d59fe11489b542e03448ab9dda8/makerworld_kobra_x_any.py
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

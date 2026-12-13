@@ -2,7 +2,8 @@ name: Orca AI Assistant
 summary: Adds AI chat, model analysis, defect-photo diagnosis, and preset-setting suggestions to OrcaSlicer.
 description: >-
   The plugin combines chat with current preset context, 3D geometry and
-  overhang analysis, defect-photo diagnosis, and G-code auditing. It supports
+  overhang analysis, defect-photo diagnosis, G-code auditing, and sliced toolpath
+  and support previews. It supports
   cloud providers and local model endpoints, with no fixed model vendor. Users
   can selectively apply suggested settings to slicer presets. An optional
   local MCP server lets compatible clients inspect the slicer and, if
@@ -24,12 +25,12 @@ compatibility:
   notes: Tested platform coverage is not specified.
 evidence:
   - label: README
-    url: https://github.com/Belik1982/orca-ai-assistant/blob/0f23f3d50c83e9cbbf59860925cd35a9f80cf21a/README.md
+    url: https://github.com/Belik1982/orca-ai-assistant/blob/6155db327c92c2a0397d527b9e98cdf73c85160d/README.md
   - label: Installable plugin file
-    url: https://github.com/Belik1982/orca-ai-assistant/blob/0f23f3d50c83e9cbbf59860925cd35a9f80cf21a/orca_ai_assistant_any.py
+    url: https://github.com/Belik1982/orca-ai-assistant/blob/6155db327c92c2a0397d527b9e98cdf73c85160d/orca_ai_assistant_any.py
   - label: Local MCP server release
     url: https://github.com/Belik1982/orca-ai-assistant/releases/tag/v3.1.0
   - label: Slicer language synchronization
     url: https://github.com/Belik1982/orca-ai-assistant/releases/tag/v3.2.2
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-06"
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

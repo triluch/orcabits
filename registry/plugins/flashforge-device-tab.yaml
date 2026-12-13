@@ -1,11 +1,12 @@
 name: FlashForge Device Tab
 summary: Adds monitoring, file browsing, history, and job controls for FlashForge printers.
 description: >-
-  The monitor can open in Device or in a separate FlashForge tab. It shows job
-  progress, temperatures, a 30-minute chart, and an optional camera stream. It can browse
-  printer files and previews and keeps print history across OrcaSlicer restarts.
+  The monitor can open in Device or in a separate FlashForge tab, with Classic and Modern layouts.
+  It shows job progress, temperatures, a 30-minute chart, and an optional camera stream.
+  It can browse printer files and previews and keeps print history across OrcaSlicer restarts, with filters and CSV export.
   It can pause, resume, or cancel the current job and start a stored file while the printer is idle.
   An authenticated Adventurer 5M can also receive prepared files without starting a print.
+  Optional alerts cover first layers, long pauses, and requests for attention; features vary by printer and firmware.
 repository: https://github.com/UshMask/flashforge-device-tab
 categories:
   - printer-connectivity
@@ -23,10 +24,10 @@ compatibility:
   notes: Windows x64 is the documented supported platform.
 evidence:
   - label: README
-    url: https://github.com/UshMask/flashforge-device-tab/blob/f2ccd8dc78f53f938d598721e6ca6f586833bd39/README.md
+    url: https://github.com/UshMask/flashforge-device-tab/blob/v1.16.0/README.md
   - label: Release with optional FlashForge tab
-    url: https://github.com/UshMask/flashforge-device-tab/releases/tag/v1.12.0
+    url: https://github.com/UshMask/flashforge-device-tab/releases/tag/v1.16.0
   - label: Release with independent printer polling
     url: https://github.com/UshMask/flashforge-device-tab/releases/tag/v1.14.5
-updated_at: "2026-12-01"
-reviewed_at: "2026-12-01"
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

@@ -2,20 +2,19 @@ name: WarRig
 summary: Manages WarRig settings and prepares print-start G-code for a QIDI Q2 from OrcaSlicer.
 description: >-
   The WarRig tab reads and updates settings on a QIDI Q2 running WarRig firmware.
-  It provides the printer's options for print preparation and its air system inside OrcaSlicer.
-  A setup action configures the printer and process presets for the WarRig print-start step.
-  The overview can show the external spool and a live object map with controls to skip individual objects.
-  At print start the overview shows filament changes and any bed-cooling wait.
-  The plugin leaves the G-code unchanged when the printer is not running WarRig.
-repository: https://github.com/RuntimeRangerVS/WarRig-Orcaslicer-Plugin
+  A setup action configures the printer and process presets for WarRig's print-start workflow.
+  The system view shows the bed mesh, input-shaper results, and maintenance due; print history reports recent jobs and totals.
+  The overview shows the external spool, object map, filament changes, and bed-cooling wait, with controls to skip objects and operate the spool.
+  New controls such as bed drying require the current WarRig firmware, and the plugin leaves G-code unchanged on printers without WarRig.
+repository: https://github.com/RuntimeRangerVS/WarRigOrcaslicerPlugin
 categories:
   - printer-connectivity
   - toolpaths-and-gcode
 status: available
-status_note: Upstream publishes an installable ZIP and documents the required printer firmware and profile setup.
+status_note: Upstream publishes an installable ZIP and documents the required printer firmware and profile setup; several recent controls require the newest WarRig release.
 installation:
   method: python
-  url: https://github.com/RuntimeRangerVS/WarRig-Orcaslicer-Plugin/releases/latest
+  url: https://github.com/RuntimeRangerVS/WarRigOrcaslicerPlugin/releases/latest
   notes: Extract the WarRig folder into OrcaSlicer's plugin directory, then open the WarRig tab and run Set up.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
@@ -25,8 +24,8 @@ compatibility:
   notes: Upstream documents Windows installation. The printer must be a QIDI Q2 running WarRig firmware.
 evidence:
   - label: README, installation, and setup
-    url: https://github.com/RuntimeRangerVS/WarRig-Orcaslicer-Plugin/blob/627346581ca26df560259687a2a52edc28926c15/README.md
+    url: https://github.com/RuntimeRangerVS/WarRigOrcaslicerPlugin/blob/3e3332f68d08d3e0ae48d1bea570dcd87ac6f0dd/README.md
   - label: Release with plugin ZIP
-    url: https://github.com/RuntimeRangerVS/WarRig-Orcaslicer-Plugin/releases/tag/V1.5.3
-updated_at: "2026-12-08"
-reviewed_at: "2026-12-08"
+    url: https://github.com/RuntimeRangerVS/WarRigOrcaslicerPlugin/releases/tag/V1.7.1
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

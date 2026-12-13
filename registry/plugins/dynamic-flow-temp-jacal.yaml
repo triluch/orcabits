@@ -1,0 +1,32 @@
+name: Dynamic Flow Temp
+summary: Adjusts nozzle temperature in exported G-code according to volumetric flow.
+description: >-
+  Measures volumetric flow from sliced G-code and inserts M104 temperature
+  changes ahead of the affected moves. Supports filament-based or fixed
+  temperature settings, with configurable flow ranges and temperature limits.
+  Lookahead, peak hold and a first-layer bypass help control when changes are
+  applied. It runs as a slicing-pipeline step and requires that step to be
+  enabled for the process.
+repository: https://github.com/itsJaCaL/orca-plugins
+categories:
+  - toolpaths-and-gcode
+  - profiles-and-calibration
+status: available
+status_note: Upstream documents Orca Cloud subscription and local installation.
+installation:
+  method: python
+  url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Dynamic%20Flow%20Temp/README.md#install-and-use
+  notes: Subscribe through the Orca Cloud listing or install Dynamic_Flow_Temp_any_any.py locally, then enable its slicing-pipeline step.
+compatibility:
+  orca_slicer: OrcaSlicer with native Python plugin and slicing-pipeline support; upstream does not state a minimum version.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Plugin README
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Dynamic%20Flow%20Temp/README.md
+  - label: Plugin source
+    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Dynamic%20Flow%20Temp/Dynamic_Flow_Temp_any_any.py
+  - label: Orca Cloud listing
+    url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/5e8d3425-234e-488e-8a09-c62d048597db
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"

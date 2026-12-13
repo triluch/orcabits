@@ -1,4 +1,4 @@
-name: Bambu Connect
+name: Handoff for Bambu Connect
 summary: Opens the current OrcaSlicer plate in Bambu Connect so you can send it to a Bambu Lab printer.
 description: >-
   Run Send to Bambu Connect from Plugins or pin the action to Speed Dial.
@@ -10,23 +10,23 @@ categories:
   - printer-connectivity
   - workflow-and-integrations
 status: experimental
-status_note: A local v0.1.0 script is available; upstream does not document testing in a real OrcaSlicer build.
+status_note: Upstream publishes a v0.1.1 installable script; its tests use a stand-in rather than a real OrcaSlicer build.
 installation:
   method: python
-  url: https://github.com/Beiri/bambu-connect-plugin/blob/HEAD/bambu_connect.py
+  url: https://github.com/Beiri/bambu-connect-plugin/releases/latest
   notes: Download bambu_connect.py and install it through Plugins. Install Bambu Connect separately.
 compatibility:
-  orca_slicer: A Python-plugin-enabled OrcaSlicer build with orca.host.tools.
+  orca_slicer: OrcaSlicer 2.6 nightly or later with the orca.host.tools API.
   platforms:
     - windows
     - macos
     - linux
   requires_custom_build: false
-  notes: Upstream lists Windows, macOS, and Linux where Bambu Connect is available. Tests use a stand-in for OrcaSlicer.
+  notes: Bambu Connect must be installed on the same computer. On macOS, upstream reports that starting Bambu Connect can drop the file; leave the app open or run the handoff again.
 evidence:
   - label: README and local installation workflow
-    url: https://github.com/Beiri/bambu-connect-plugin/blob/32b86503ca51f49d3cc6231cd9471dfeadd775c3/README.md
-  - label: Plugin manifest and action
-    url: https://github.com/Beiri/bambu-connect-plugin/blob/32b86503ca51f49d3cc6231cd9471dfeadd775c3/bambu_connect.py
-updated_at: "2026-12-08"
-reviewed_at: "2026-12-08"
+    url: https://github.com/Beiri/bambu-connect-plugin/blob/077022647d2c799dc6307c3d302e4e66d5d16548/README.md
+  - label: v0.1.1 installable plugin
+    url: https://github.com/Beiri/bambu-connect-plugin/releases/download/v0.1.1/bambu_connect.py
+updated_at: "2026-12-13"
+reviewed_at: "2026-12-13"
