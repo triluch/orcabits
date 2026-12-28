@@ -14,8 +14,8 @@ status: experimental
 status_note: Tested only on Apple Silicon macOS with a specific 2.5.0 alpha build; supported hole geometries are limited.
 installation:
   method: wheel
-  url: https://github.com/furutsubaki/orcaslicer-hole-reinforcement-plugin#installation
-  notes: Build the documented wheel and install it through OrcaSlicer's local-plugin dialog.
+  url: https://github.com/furutsubaki/orcaslicer-hole-reinforcement-plugin/releases/latest
+  notes: Download the published wheel and install it through OrcaSlicer's local-plugin dialog.
 compatibility:
   orca_slicer: Specific OrcaSlicer 2.5.0 alpha build with the Python plugin API.
   platforms:
@@ -24,6 +24,8 @@ compatibility:
   notes: Tested on Apple Silicon macOS; other platforms and host builds are not verified.
 evidence:
   - label: README
-    url: https://github.com/furutsubaki/orcaslicer-hole-reinforcement-plugin/blob/HEAD/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+    url: https://github.com/furutsubaki/orcaslicer-hole-reinforcement-plugin/blob/306e55978fa49913a291a16a0df681b2023d6650/README.md
+  - label: Release with the plugin wheel
+    url: https://github.com/furutsubaki/orcaslicer-hole-reinforcement-plugin/releases/tag/v1.0.1
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

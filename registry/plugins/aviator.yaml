@@ -1,0 +1,33 @@
+name: Aviator
+summary: Uses an AI service to suggest OrcaSlicer settings for the current model.
+description: >-
+  Aviator sends a model analysis request to the configured AI provider and explains the suggested settings.
+  You select which changes to apply.
+  The plugin applies them as unsaved OrcaSlicer preset edits that you can review or revert.
+  It can also keep an optimized project in a local library for later use.
+  It requires your own Claude, Gemini, or OpenAI API key.
+repository: https://github.com/dlgambill/aviator
+categories:
+  - ai-and-automation
+  - profiles-and-calibration
+status: experimental
+status_note: Public beta. Upstream tested Claude with a live key and used mock responses for Gemini and OpenAI.
+installation:
+  method: python
+  url: https://github.com/dlgambill/aviator/releases/tag/v0.8.3
+  notes: Install aviator.py without renaming it, then set the provider and API key in the plugin panel.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.4 or later.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream lists all three platforms but reports live tests only on Windows with OrcaSlicer 2.5.4.
+evidence:
+  - label: Installation, workflow, and test coverage
+    url: https://github.com/dlgambill/aviator/blob/fb47d424044f72d48597fa39f97e83c1bf09657c/README.md
+  - label: Plugin source
+    url: https://github.com/dlgambill/aviator/blob/fb47d424044f72d48597fa39f97e83c1bf09657c/aviator.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

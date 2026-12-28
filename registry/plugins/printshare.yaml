@@ -1,0 +1,33 @@
+name: PrintShare for OrcaSlicer
+summary: Posts a print's plate image and print details to your PrintShare feed.
+description: >-
+  The plugin can share a print automatically when the upload finishes, when you press Send, or when the printer reports completion.
+  It can also share on G-code export or on demand.
+  A post can include the plate image, printer, filament, weight, and print time.
+  Completion reports require OrcaSlicer to stay open and connected from send to finish.
+  The plugin uses an ingest token from your PrintShare profile.
+repository: https://github.com/mgalpert/printshare-integrations
+categories:
+  - workflow-and-integrations
+  - monitoring-and-print-farms
+status: experimental
+status_note: Upstream documents installation and tested against the OrcaSlicer 2.6 development build.
+installation:
+  method: python
+  url: https://github.com/mgalpert/printshare-integrations/tree/HEAD/orcaslicer-plugin#set-up
+  notes: Follow the upstream install script or install printshare_plugin.py from the Plugins window on Windows. Set a PrintShare ingest token or webhook URL.
+compatibility:
+  orca_slicer: OrcaSlicer 2.6 or later. Upstream checked it against 2.6.0-dev.
+  platforms:
+    - linux
+    - macos
+    - windows
+  requires_custom_build: false
+  notes: The author documents all three platforms but does not state which were tested. An official OrcaSlicer 2.6 nightly is available.
+evidence:
+  - label: Installation and sharing modes
+    url: https://github.com/mgalpert/printshare-integrations/blob/4317fb27373f55e1f40325675c2d0f065497d7b0/orcaslicer-plugin/README.md
+  - label: OrcaSlicer plugin source
+    url: https://github.com/mgalpert/printshare-integrations/blob/4317fb27373f55e1f40325675c2d0f065497d7b0/orcaslicer-plugin/printshare_plugin.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

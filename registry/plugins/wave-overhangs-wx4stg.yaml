@@ -1,0 +1,31 @@
+name: Wave Overhangs (wx4stg)
+summary: Replaces inner walls and bridge infill on steep overhangs with waves anchored to a supported edge.
+description: >-
+  This port computes waves during infill preparation and inserts them into the G-code.
+  It can also generate Hilbert floor infill and remove support extrusion below wave-covered areas.
+  Bambu Lab profiles show the new paths in the normal preview, while other profiles can use the separate Wave Overhangs Preview tab.
+  The print-time estimate does not include the time added by the waves.
+repository: https://github.com/wx4stg/orca-waveoverhangs-plugin
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream supplies a bundled plugin and documents end-to-end slicing checks with a Linux nightly.
+installation:
+  method: python
+  url: https://github.com/wx4stg/orca-waveoverhangs-plugin/blob/b1ce524fd9e06ee37dcb574a32da40d362c1d155/README.md#install-and-use
+  notes: Install dist/wave_overhangs.py locally and select Wave Overhangs in the slicing pipeline. The first load installs NumPy and pyclipper.
+compatibility:
+  orca_slicer: Stock OrcaSlicer with Python slicing pipeline plugins.
+  platforms:
+    - linux
+  requires_custom_build: false
+  notes: Upstream documents tests with a Linux nightly AppImage and does not specify a minimum OrcaSlicer version.
+evidence:
+  - label: Installation, preview behavior, and tests
+    url: https://github.com/wx4stg/orca-waveoverhangs-plugin/blob/b1ce524fd9e06ee37dcb574a32da40d362c1d155/README.md
+  - label: Separate pipeline and preview registration
+    url: https://github.com/wx4stg/orca-waveoverhangs-plugin/blob/b1ce524fd9e06ee37dcb574a32da40d362c1d155/src/wave_overhangs/plugin.py
+  - label: Installable Python bundle
+    url: https://github.com/wx4stg/orca-waveoverhangs-plugin/blob/b1ce524fd9e06ee37dcb574a32da40d362c1d155/dist/wave_overhangs.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

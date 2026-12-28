@@ -1,0 +1,30 @@
+name: Fleet Wrap
+summary: Monitors and controls multiple printers from one OrcaSlicer tab.
+description: >-
+  Fleet Wrap discovers printers on the local network and shows their progress, temperatures, spool colors, and camera feeds side by side.
+  A printer page lets you inspect one machine in more detail.
+  Supported controls vary by printer and can include pause, resume, fan speed, and temperature.
+  FlashForge and Klipper printers can also match loaded spools to OrcaSlicer filament presets.
+  The Bambu Lab integration provides monitoring without the printer controls.
+repository: https://github.com/jontom2702/Fleet-Wrap
+categories:
+  - monitoring-and-print-farms
+  - printer-connectivity
+status: available
+status_note: Upstream documents Plugin Hub and local installation and names the printer models it tested.
+installation:
+  method: python
+  url: https://github.com/jontom2702/Fleet-Wrap#install
+  notes: Install src/fleet_wrap.py locally or subscribe in the Plugin Hub. Allow local network access in OrcaSlicer.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.4 or later.
+  platforms: []
+  requires_custom_build: false
+  notes: Upstream lists FlashForge with stock firmware, Klipper, Bambu Lab, and Anycubic Kobra, with different feature support for each.
+evidence:
+  - label: Installation and printer feature matrix
+    url: https://github.com/jontom2702/Fleet-Wrap/blob/4223dc1fa0f621b86c5f1456e974d39b9653b3f5/README.md
+  - label: Plugin source
+    url: https://github.com/jontom2702/Fleet-Wrap/blob/4223dc1fa0f621b86c5f1456e974d39b9653b3f5/src/fleet_wrap.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

@@ -1,0 +1,30 @@
+name: Even Time
+summary: Uses a tower to smooth changes in layer time that can leave horizontal bands on print walls.
+description: >-
+  Even Time measures the time of each layer and adds time to faster layers without changing the part's print moves.
+  It can reuse a multimaterial prime tower or add a separate tower beside the part.
+  If the slowest tower speed does not add enough time, the printer can wait above the tower.
+  The plugin must run last in the slicing pipeline so later changes do not invalidate its timing.
+repository: https://github.com/akaspin/orca-even-time
+categories:
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream publishes a wheel and documents print trials on a Bambu Lab H2D.
+installation:
+  method: wheel
+  url: https://github.com/akaspin/orca-even-time/releases/latest
+  notes: Install even_time.whl as a local plugin and place Even Time last in the process preset's slicing pipeline.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python slicing pipeline plugins.
+  platforms: []
+  requires_custom_build: false
+  notes: Bambu Lab printers only, with relative extrusion.
+evidence:
+  - label: Installation, tower behavior, and limitations
+    url: https://github.com/akaspin/orca-even-time/blob/cabe274134acfffc7f40c9597e1b680d4bd711f1/README.md
+  - label: Plugin registration
+    url: https://github.com/akaspin/orca-even-time/blob/cabe274134acfffc7f40c9597e1b680d4bd711f1/even_time/__init__.py
+  - label: Wheel release
+    url: https://github.com/akaspin/orca-even-time/releases/tag/v0.1.2
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

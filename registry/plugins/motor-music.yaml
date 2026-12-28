@@ -1,0 +1,36 @@
+name: Motor Music
+summary: Turns MIDI files or notes entered in OrcaSlicer into motion jobs for a Bambu Lab X1 Carbon.
+description: >-
+  Import a MIDI file or enter notes in the editor and listen to a preview on your computer.
+  The plugin maps note pitches to motion speeds so the stepper motors produce the sound.
+  A job uses motion without heating or extruding filament.
+  Export requires the supported X1 Carbon profile with a 0.4 mm nozzle and an empty plate on the printer.
+  Opening the generated job replaces the current OrcaSlicer project.
+repository: https://github.com/barismert98/orcaslicer-motor-music
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: The author played two earlier test files on an X1 Carbon and tested the released plugin in OrcaSlicer, but has not played a job made by the released plugin.
+installation:
+  method: wheel
+  url: https://github.com/barismert98/orcaslicer-motor-music/releases/latest
+  notes: Install the motor_music wheel through Plugins.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later with Python plugins.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: The author tested the plugin on Windows with OrcaSlicer 2.5.3. The manual project-open route on macOS and Linux is documented but untested.
+evidence:
+  - label: Motion job workflow and printer requirements
+    url: https://github.com/barismert98/orcaslicer-motor-music/blob/8b7f002e2fa5517127ffaa5d6b832b0175e194c6/README.md
+  - label: Test scope and manual project opening
+    url: https://github.com/barismert98/orcaslicer-motor-music/blob/8b7f002e2fa5517127ffaa5d6b832b0175e194c6/docs/PLUGIN.md
+  - label: OrcaSlicer wheel configuration
+    url: https://github.com/barismert98/orcaslicer-motor-music/blob/8b7f002e2fa5517127ffaa5d6b832b0175e194c6/pyproject.toml
+  - label: Release wheel
+    url: https://github.com/barismert98/orcaslicer-motor-music/releases/tag/v0.7.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

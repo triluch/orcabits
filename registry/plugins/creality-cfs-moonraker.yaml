@@ -15,8 +15,8 @@ status: experimental
 status_note: Hardware testing is reported on a Creality Hi with one CFS; other listed machines are untested.
 installation:
   method: python
-  url: https://github.com/Ruivalim/orca-creality-cfs-sync/releases/latest
-  notes: Install creality_cfs_sync_any.py from a release using the OrcaSlicer local-plugin installer.
+  url: https://github.com/Ruivalim/orca-creality-cfs-sync/blob/HEAD/creality_cfs_sync_any.py
+  notes: Download creality_cfs_sync_any.py from the repository and install it through Plugins.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.0 alpha or a nightly build with the plugin system.
   platforms: []
@@ -24,6 +24,8 @@ compatibility:
   notes: Desktop platforms are not specified; tested on a Creality Hi with one CFS.
 evidence:
   - label: README and installation
-    url: https://github.com/Ruivalim/orca-creality-cfs-sync/blob/main/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+    url: https://github.com/Ruivalim/orca-creality-cfs-sync/blob/3bf8520a5eeb1ba5e73538cbad9262c35ebc0f71/README.md
+  - label: Installable Python plugin
+    url: https://github.com/Ruivalim/orca-creality-cfs-sync/blob/3bf8520a5eeb1ba5e73538cbad9262c35ebc0f71/creality_cfs_sync_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

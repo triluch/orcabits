@@ -1,0 +1,29 @@
+name: Orca Filament Painting Studio
+summary: Turns images into filament paintings, printable line portraits, or freestanding outline art.
+description: >-
+  Preview how filament colors blend at different layer thicknesses and let the plugin suggest filament swaps.
+  Print calibration strips to measure how much light passes through your own filaments.
+  Export a single-mesh 3MF with layer swaps, or make a single-color line portrait with a frame.
+  For freestanding artwork, clean up the outline in the preview and export it with a matching slotted base.
+repository: https://github.com/hdonin/orca-filament-painting-studio
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes a native single-file plugin as a release download.
+installation:
+  method: python
+  url: https://github.com/hdonin/orca-filament-painting-studio/releases/latest
+  notes: Download orca_filament_painting_studio_any.py and install it through Plugins. The script declares NumPy, Shapely, and ContourPy dependencies.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Painting, line portraits, and standing artwork
+    url: https://github.com/hdonin/orca-filament-painting-studio/blob/425c75ca5566d5992c3f4ea8e655667c49a6c0b4/README.md
+  - label: Python metadata and capability registration
+    url: https://github.com/hdonin/orca-filament-painting-studio/blob/425c75ca5566d5992c3f4ea8e655667c49a6c0b4/orca_filament_painting_studio_any.py
+  - label: Release with Python plugin
+    url: https://github.com/hdonin/orca-filament-painting-studio/releases/tag/1.2.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

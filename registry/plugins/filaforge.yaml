@@ -5,6 +5,7 @@ description: >-
   It can save a new filament preset without replacing the original and write selected settings to Spoolman.
   Before printing, it checks sliced G-code for flow, retraction, and available filament by slot.
   Its preset history lets you compare and restore previous values.
+  It can guide you through calibration tests in order and optionally measure adaptive pressure advance by nozzle.
 repository: https://github.com/xtronets/filaforge
 categories:
   - profiles-and-calibration
@@ -26,8 +27,8 @@ compatibility:
   notes: Upstream lists Windows, macOS, and Linux support. The tests that start OrcaSlicer run on Linux.
 evidence:
   - label: README, installation, and platform coverage
-    url: https://github.com/xtronets/filaforge/blob/0ef163062e4042ca00b1001f758745404a78c5e2/README.en.md
+    url: https://github.com/xtronets/filaforge/blob/dfd9a7bb9bda37d40d2f629cb353c821f6a22d81/README.en.md
   - label: Installable wheel
-    url: https://github.com/xtronets/filaforge/releases/tag/v0.9.6
-updated_at: "2026-12-08"
-reviewed_at: "2026-12-13"
+    url: https://github.com/xtronets/filaforge/releases/tag/v1.2.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

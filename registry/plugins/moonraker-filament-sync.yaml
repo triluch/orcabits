@@ -1,0 +1,30 @@
+name: Moonraker Filament Sync
+summary: Matches filaments loaded on a Klipper printer to installed OrcaSlicer presets.
+description: >-
+  The sync command reads what each printer tool has loaded over Moonraker.
+  It prefers an exact Filament DB match and can fall back to vendor, material, and color.
+  When multiple presets fit equally well, a dialog lets you choose.
+  The plugin selects an installed preset for each confirmed slot and can work with printers that report only material types.
+  The Klipper printer needs a filaments configuration section.
+repository: https://github.com/hyiger/orcaslicer-moonraker-filament-sync
+categories:
+  - filament-and-spool-management
+  - profiles-and-calibration
+status: available
+status_note: Upstream provides the Python file and documents both per-spool and material-only Moonraker setups.
+installation:
+  method: python
+  url: https://github.com/hyiger/orcaslicer-moonraker-filament-sync#using-it
+  notes: Install orca_moonraker_filament_sync_any.py, then use the printer's existing OrcaSlicer connection or set a Moonraker address.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0-rc or later.
+  platforms: []
+  requires_custom_build: false
+  notes: Upstream targets the Klipper port for the Prusa CORE One INDX with Dockside. Any Klipper printer that reports filament materials in the documented format can use the material-only workflow.
+evidence:
+  - label: Setup and matching rules
+    url: https://github.com/hyiger/orcaslicer-moonraker-filament-sync/blob/34ea706351e42fc0cab4adc9377a726b0a30fc06/README.md
+  - label: Plugin source
+    url: https://github.com/hyiger/orcaslicer-moonraker-filament-sync/blob/34ea706351e42fc0cab4adc9377a726b0a30fc06/orca_moonraker_filament_sync_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

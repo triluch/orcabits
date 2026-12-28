@@ -1,0 +1,28 @@
+name: FabRouter for OrcaSlicer
+summary: Checks whether a model fits your printer and can show print shop estimates.
+description: >-
+  The plugin reads the selected printer's build volume and nozzle size, which you can adjust before running the check.
+  It sends an STL copy of the model to FabRouter only when you start a check.
+  Results flag issues such as thin walls, overhangs, small holes, or a part too large for the build volume.
+  The print shop mode checks manufacturing options and can return prices and lead times.
+  The service accepts models up to three megabytes; prices are estimates.
+repository: https://github.com/FabRouter/fabrouter-orcaslicer
+categories:
+  - analysis-and-costing
+status: available
+status_note: Upstream documents how to build and install a self-contained Python file and shows it running in OrcaSlicer.
+installation:
+  method: source
+  url: https://github.com/FabRouter/fabrouter-orcaslicer#install-side-load
+  notes: Run the documented build script and install dist/fabrouter_orcaslicer_plugin_any.py through the Plugins window. An online FabRouter service is required.
+compatibility:
+  orca_slicer: Plugin-enabled OrcaSlicer; upstream documents local installation on 2.5.4 and shows results on 2.5.5.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Plugin modes and source installation
+    url: https://github.com/FabRouter/fabrouter-orcaslicer/blob/482a786fd571fa5de128983574ff531515158f73/README.md
+  - label: Single-file build script
+    url: https://github.com/FabRouter/fabrouter-orcaslicer/blob/482a786fd571fa5de128983574ff531515158f73/scripts/build_plugin.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

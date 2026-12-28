@@ -1,0 +1,29 @@
+name: Orca Wave Overhang Studio
+summary: Rewrites eligible overhang and bridge paths as concentric waves or arcs.
+description: >-
+  Enable the plugin in the slicing pipeline to adjust eligible paths when OrcaSlicer generates G-code.
+  An interactive layer inspector compares paths before and after conversion and shows warnings.
+  The converter handles both plain G-code and packaged G-code with printer metadata.
+  Presets provide initial settings for nozzle width, span, and retraction, with advanced controls for tuning.
+repository: https://github.com/hdonin/orca-wave-overhang-studio
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream documents an automated check of the new slicing hook but does not publish physical print results for it.
+installation:
+  method: python
+  url: https://github.com/hdonin/orca-wave-overhang-studio/releases/latest
+  notes: Download orca_wave_overhang_studio_any.py and install it through Plugins. The script declares NumPy and Shapely dependencies.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins. Automatic conversion needs the G-code post-processing step in the slicing pipeline.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Overhang and bridge conversion workflow
+    url: https://github.com/hdonin/orca-wave-overhang-studio/blob/d18550593c3d946aa61d9f98b9ba298fac4e38fd/README.md
+  - label: Python plugin and slicing pipeline registration
+    url: https://github.com/hdonin/orca-wave-overhang-studio/blob/d18550593c3d946aa61d9f98b9ba298fac4e38fd/orca_wave_overhang_studio_any.py
+  - label: Release with Python plugin and slicing hook notes
+    url: https://github.com/hdonin/orca-wave-overhang-studio/releases/tag/1.2.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

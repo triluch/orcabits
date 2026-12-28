@@ -3,30 +3,28 @@ summary: Sends sliced jobs to Anycubic Cloud printers and monitors them in an Or
 description: >-
   Sign in through the Anycubic Cloud browser window and select a printer registered to that account.
   Set AnySharik as the printer agent to upload sliced G-code from OrcaSlicer, with or without starting a print immediately.
-  The plugin tab can show telemetry and start, pause, resume, or stop jobs.
-  Supported printers can also control ACE Pro drying and edit slot type and color.
-  This workflow uses Anycubic Cloud rather than connecting to a printer's LAN address.
+  The plugin tab shows telemetry and print history and can pause, resume, or stop jobs.
+  It can synchronize ACE Pro materials, control drying on supported printers, and show live camera video on the Kobra S1.
+  It can also reprint supported single-material G-code on the Kobra S1 from the cloud file list.
 repository: https://github.com/rkfsociety/AnySharik
 categories:
   - printer-connectivity
 status: experimental
-status_note: Upstream publishes an installable wheel and documents cloud printer discovery, but does not provide a printer test matrix.
+status_note: Upstream publishes an installable wheel and reports testing core workflows, including the Kobra S1 camera, on OrcaSlicer 2.5.4. Features vary by printer and firmware.
 installation:
   method: wheel
   url: https://github.com/rkfsociety/AnySharik/releases/latest
   notes: Download the AnySharik wheel, install it through Plugins, and activate the printer agent capability.
 compatibility:
-  orca_slicer: A build with Python plugins, Pages, and printer agents; upstream recommends a compatible nightly if needed.
+  orca_slicer: OrcaSlicer 2.5.0 or later with Python plugins, Pages, and printer agents.
   platforms:
     - windows
   requires_custom_build: false
   notes: The documented sign-in workflow uses Windows.
 evidence:
-  - label: README, build, and printer setup
-    url: https://github.com/rkfsociety/AnySharik/blob/2c12dfb031089f638384097d8939266509408c97/README.md
-  - label: Downloadable wheel and upload options
-    url: https://github.com/rkfsociety/AnySharik/releases/tag/v0.3.26
-  - label: ACE Pro controls and persistent sign-in
-    url: https://github.com/rkfsociety/AnySharik/releases/tag/v0.3.31
-updated_at: "2026-12-04"
-reviewed_at: "2026-12-13"
+  - label: README, printer setup, and test coverage
+    url: https://github.com/rkfsociety/AnySharik/blob/8cebfee1351a453195cebecae4374e7b56e18402/README.md
+  - label: Release with installable wheel
+    url: https://github.com/rkfsociety/AnySharik/releases/tag/v0.4.2
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

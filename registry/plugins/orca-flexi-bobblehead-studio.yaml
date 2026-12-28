@@ -4,6 +4,7 @@ description: >-
   Load an STL or 3MF or choose a built-in starter model.
   The flexi tool cuts a model into articulated segments along a selected axis.
   The bobblehead tool can scale the head and make a cavity for a printed spring or metal spring hardware.
+  The printed S-spring option makes a square socket to keep the head facing forward.
   A 3D viewport helps position cuts before exporting the generated parts.
 repository: https://github.com/hdonin/orca-flexi-bobblehead-studio
 categories:
@@ -13,15 +14,17 @@ status_note: Upstream provides a local Python file without a published operating
 installation:
   method: python
   url: https://github.com/hdonin/orca-flexi-bobblehead-studio/blob/HEAD/orca_flexi_bobblehead_studio_any.py
-  notes: Install orca_flexi_bobblehead_studio_any.py through Plugins. The script declares NumPy, manifold3d, and rectpack.
+  notes: Install orca_flexi_bobblehead_studio_any.py through Plugins. The script declares NumPy and manifold3d.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
   platforms: []
   requires_custom_build: false
 evidence:
   - label: README, features, and installation
-    url: https://github.com/hdonin/orca-flexi-bobblehead-studio/blob/2d884630f9249f96a2ac0cd476b7cfaca116eae5/README.md
+    url: https://github.com/hdonin/orca-flexi-bobblehead-studio/blob/fded90923c560c7ce5f1511f4c1b0689ef552ea2/README.md
   - label: Installable Python file and dependencies
-    url: https://github.com/hdonin/orca-flexi-bobblehead-studio/blob/2d884630f9249f96a2ac0cd476b7cfaca116eae5/orca_flexi_bobblehead_studio_any.py
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+    url: https://github.com/hdonin/orca-flexi-bobblehead-studio/blob/fded90923c560c7ce5f1511f4c1b0689ef552ea2/orca_flexi_bobblehead_studio_any.py
+  - label: Spring socket and hinge changes
+    url: https://github.com/hdonin/orca-flexi-bobblehead-studio/releases/tag/1.1.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

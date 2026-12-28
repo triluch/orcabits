@@ -1,0 +1,32 @@
+name: Creator 5 (ph3dmaker)
+summary: Adds a FlashForge Creator 5 control tab and remaps G-code tools to printer slots during upload.
+description: >-
+  The Creator 5 tab shows live status, temperatures, the camera, printer files, and four filament slots.
+  It controls printing, lighting, fans, speed, and Z offset.
+  The printer agent takes the mapping from OrcaSlicer's print dialog or the plugin's table and rewrites tool numbers before sending the file.
+  Connect with the printer's LAN IP address, serial number, and check code.
+  Using the agent for Print and Send requires enabling printer agents and selecting this agent in the printer preset.
+repository: https://github.com/paulohenriquesi/flashforge-orca-plugin
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+status: experimental
+status_note: The author reports simulator tests only; version 0.1.0 has not run inside OrcaSlicer or on a real Creator 5.
+installation:
+  method: python
+  url: https://github.com/paulohenriquesi/flashforge-orca-plugin#instalar
+  notes: Import creator5/creator5.py with Install local plugin, or copy it to the documented plugin folder.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.4 or newer with Python plugins.
+  platforms:
+    - windows
+    - macos
+  requires_custom_build: false
+  notes: The author documents setup on Windows and macOS for the Creator 5 and Creator 5 Pro in LAN mode.
+evidence:
+  - label: Setup, test scope, and credits
+    url: https://github.com/paulohenriquesi/flashforge-orca-plugin/blob/b75cf5f8eb0d860fe15b65562c1fba462ff11ad0/README.md
+  - label: Installable page and printer agent
+    url: https://github.com/paulohenriquesi/flashforge-orca-plugin/blob/b75cf5f8eb0d860fe15b65562c1fba462ff11ad0/creator5/creator5.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

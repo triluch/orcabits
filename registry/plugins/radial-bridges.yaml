@@ -1,0 +1,28 @@
+name: Radial Bridges
+summary: Shortens unsupported bridge spans across ring grooves, open arcs, and other curved gaps.
+description: >-
+  Radial Bridges uses groups of parallel passes across narrow grooves and spoke patterns across wider rings.
+  It checks coverage, gaps, and unsupported span before replacing a region in the G-code.
+  The plugin leaves counterbore support paths in place and can also process internal bridges over sparse infill.
+  For non-Bambu printers, reopen the exported G-code to see the changed paths in OrcaSlicer.
+repository: https://github.com/NoWayOutOfHere/Radial-bridges
+categories:
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream provides the installable script and documents checks with Bambu-style and Klipper-style exports.
+installation:
+  method: python
+  url: https://github.com/NoWayOutOfHere/Radial-bridges/blob/2e366d35b67f7fa875405f0dca6e75e277fecd93/README.md#how-to-use
+  notes: Install orca_radial_bridges_any.py, then add Radial Bridges to the process preset. OrcaSlicer installs NumPy and Shapely.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 with Python slicing pipeline plugins.
+  platforms: []
+  requires_custom_build: false
+  notes: Upstream advises against combining it with Arc Overhang because both modify bridges.
+evidence:
+  - label: Installation, supported bridge shapes, and limits
+    url: https://github.com/NoWayOutOfHere/Radial-bridges/blob/2e366d35b67f7fa875405f0dca6e75e277fecd93/README.md
+  - label: Installable Python plugin
+    url: https://github.com/NoWayOutOfHere/Radial-bridges/blob/2e366d35b67f7fa875405f0dca6e75e277fecd93/orca_radial_bridges_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

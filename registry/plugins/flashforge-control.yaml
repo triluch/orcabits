@@ -1,0 +1,32 @@
+name: Flashforge Control
+summary: Adds a LAN print and filament dashboard for compatible FlashForge printers.
+description: >-
+  The page shows print progress, current layers, temperatures, and loaded materials for a saved printer.
+  It can also fetch a camera frame, list stored jobs, and compare reported filament slots with the current project.
+  Pause, resume, and cancel require an opt-in and confirmation for the selected printer and job.
+  An optional printer agent can show status in the Device tab on supported slicer builds, but cannot send or start jobs.
+  LAN setup needs the printer's IP address, serial number, and check code.
+repository: https://github.com/bloodf/flashforgecontrol
+categories:
+  - printer-connectivity
+  - monitoring-and-print-farms
+status: experimental
+status_note: Upstream documents how to build and install the wheel and reports simulated tests; use inside OrcaSlicer and on physical printers still needs validation.
+installation:
+  method: source
+  url: https://github.com/bloodf/flashforgecontrol#build-and-test
+  notes: Build the bundled dashboard with npm, run scripts/build.py with Python, and import dist/flashforgecontrol_any.whl from OrcaSlicer's Plugins window.
+compatibility:
+  orca_slicer: Requires the Python Pages API; the optional Device interface requires the printer agent API.
+  platforms: []
+  requires_custom_build: false
+  notes: Targets the local HTTP API used by the Adventurer 5M, 5M Pro, AD5X, Creator 5, and Creator 5 Pro. Features vary by firmware.
+evidence:
+  - label: Build, installation, and printer compatibility
+    url: https://github.com/bloodf/flashforgecontrol/blob/abbb2228cb79e86b370366805d06669d007673de/README.md
+  - label: Wheel build script
+    url: https://github.com/bloodf/flashforgecontrol/blob/abbb2228cb79e86b370366805d06669d007673de/scripts/build.py
+  - label: Native page and printer agent registration
+    url: https://github.com/bloodf/flashforgecontrol/blob/abbb2228cb79e86b370366805d06669d007673de/src/flashforgecontrol/__init__.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

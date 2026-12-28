@@ -5,6 +5,8 @@ description: >-
   The overview shows the camera, print progress, and heater readings.
   It also provides controls for print jobs, motion, and the four IFS slots.
   The files view browses jobs already on the printer and can start one with a selected slot mapping.
+  A local relay shares one printer camera connection with multiple viewers.
+  A timer can use the build plate to dry a spool and turns off the heater when drying ends or a print starts.
 repository: https://github.com/ketchupadx/orca-adx-plugin
 categories:
   - printer-connectivity
@@ -13,16 +15,19 @@ status_note: The repository supplies a single-file plugin and documents how to c
 installation:
   method: python
   url: https://github.com/ketchupadx/orca-adx-plugin#installation-orcaslicer
-  notes: Install ad5x_lan_bridge.py locally and point the printer preset's Device UI at the bridge.
+  notes: Install ad5x_lan_bridge.py and point the printer preset's Device UI at the bridge.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.0 or newer with Python plugins.
-  platforms: []
+  platforms:
+    - windows
+    - macos
+    - linux
   requires_custom_build: false
-  notes: Requires a Flashforge AD5X on the local network with LAN Mode enabled.
+  notes: Upstream lists x86-64 and ARM64 for each platform and publishes a single universal script. Platform testing is not stated. Requires a Flashforge AD5X on the local network with LAN Mode enabled.
 evidence:
   - label: README and setup
-    url: https://github.com/ketchupadx/orca-adx-plugin/blob/959f8121be439bddcda7ab415a901e28c73775fc2f4fe2f636f14c7193e8d12e/README.md
+    url: https://github.com/ketchupadx/orca-adx-plugin/blob/df953b0d5e379f17483c1a70b6d4a255a835d85987be415b657a19cbf59f35db/README.md
   - label: Installable bridge
-    url: https://github.com/ketchupadx/orca-adx-plugin/blob/959f8121be439bddcda7ab415a901e28c73775fc2f4fe2f636f14c7193e8d12e/ad5x_lan_bridge.py
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-06"
+    url: https://github.com/ketchupadx/orca-adx-plugin/blob/df953b0d5e379f17483c1a70b6d4a255a835d85987be415b657a19cbf59f35db/ad5x_lan_bridge.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

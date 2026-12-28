@@ -1,0 +1,27 @@
+name: HullGuard
+summary: Adjusts internal infill flow to reduce the visible ridge at sparse-to-solid layer transitions.
+description: >-
+  HullGuard scans sliced G-code for large increases in solid infill above sparse infill.
+  It reduces extrusion on affected internal moves, then gradually returns the flow to normal on higher layers.
+  It keeps visible top surfaces and their backing layer at normal flow.
+  A separate command-line tool can run the same analysis outside OrcaSlicer.
+repository: https://github.com/GCheung55/HullGuard
+categories:
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream publishes an OrcaSlicer wheel and shows side-by-side prints from a Bambu Lab X1C.
+installation:
+  method: wheel
+  url: https://github.com/GCheung55/HullGuard/releases/tag/v0.0.5
+  notes: Install the hullguard wheel through the Plugins window and enable it in the slicing pipeline.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 development builds or later with Python plugin support.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Installation, flow adjustment, and print comparison
+    url: https://github.com/GCheung55/HullGuard/blob/bd654c1223ad103bc9440a03f14d784eec9e98f9/README.md
+  - label: OrcaSlicer integration
+    url: https://github.com/GCheung55/HullGuard/blob/bd654c1223ad103bc9440a03f14d784eec9e98f9/src/hullguard/orca_plugin.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

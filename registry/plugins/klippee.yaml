@@ -16,15 +16,15 @@ installation:
   url: https://github.com/cl-tim/klippee-web/blob/HEAD/docs/guides/orcaslicer-plugin.md
   notes: Install klippee_orca.py through Plugins, then pair it with the Klippee website or a compatible self-hosted instance.
 compatibility:
-  orca_slicer: OrcaSlicer 2.5.2 per the installation guide.
+  orca_slicer: The current installation guide uses OrcaSlicer 2.5.3.
   platforms:
     - windows
   requires_custom_build: false
   notes: The published OrcaSlicer verification describes Windows.
 evidence:
   - label: Installation, backup, and restore guide
-    url: https://github.com/cl-tim/klippee-web/blob/b281b79e72179952d0cd3cf878182ba70b476a7e/docs/guides/orcaslicer-plugin.md
+    url: https://github.com/cl-tim/klippee-web/blob/c5012559fa635aa5431765cba61ba16d6ea695b7/docs/guides/orcaslicer-plugin.md
   - label: Installable Python plugin
-    url: https://github.com/cl-tim/klippee-web/blob/b281b79e72179952d0cd3cf878182ba70b476a7e/public/install/klippee_orca.py
-updated_at: "2026-12-08"
-reviewed_at: "2026-12-13"
+    url: https://github.com/cl-tim/klippee-web/blob/c5012559fa635aa5431765cba61ba16d6ea695b7/public/install/klippee_orca.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

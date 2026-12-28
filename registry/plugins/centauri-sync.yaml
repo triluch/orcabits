@@ -4,27 +4,28 @@ description: >-
   CentauriSync reads the Elegoo printer's CANVAS tray information over the local network.
   Its setup action lets you find or enter the printer and preview the tray assignments before saving them.
   Once configured, OrcaSlicer's Sync filaments action reads the tray material and color.
+  When a Centauri Carbon 2 rejects the saved access code, the plugin can retry with the printer's default code.
   The plugin does not upload or start prints, so printing still uses your existing print host.
 repository: https://github.com/amitkuzi/OrcaPlugin
 categories:
   - filament-and-spool-management
 status: experimental
-status_note: Upstream reports testing native sync on a Centauri Carbon 2 with the 0.3.0 build. The 0.3.1 prerelease has mock tests but is awaiting hardware checks.
+status_note: Upstream reports testing native sync on a Centauri Carbon 2 with the 0.3.0 build. The 0.3.2 prerelease passed simulated tests and is awaiting hardware checks.
 installation:
-  method: source
-  url: https://github.com/amitkuzi/OrcaPlugin/blob/HEAD/CentauriSync/scripts/build_release.py
-  notes: Run the supplied build_release.py script and install the generated centauri_canvas_sync.py through Plugins. Run Centauri CANVAS setup.
+  method: python
+  url: https://github.com/amitkuzi/OrcaPlugin/releases/tag/v0.3.2
+  notes: Extract the release ZIP and install centauri_canvas_sync.py through Plugins without renaming it. Run Centauri CANVAS setup.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.1 with Python plugin support, as documented for installation.
   platforms:
     - windows
     - linux
   requires_custom_build: false
-  notes: The author tested native sync with OrcaSlicer 2.5.2 on Linux and documents a Windows upgrade workflow. The Centauri Carbon 2 needs its LAN access code.
+  notes: The author tested native sync with OrcaSlicer 2.5.2 on Linux and documents a Windows upgrade workflow. The prerelease also recognizes Centauri and Centauri 2 presets. The Centauri Carbon 2 needs its LAN access code.
 evidence:
   - label: CentauriSync README and validation scope
-    url: https://github.com/amitkuzi/OrcaPlugin/blob/b8d5ab062ba273b301298c0ea3b81dafbea673a3/CentauriSync/README.md
-  - label: Source package builder
-    url: https://github.com/amitkuzi/OrcaPlugin/blob/b8d5ab062ba273b301298c0ea3b81dafbea673a3/CentauriSync/scripts/build_release.py
-updated_at: "2026-12-01"
-reviewed_at: "2026-12-13"
+    url: https://github.com/amitkuzi/OrcaPlugin/blob/77c0ecb6faf906f76a9612f5845ed29bea8b6d3f/CentauriSync/README.md
+  - label: Prerelease package and access-code fallback
+    url: https://github.com/amitkuzi/OrcaPlugin/releases/tag/v0.3.2
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

@@ -1,0 +1,28 @@
+name: Prize Wheel Studio
+summary: Designs printable prize wheels and game spinners with custom labels and segment weights.
+description: >-
+  Choose between two and 24 segments, then add prizes, labels, or logos and set their relative weights.
+  Test a spin in the preview and inspect the printable parts in 3D.
+  Choose a tabletop stand or wall mount and a printed knob or optional 608 bearing.
+  The plugin can split an oversized wheel or stand to fit the active build plate.
+  Export the parts as a multi-object 3MF or as STL.
+repository: https://github.com/hdonin/prize-wheel-studio
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream ships the single-file plugin and documents local installation through OrcaSlicer.
+installation:
+  method: python
+  url: https://github.com/hdonin/prize-wheel-studio/blob/HEAD/prize_wheel_studio_any.py
+  notes: Download prize_wheel_studio_any.py and install it through Plugins.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Wheel options, build-plate sizing, and local installation
+    url: https://github.com/hdonin/prize-wheel-studio/blob/ad928484d58ff0ce34e3d2b03f6ae0b7458fd72d/README.md
+  - label: Installable Python file and capability registration
+    url: https://github.com/hdonin/prize-wheel-studio/blob/ad928484d58ff0ce34e3d2b03f6ae0b7458fd72d/prize_wheel_studio_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

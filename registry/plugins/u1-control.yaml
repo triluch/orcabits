@@ -20,10 +20,10 @@ compatibility:
   orca_slicer: OrcaSlicer 2.5 or newer.
   platforms: []
   requires_custom_build: false
-  notes: Platform support is not specified. Cloud monitoring requires Snapmaker Orca open and signed in on the same computer.
+  notes: Supports stock firmware and U1 Extended Firmware. Upstream recommends ForgeU1 for full sync and features such as printer-side scheduling. Cloud monitoring requires Snapmaker Orca open and signed in on the same computer.
 evidence:
   - label: README
-    url: https://github.com/bloodf/u1control/blob/fe8291b973469f617ec3ecb9efb4ca2c015ce8d9/README.md
+    url: https://github.com/bloodf/u1control/blob/b98b0aa939c251e7da5aed63165869c7c18888bd/README.md
   - label: Orca Cloud listing
     url: https://cloud.orcaslicer.com/p/55b8c347d443
   - label: Releases
@@ -40,5 +40,7 @@ evidence:
     url: https://github.com/bloodf/u1control/releases/tag/v0.35.0
   - label: Multi-printer status view
     url: https://github.com/bloodf/u1control/releases/tag/v0.36.0
-updated_at: "2026-12-08"
-reviewed_at: "2026-12-13"
+  - label: ForgeU1 firmware support
+    url: https://github.com/bloodf/u1control/releases/tag/v0.44.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

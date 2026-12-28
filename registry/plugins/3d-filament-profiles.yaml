@@ -6,7 +6,7 @@ description: >-
   Link slots to spools to see estimated grams from the most recent slice and deduct them from inventory.
   Automatic matching distinguishes support filament from ordinary filament and checks spool material,
   colour, and available weight before a print.
-  An optional companion service can keep Bambu AMS spool locations current for matching inside the plugin.
+  An optional companion service updates Bambu AMS spool locations and lets the plugin split usage between spools when you replace one mid-print.
   The integration requires a 3D Filament Profiles API key.
 repository: https://github.com/macdat-git/orcaslicer-3dfp-plugin
 categories:
@@ -26,8 +26,8 @@ compatibility:
   notes: For printers without a detected match, the plugin requests the service's printer-neutral profile.
 evidence:
   - label: README, supported workflow, and testing
-    url: https://github.com/macdat-git/orcaslicer-3dfp-plugin/blob/d153e48833990ee39f8b56baba20cfa4a905518f/README.md
+    url: https://github.com/macdat-git/orcaslicer-3dfp-plugin/blob/b6465fa13f98f5b06338f95ba1fa19c4316fe997/README.md
   - label: Installable plugin and manifest
-    url: https://github.com/macdat-git/orcaslicer-3dfp-plugin/blob/1928923092656d6cbc0c43b74fd5c95011a2db66/threedfp_profiles.py
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+    url: https://github.com/macdat-git/orcaslicer-3dfp-plugin/blob/b6465fa13f98f5b06338f95ba1fa19c4316fe997/threedfp_profiles.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

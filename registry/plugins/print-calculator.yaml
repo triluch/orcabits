@@ -4,13 +4,14 @@ description: >-
   Print Calculator prices each sliced build plate using filament use, printer energy, and machine wear.
   Users can add labour, shipping, tax, fees, and markup to calculate profit, margin, and break-even.
   Filament prices can come from read-only Spoolman lookups or OrcaSlicer presets.
-  Quotes can be saved or exported.
+  You can price a job without a sliced file by entering filament weight and print time.
+  Quotes can be saved or exported, with language and number formats that follow the selected locale.
   The calculator can price an order smaller than one print run without charging for every spare part.
 repository: https://github.com/bloodf/orca_print_calculator
 categories:
   - analysis-and-costing
 status: experimental
-status_note: Orca Cloud and a downloadable wheel are documented, but the README says the native workflow has not been verified in OrcaSlicer.
+status_note: Orca Cloud and a downloadable wheel are documented. The author still asks users to test the current release inside OrcaSlicer.
 installation:
   method: wheel
   url: https://github.com/bloodf/orca_print_calculator#install
@@ -19,11 +20,17 @@ compatibility:
   orca_slicer: OrcaSlicer 2.5 or later.
   platforms: []
   requires_custom_build: false
-  notes: The supported host workflow and platform compatibility are not independently verified in the README.
+  notes: Requires a web view based on Chrome 111, Safari 16.4, or a later version. The author documents installation on Windows, macOS, and Linux without giving native test results for those platforms.
 evidence:
   - label: README
-    url: https://github.com/bloodf/orca_print_calculator/blob/71449051d56c50b20fe57e54a67c73ae22dfae4f/README.md
+    url: https://github.com/bloodf/orca_print_calculator/blob/v0.18.0/README.md
   - label: Per-piece pricing for partial runs
     url: https://github.com/bloodf/orca_print_calculator/releases/tag/v0.13.0
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-13"
+  - label: Web view requirements
+    url: https://github.com/bloodf/orca_print_calculator/releases/tag/v0.16.0
+  - label: Manual job entries
+    url: https://github.com/bloodf/orca_print_calculator/releases/tag/v0.17.0
+  - label: Current wheel and Italian localization
+    url: https://github.com/bloodf/orca_print_calculator/releases/tag/v0.18.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

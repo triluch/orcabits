@@ -3,17 +3,18 @@ summary: Adds flow, pressure-advance, retraction, and dimensional-accuracy calib
 description: >-
   The maximum-flow tool reads values from OrcaSlicer presets and supports manual overrides.
   The pressure-advance and retraction tools generate calibration towers for their respective settings.
+  You can choose a filament slot for a calibration, and the pressure-advance tool supports Bambu Lab printers.
   The accuracy tool calculates XY scale and contour adjustments from measurements and applies them to a project copy.
   All four tools are packaged in one plugin, with individual tabs that can be enabled separately.
 repository: https://github.com/dmitry-sorkin/k3d-orca-plugins
 categories:
   - profiles-and-calibration
-status: experimental
-status_note: Upstream documents building and locally installing the combined wheel.
+status: available
+status_note: Upstream publishes a recommended wheel for regular use and separate experimental nightly builds.
 installation:
-  method: source
-  url: https://github.com/dmitry-sorkin/k3d-orca-plugins/blob/HEAD/README.en.md
-  notes: Build the k3d-calibrators wheel with the supplied build script and install it through Plugins.
+  method: wheel
+  url: https://github.com/dmitry-sorkin/k3d-orca-plugins/releases/latest
+  notes: Download the recommended k3d_kalibrators wheel and install it through Plugins.
 compatibility:
   orca_slicer: Upstream documents OrcaSlicer 2.5.2.
   platforms:
@@ -22,8 +23,8 @@ compatibility:
   notes: Upstream documents automatic G-code preview on Windows; otherwise the plugin can show the generated file path.
 evidence:
   - label: README and build instructions
-    url: https://github.com/dmitry-sorkin/k3d-orca-plugins/blob/dcd7aaabc0355054498c47ec943eb22e8615609b/README.en.md
-  - label: Combined plugin package
-    url: https://github.com/dmitry-sorkin/k3d-orca-plugins/tree/dcd7aaabc0355054498c47ec943eb22e8615609b/plugins/k3d-calibrators
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-06"
+    url: https://github.com/dmitry-sorkin/k3d-orca-plugins/blob/a88acd2a73e851118e2fe71fc5effbe6bb60bae2/README.md
+  - label: Recommended wheel and calibration changes
+    url: https://github.com/dmitry-sorkin/k3d-orca-plugins/releases/tag/v1.9
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

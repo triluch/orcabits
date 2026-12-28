@@ -14,8 +14,8 @@ status: available
 status_note: README documents installation and preset updates for OrcaSlicer 2.5 beta/RC or a suitable nightly.
 installation:
   method: python
-  url: https://github.com/tarknap/easy-speed-slider#installation
-  notes: Install the plugin through OrcaSlicer's plugin manager using the documented local-plugin workflow.
+  url: https://github.com/tarknap/easy-speed-slider/blob/HEAD/speed_slider.py
+  notes: Download speed_slider.py from the repository and install it locally through Plugins.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.0 beta/RC or a nightly with the preset editing API; not 2.5.0 alpha or 2.4.x.
   platforms: []
@@ -23,6 +23,8 @@ compatibility:
   notes: No operating-system support or test matrix is stated.
 evidence:
   - label: README
-    url: https://github.com/tarknap/easy-speed-slider/blob/HEAD/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+    url: https://github.com/tarknap/easy-speed-slider/blob/6f0491a90072d743d57b90558833f77724b73f35/README.md
+  - label: Installable Python file
+    url: https://github.com/tarknap/easy-speed-slider/blob/6f0491a90072d743d57b90558833f77724b73f35/speed_slider.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

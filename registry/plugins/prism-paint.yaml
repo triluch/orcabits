@@ -1,0 +1,31 @@
+name: Prism Paint
+summary: Paints gradients and color textures on model surfaces and saves them as editable 3MF projects.
+description: >-
+  Use a brush stroke, fill a surface from a point, or apply a blend to the whole model.
+  The editor can also color face groups prepared with the separate Prism Groups plugin.
+  It creates native surface paint and can blend two to four physical filaments of the same material by alternating colors on whole layers.
+  Save a painted copy as a 3MF project and open it to check the tool assignments and purge requirements.
+repository: https://github.com/tazhis/prism-paint
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes the local plugin file and reports successful slicing checks, with physical print quality unverified.
+installation:
+  method: python
+  url: https://github.com/tazhis/prism-paint/blob/48b69cc5f82b279a6902a9d08f4b2ee94229e92e/README.md#getting-started
+  notes: Install prism_paint_any.py, enable it, and open Prism Paint with a printable object and at least two physical filament presets on the plate.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.3 or later with Python plugin support.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: Upstream reports slicing checks on Windows with the Creator 5 profile and has not verified other operating systems.
+evidence:
+  - label: Installation, editing workflow, and compatibility
+    url: https://github.com/tazhis/prism-paint/blob/48b69cc5f82b279a6902a9d08f4b2ee94229e92e/README.md
+  - label: Installable Python plugin
+    url: https://github.com/tazhis/prism-paint/blob/48b69cc5f82b279a6902a9d08f4b2ee94229e92e/prism_paint_any.py
+  - label: Release notes
+    url: https://github.com/tazhis/prism-paint/releases/tag/v1.5.3
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

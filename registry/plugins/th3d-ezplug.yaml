@@ -1,0 +1,32 @@
+name: EZPlug for OrcaSlicer
+summary: Turns a printer's smart plug on from OrcaSlicer and waits for the printer before uploading a job.
+description: >-
+  A power card in Prepare and Preview shows the selected printer's plug state and power draw.
+  The setup wizard pairs a TH3D EZPlug or compatible Tasmota plug with a Klipper or OctoPrint printer.
+  When you select Print or Send with the printer off, the plugin turns it on and waits for the print host to respond.
+  After the transfer you can start the print, open the printer screen, or leave the file for later.
+  Before switching the plug off, the plugin checks for an active print or a hot nozzle and asks for confirmation.
+repository: https://github.com/th3dstudio/OrcaSlicer-EZPlug
+categories:
+  - printer-connectivity
+  - workflow-and-integrations
+status: available
+status_note: Upstream publishes a ready-to-install Python file and documents Klipper and OctoPrint setup.
+installation:
+  method: python
+  url: https://github.com/th3dstudio/OrcaSlicer-EZPlug/releases/latest
+  notes: Install th3d_ezplug.py in Plugins, then run the setup wizard from the Printer Power card.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or newer.
+  platforms: []
+  requires_custom_build: false
+  notes: Requires a TH3D EZPlug or compatible Tasmota plug reachable over the local network. Upstream does not give a desktop test matrix.
+evidence:
+  - label: Requirements, setup, and power workflow
+    url: https://github.com/th3dstudio/OrcaSlicer-EZPlug/blob/7c8d900f7028ba3ba7f78ea664f165c0412e6128/README.md
+  - label: Native panel and printer agent
+    url: https://github.com/th3dstudio/OrcaSlicer-EZPlug/blob/7c8d900f7028ba3ba7f78ea664f165c0412e6128/th3d_ezplug.py
+  - label: Release with installable Python file
+    url: https://github.com/th3dstudio/OrcaSlicer-EZPlug/releases/tag/v1.0.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

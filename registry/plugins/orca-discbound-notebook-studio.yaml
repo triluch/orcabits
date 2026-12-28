@@ -1,0 +1,28 @@
+name: Orca Discbound Notebook Studio
+summary: Designs printable notebook covers, binding holes, and custom discs.
+description: >-
+  Choose discbound, Wire-O, spiral, or ring-binder layouts and preview the hole positions while you edit the cover.
+  Turn an image into up to 16 colors and set relief heights or filament assignments for individual colors.
+  Add curved text, stickers, or decorative textures and make custom binding discs with inlays.
+  Choose a face-down inlay, embossed or engraved relief, or a layer swap for a single-extruder printer.
+  Export the cover or a fit test as 3MF, STL, or SVG.
+repository: https://github.com/hdonin/orca-discbound-notebook-studio
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream documents Orca Cloud and local installation and provides the complete Python plugin.
+installation:
+  method: python
+  url: https://github.com/hdonin/orca-discbound-notebook-studio/blob/HEAD/orca_discbound_notebook_studio_any.py
+  notes: Download orca_discbound_notebook_studio_any.py and install it through Plugins, or install from Orca Cloud.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Binding systems, cover editor, and installation
+    url: https://github.com/hdonin/orca-discbound-notebook-studio/blob/bd33e72ea7d2a21db86a856f28affe3d22d964dc/README.md
+  - label: Installable Python file and capability registration
+    url: https://github.com/hdonin/orca-discbound-notebook-studio/blob/bd33e72ea7d2a21db86a856f28affe3d22d964dc/orca_discbound_notebook_studio_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

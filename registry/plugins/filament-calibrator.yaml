@@ -1,0 +1,29 @@
+name: Filament Calibrator
+summary: Guides filament calibration tests and converts the results into OrcaSlicer filament settings.
+description: >-
+  Choose a filament and a calibration level, or select symptoms to find relevant tests.
+  The wizard supplies test ranges and turns measurements or selected test patterns into profile values for temperature, flow, pressure advance, and retraction.
+  The summary shows the original and new values, and you can edit the results or restore the original settings.
+  On OrcaSlicer 2.5, the wizard guides you through saving filament profile changes in the slicer.
+repository: https://github.com/tecnologer/orca-filament-calibrator
+categories:
+  - profiles-and-calibration
+status: available
+status_note: Upstream documents local and Orca Cloud installation and reports testing on OrcaSlicer 2.5.4.
+installation:
+  method: python
+  url: https://github.com/tecnologer/orca-filament-calibrator/blob/1a18fe641037efbfdf60cef755335b0e5daab03a/README.md#manual-install
+  notes: Install filament_calibrator_any.py with its original filename and open the Filament Calibrator tab.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later with Python plugin support.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Installation, test workflow, and profile saving
+    url: https://github.com/tecnologer/orca-filament-calibrator/blob/1a18fe641037efbfdf60cef755335b0e5daab03a/README.md
+  - label: Installable Python plugin
+    url: https://github.com/tecnologer/orca-filament-calibrator/blob/1a18fe641037efbfdf60cef755335b0e5daab03a/filament_calibrator_any.py
+  - label: Published release
+    url: https://github.com/tecnologer/orca-filament-calibrator/releases/tag/0.2.5
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

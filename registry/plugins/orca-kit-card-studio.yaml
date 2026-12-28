@@ -1,0 +1,28 @@
+name: Orca Kit Card Studio
+summary: Designs flat kit cards with snap-together parts for two-color printing.
+description: >-
+  Start from a model template or a blank card and add names, shapes, or silhouettes from uploaded artwork.
+  The editor adds matching slots to the base for custom snap-in parts.
+  Inspect the assembled model, exploded view, and flat layout before export.
+  Adjust slot clearance and breakaway sprues and print a fit gauge before a full card.
+  Export a two-color 3MF, an STL, or an SVG.
+repository: https://github.com/hdonin/orca-kit-card-studio
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream provides the single-file plugin, a documented installation method, and a version 1.0 release.
+installation:
+  method: python
+  url: https://github.com/hdonin/orca-kit-card-studio/blob/HEAD/orca_kit_card_studio_any.py
+  notes: Download orca_kit_card_studio_any.py and install it through Plugins, or install from Orca Cloud.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Templates, fit controls, and installation
+    url: https://github.com/hdonin/orca-kit-card-studio/blob/79f702906c1b1f8fdc4656eff88ab6eaa340a0b4/README.md
+  - label: Installable Python file and capability registration
+    url: https://github.com/hdonin/orca-kit-card-studio/blob/79f702906c1b1f8fdc4656eff88ab6eaa340a0b4/orca_kit_card_studio_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

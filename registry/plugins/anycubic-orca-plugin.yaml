@@ -1,0 +1,37 @@
+name: Anycubic Orca Plugin
+summary: Adds local and cloud printing for supported Anycubic Kobra printers.
+description: >-
+  The printer agent sends jobs over the local network or through Anycubic Cloud.
+  Anycubic Workbench shows print progress, temperatures, camera feeds, and ACE filament slots.
+  It can map project filaments to ACE slots and checks that every used filament has a slot before starting a print.
+  Browser sign-in is required for cloud mode; local mode uses printer discovery instead.
+  The bundled profile pack also adds printer presets, build plate models, and textures.
+repository: https://github.com/Aroslavv/AnycubicOrcaPlugin
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+status: available
+status_note: Upstream publishes a wheel bundle with installers for Windows, Linux, and macOS.
+installation:
+  method: wheel
+  url: https://github.com/Aroslavv/AnycubicOrcaPlugin/releases/latest
+  notes: Extract the release ZIP, close OrcaSlicer, and run the installer for your operating system.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.3 or newer.
+  platforms:
+    - windows
+    - linux
+    - macos
+  requires_custom_build: false
+  notes: >-
+    Upstream tested Debian 13 with the AppImage and macOS 15.5 on Apple Silicon.
+    The Linux web view tested by upstream supports the LAN camera only.
+evidence:
+  - label: Setup, supported workflows, and platform notes
+    url: https://github.com/Aroslavv/AnycubicOrcaPlugin/blob/c0678495700e09240e9273b7712b4a9ec6c9bc75/README.md
+  - label: Native wheel entry point
+    url: https://github.com/Aroslavv/AnycubicOrcaPlugin/blob/c0678495700e09240e9273b7712b4a9ec6c9bc75/anycubic_orca_plugin/__init__.py
+  - label: Wheel bundle and installer release
+    url: https://github.com/Aroslavv/AnycubicOrcaPlugin/releases/tag/v2.4.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

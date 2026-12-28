@@ -31,4 +31,4 @@ evidence:
   - label: Platform rendering differences
     url: https://github.com/H1D/filament-booth/blob/0afeb6dfa2f3d39bb6d90b6614be7727e87f6246/packages/orca-plugin/HUB.md
 updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+reviewed_at: "2026-12-28"

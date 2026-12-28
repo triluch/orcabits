@@ -1,0 +1,34 @@
+name: Gridfinity 3D Print Label Maker
+summary: Designs printable Gridfinity bin labels in an OrcaSlicer tab or floating window.
+description: >-
+  Choose a slide-in tab, flat plate, or wedge and add lettering and icons.
+  Make the design with a flush inlay, embossed detail, or recessed detail.
+  Queue several labels and preview their layout on a build plate before export.
+  Export multicolor 3MF files with separate label parts or export the whole plate as STL.
+  Save a model for manual import or open the 3MF as a separate OrcaSlicer project.
+repository: https://github.com/agilejoe/gridfinity-3d-print-label-maker
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream documents local installation and commits a self-contained Python plugin as well as the browser app.
+installation:
+  method: python
+  url: https://github.com/agilejoe/gridfinity-3d-print-label-maker/blob/HEAD/orca_plugin/gridfinity_label_maker/gridfinity_label_maker.py
+  notes: Download gridfinity_label_maker.py and install it through Plugins. The README also documents how to build the plugin from source.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream documents installation on all three platforms. Opening a new 3MF project from the plugin can require permission to invoke the system's file opener.
+evidence:
+  - label: Label designs, OrcaSlicer installation, and platform support
+    url: https://github.com/agilejoe/gridfinity-3d-print-label-maker/blob/15a0c0c93fc25fdae5968f00a0aeb5bdb1551719/README.md#orcaslicer-25-plugin-v02
+  - label: Installable Python file with page and window registration
+    url: https://github.com/agilejoe/gridfinity-3d-print-label-maker/blob/15a0c0c93fc25fdae5968f00a0aeb5bdb1551719/orca_plugin/gridfinity_label_maker/gridfinity_label_maker.py
+  - label: Plugin build command
+    url: https://github.com/agilejoe/gridfinity-3d-print-label-maker/blob/15a0c0c93fc25fdae5968f00a0aeb5bdb1551719/package.json
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

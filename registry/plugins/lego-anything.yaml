@@ -1,0 +1,34 @@
+name: Lego Anything
+summary: Adds LEGO or DUPLO studs and sockets to STL and 3MF models.
+description: >-
+  Position studs and sockets on a shared grid and preview the fit against the model outline.
+  Rotate or scale the model to make room for a given number of studs.
+  Choose standard brick layouts or different socket shapes and add clearance pockets where needed.
+  The exported 3MF puts the studs in a separate part and the sockets in a negative part for later editing.
+  The author recommends checking the fit with a small test tile, especially for DUPLO.
+repository: https://github.com/0xpraet0rian/Lego-Anything
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream provides ready-to-install Python files and a local install guide. The license limits use to noncommercial purposes.
+installation:
+  method: python
+  url: https://github.com/0xpraet0rian/Lego-Anything/tree/HEAD/dist
+  notes: Install the Python file for your operating system and CPU architecture through the plugin manager, then restart OrcaSlicer.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.x with Python plugins.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream provides an x86-64 file for Windows and x86-64 and Arm64 files for Linux and macOS. The author marks Linux and macOS untested.
+evidence:
+  - label: Connectors, local installation, and platform limits
+    url: https://github.com/0xpraet0rian/Lego-Anything/blob/69a067fbc19269b3cfeefbc77f586e4707369e49/README.md
+  - label: Native OrcaSlicer page registration
+    url: https://github.com/0xpraet0rian/Lego-Anything/blob/69a067fbc19269b3cfeefbc77f586e4707369e49/src/plugin.py
+  - label: Installable Python files
+    url: https://github.com/0xpraet0rian/Lego-Anything/tree/69a067fbc19269b3cfeefbc77f586e4707369e49/dist
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

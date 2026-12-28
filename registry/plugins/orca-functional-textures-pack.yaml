@@ -1,0 +1,29 @@
+name: SevenLabs 3D Functional Textures Pack
+summary: Adds 36 seamless heightmaps for grips, industrial surfaces, and geometric reliefs.
+description: >-
+  The pack supplies grayscale textures at 512 by 512 pixels.
+  Grip designs include diamond knurling, rubber ribs, and tactile dots.
+  Industrial and decorative options include tread plate, grates, circuit traces, and fluted columns.
+  Select a texture in OrcaSlicer's Texture Displacement tool and adjust tile size and depth before baking it onto the model.
+repository: https://github.com/hdonin/orca-functional-textures-pack
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes a wheel and documents how to use the registered texture library in OrcaSlicer.
+installation:
+  method: wheel
+  url: https://github.com/hdonin/orca-functional-textures-pack/blob/HEAD/sevenlabs_functional_textures-1.0.0-py3-none-any.whl
+  notes: Download the wheel and install it through Plugins, or install from Orca Cloud.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with the Resource Texture plugin API.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Texture inventory and Texture Displacement workflow
+    url: https://github.com/hdonin/orca-functional-textures-pack/blob/97e54f6dc65fc4b80c4c743d0c33ae16519b36b7/README.md
+  - label: Native texture library registration
+    url: https://github.com/hdonin/orca-functional-textures-pack/blob/97e54f6dc65fc4b80c4c743d0c33ae16519b36b7/sevenlabs_functional_textures/__init__.py
+  - label: Installable wheel
+    url: https://github.com/hdonin/orca-functional-textures-pack/blob/97e54f6dc65fc4b80c4c743d0c33ae16519b36b7/sevenlabs_functional_textures-1.0.0-py3-none-any.whl
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

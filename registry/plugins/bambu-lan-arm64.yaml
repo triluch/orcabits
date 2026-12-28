@@ -12,18 +12,18 @@ status: experimental
 status_note: Upstream publishes an ARM64 build and tested the OrcaSlicer interface, but its documented physical A1 test used Bambu Studio.
 installation:
   method: native
-  url: https://github.com/cyrinux/bambu-lan-plugin-aarch64/releases/tag/v0.2.0
+  url: https://github.com/cyrinux/bambu-lan-plugin-aarch64/releases/tag/v0.5.0
   notes: Use the release archive and follow the upstream OrcaSlicer install option for your native or Flatpak build.
 compatibility:
-  orca_slicer: OrcaSlicer 2.4.x; the library was built against 2.4.2.
+  orca_slicer: OrcaSlicer 2.4.x and 2.5.x; v0.5.0 builds against OrcaSlicer 2.5.4.
   platforms:
     - linux
   requires_custom_build: false
   notes: ARM64 Linux only. Recent printer firmware requires LAN-only mode with Developer Mode enabled.
 evidence:
   - label: README, supported hosts, and test scope
-    url: https://github.com/cyrinux/bambu-lan-plugin-aarch64/blob/9f71c384efab88dfc06ff6e29f395a031497bd41/README.md
+    url: https://github.com/cyrinux/bambu-lan-plugin-aarch64/blob/5df97e47eb372a58f3469fbb68978ee58ae9aae1/README.md
   - label: Release with native library
-    url: https://github.com/cyrinux/bambu-lan-plugin-aarch64/releases/tag/v0.2.0
-updated_at: "2026-11-27"
-reviewed_at: "2026-11-27"
+    url: https://github.com/cyrinux/bambu-lan-plugin-aarch64/releases/tag/v0.5.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

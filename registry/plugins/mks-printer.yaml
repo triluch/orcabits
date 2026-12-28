@@ -1,0 +1,35 @@
+name: MKS Printer
+summary: Adds a control and monitoring tab for Marlin printers with an MKS WiFi module.
+description: >-
+  The MKS Printer tab shows print progress, temperature charts, and a log of past jobs.
+  It can preheat the nozzle or bed, jog and home the print head, and load or unload filament.
+  It lists SD card files so you can start a print or delete a file.
+  Connect it to the printer's MKS WiFi address and port in the tab settings.
+  The author tested the protocol on a Flying Bear Ghost 6; other MKS WiFi firmware can respond differently.
+repository: https://github.com/Dimas1208/orca-mks-bridge
+categories:
+  - printer-connectivity
+  - monitoring-and-print-farms
+status: available
+status_note: Upstream supplies installers and a Python file and reports hardware tests on one printer model.
+installation:
+  method: python
+  url: https://github.com/Dimas1208/orca-mks-bridge/releases/latest
+  notes: Use MKS.Printer.command on macOS, MKS.Printer.bat on Windows, or import mks_printer.py manually on Linux.
+compatibility:
+  orca_slicer: Author-tested with OrcaSlicer 2.5.4.
+  platforms:
+    - macos
+    - windows
+    - linux
+  requires_custom_build: false
+  notes: The author reports macOS and earlier Windows 10 tests. Linux has manual installation instructions but has not been tested. Requires Marlin, not Klipper.
+evidence:
+  - label: Installation and author compatibility matrix
+    url: https://github.com/Dimas1208/orca-mks-bridge/blob/9eb99e663eb74420c34a870b689c71030ee8448d/README.md
+  - label: Native page registration
+    url: https://github.com/Dimas1208/orca-mks-bridge/blob/9eb99e663eb74420c34a870b689c71030ee8448d/plugin_glue.py
+  - label: Release installers and Python file
+    url: https://github.com/Dimas1208/orca-mks-bridge/releases/tag/v1.2.1
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

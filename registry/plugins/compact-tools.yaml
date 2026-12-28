@@ -14,8 +14,8 @@ status: available
 status_note: The repository contains an implemented OrcaSlicer plugin with documented behavior; no explicit preview/deprecation status was found.
 installation:
   method: python
-  url: https://github.com/suchmememanyskill/orcaslicer-compact-tools#installation
-  notes: Install the released Python plugin through OrcaSlicer's plugin manager.
+  url: https://github.com/suchmememanyskill/orcaslicer-compact-tools/blob/HEAD/plugin/compact_tools.py
+  notes: Download compact_tools.py from the repository and install it locally through Plugins.
 compatibility:
   orca_slicer: OrcaSlicer with the Python plugin system.
   platforms: []
@@ -23,8 +23,8 @@ compatibility:
   notes: Bambu AMS mappings are rejected; operating-system support is not specified.
 evidence:
   - label: README
-    url: https://github.com/suchmememanyskill/orcaslicer-compact-tools/blob/HEAD/README.md
+    url: https://github.com/suchmememanyskill/orcaslicer-compact-tools/blob/0b9c5548a0d63b564a087148c2493dd2eb4faa69/README.md
   - label: Implementation
-    url: https://github.com/suchmememanyskill/orcaslicer-compact-tools/blob/HEAD/plugin/compact_tools.py
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+    url: https://github.com/suchmememanyskill/orcaslicer-compact-tools/blob/0b9c5548a0d63b564a087148c2493dd2eb4faa69/plugin/compact_tools.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

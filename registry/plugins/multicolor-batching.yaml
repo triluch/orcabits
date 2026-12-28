@@ -14,7 +14,7 @@ status: experimental
 status_note: Limited machine validation and unmeasured clearance assumptions; the README identifies target printers and stale native statistics.
 installation:
   method: python
-  url: https://github.com/ShiratsuYudachi/multicolor-batching#installation
+  url: https://github.com/ShiratsuYudachi/multicolor-batching#use-in-orcaslicer--250
   notes: Install the OrcaSlicer plugin using the documented repository workflow; the optional CLI is not required.
 compatibility:
   orca_slicer: OrcaSlicer with the Python plugin and slicing-pipeline APIs.
@@ -23,6 +23,6 @@ compatibility:
   notes: Targets Bambu A1/A1 mini with AMS Lite and prime tower off; host operating-system support is unspecified.
 evidence:
   - label: README
-    url: https://github.com/ShiratsuYudachi/multicolor-batching/blob/HEAD/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+    url: https://github.com/ShiratsuYudachi/multicolor-batching/blob/d3067898449398a0441db74ba25decbbb4c80970/README.md
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

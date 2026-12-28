@@ -1,0 +1,32 @@
+name: Qrca
+summary: Designs printable QR code signs and plaques in OrcaSlicer.
+description: >-
+  The Qrca tab generates codes for links, Wi-Fi, contacts, and other data.
+  You can change the dot and corner shapes or add a raised logo and a label.
+  The base, dots, and corner pieces arrive on the plate as separate parts so you can assign different filaments.
+  The preview checks whether the design scans, and you can also export it as PNG, SVG, STL, or 3MF.
+  The plugin saves the last design locally, including any text entered in the code.
+repository: https://github.com/bmelton/qrca
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream provides the self-contained Python file and documents the workflow and platform limits.
+installation:
+  method: python
+  url: https://github.com/bmelton/qrca#install
+  notes: Download qrca.py and use Install local plugin. Use the unversioned file, because OrcaSlicer cannot load the dotted versioned filename.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later.
+  platforms:
+    - macos
+    - linux
+    - windows
+  requires_custom_build: false
+  notes: The author advertises Windows support but has not tested it on a Windows PC.
+evidence:
+  - label: Design workflow and installation
+    url: https://github.com/bmelton/qrca/blob/HEAD/README.md
+  - label: Plugin source
+    url: https://github.com/bmelton/qrca/blob/HEAD/plugin.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

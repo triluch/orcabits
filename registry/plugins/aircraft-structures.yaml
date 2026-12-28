@@ -15,7 +15,7 @@ status: experimental
 status_note: Explicit research software; one specific Windows nightly was tested and there are no structural measurements.
 installation:
   method: source
-  url: https://github.com/kxkeller/orca-aircraft-structures#install
+  url: https://github.com/kxkeller/orca-aircraft-structures/blob/HEAD/INSTALL.md
   notes: Build the single-file plugin from the repository sources, then install the generated Python file.
 compatibility:
   orca_slicer: One specific OrcaSlicer Windows x64 nightly build with the plugin system.
@@ -26,5 +26,7 @@ compatibility:
 evidence:
   - label: README
     url: https://github.com/kxkeller/orca-aircraft-structures/blob/7178013d5207142e92c32db43bb58276f5d98c53/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+  - label: Build and installation instructions
+    url: https://github.com/kxkeller/orca-aircraft-structures/blob/7178013d5207142e92c32db43bb58276f5d98c53/INSTALL.md
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

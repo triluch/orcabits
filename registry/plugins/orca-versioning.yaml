@@ -5,26 +5,26 @@ description: >-
   keeps a separate history for each plate. Its Versions tab shows settings and
   object changes, compares revisions, and extracts an older project copy.
   File-export capture requires adding the plugin to a user process preset;
-  printer sends are captured without that step. OrcaSlicer 2.5.0 has a known
-  export-hook issue with a documented workaround.
+  printer sends are captured without that step. OrcaSlicer 2.5.0 has an
+  export-hook issue that is fixed in 2.5.1.
 repository: https://github.com/trane77/orca-versioning-plugin
 categories:
   - workflow-and-integrations
 status: available
-status_note: The README documents installation and workflows, with a known OrcaSlicer 2.5.0 export-hook issue and workaround.
+status_note: The author documents local installation and project capture on export and printer send.
 installation:
   method: python
   url: https://github.com/trane77/orca-versioning-plugin#installation
   notes: Copy orca_versioning.py into OrcaSlicer's plugin folder and enable the plugin.
 compatibility:
-  orca_slicer: Python plugin support is required; version 2.5.0 has a documented export-hook issue.
+  orca_slicer: Python plugin support is required. OrcaSlicer 2.5.1 contains the fix for the 2.5.0 export-hook issue.
   platforms: []
   requires_custom_build: false
-  notes: Supported operating systems are not specified.
+  notes: The README gives a workaround for OrcaSlicer 2.5.0. Supported operating systems are not specified.
 evidence:
   - label: README
     url: https://github.com/trane77/orca-versioning-plugin/blob/327a9edc165cf51dfe541efc4c2c831ca4a80f99/README.md
-  - label: OrcaSlicer export-hook fix
-    url: https://github.com/SoftFever/OrcaSlicer/pull/16884
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+  - label: Export-hook fix in OrcaSlicer 2.5.1
+    url: https://github.com/OrcaSlicer/OrcaSlicer/blob/v2.5.1/src/slic3r/plugin/PluginHooks.cpp#L37
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

@@ -1,0 +1,29 @@
+name: Articulator
+summary: Adds print-in-place joints to a solid model on the OrcaSlicer plate.
+description: >-
+  The plugin shows numbered model parts so you can mark each part as rigid or flexible.
+  Choose vertical hinges, horizontal hinges, or ball joints and set their spacing.
+  Drag the endpoints of a flexible section, split the section, or move or skip individual joints.
+  You can also draw a custom part or scale the model before sending the result to the plate.
+repository: https://github.com/barismert98/orcaslicer-articulator
+categories:
+  - modeling-and-textures
+status: experimental
+status_note: Upstream published a wheel but reports printing only an early vertical-hinge clearance test, with no print tests for the other joint types.
+installation:
+  method: wheel
+  url: https://github.com/barismert98/orcaslicer-articulator/releases/latest
+  notes: Install the articulator wheel through Plugins.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Joint editor and test limits
+    url: https://github.com/barismert98/orcaslicer-articulator/blob/fcab3624f1a50001b0bc0394bca1992f678ea0d3/README.md
+  - label: OrcaSlicer wheel configuration
+    url: https://github.com/barismert98/orcaslicer-articulator/blob/fcab3624f1a50001b0bc0394bca1992f678ea0d3/pyproject.toml
+  - label: Release wheel
+    url: https://github.com/barismert98/orcaslicer-articulator/releases/tag/v0.10.1
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

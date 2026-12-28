@@ -1,0 +1,32 @@
+name: Export to Bambu
+summary: Saves a Bambu Studio copy of an OrcaSlicer project for a chosen Bambu Lab printer.
+description: >-
+  The plugin creates a separate project on save or when you run a conversion from its tab.
+  It can choose the smallest supported Bambu Lab printer that fits, or use one you select.
+  It translates printer, process, and filament presets while keeping plates, object positions, and filament colors.
+  Color blends are carried over for Bambu Studio 2.9 or later.
+  Settings without a Bambu Studio equivalent are omitted and listed in the conversion log.
+repository: https://github.com/bmelton/export-to-bambu
+categories:
+  - workflow-and-integrations
+status: available
+status_note: Upstream supplies a Python plugin and documents project conversion and its limits.
+installation:
+  method: python
+  url: https://github.com/bmelton/export-to-bambu/releases/tag/v0.4.3
+  notes: Download export_to_bambu.py and copy it into the OrcaSlicer plugin directory as described by upstream, then restart.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later.
+  platforms:
+    - macos
+    - windows
+    - linux
+  requires_custom_build: false
+  notes: The author lists all three platforms. The manual installation example uses macOS paths.
+evidence:
+  - label: Installation, features, and conversion limits
+    url: https://github.com/bmelton/export-to-bambu/blob/HEAD/README.md
+  - label: Python and wheel release files
+    url: https://github.com/bmelton/export-to-bambu/releases/tag/v0.4.3
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

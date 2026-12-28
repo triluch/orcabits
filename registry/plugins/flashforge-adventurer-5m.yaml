@@ -1,0 +1,34 @@
+name: FlashForge Adventurer 5M
+summary: Adds a local status and control page for FlashForge Adventurer 5M printers to the Device tab.
+description: >-
+  The page shows job progress, print thumbnails, temperature history, and the camera.
+  It also keeps a print history and can notify you when a job ends or pauses.
+  In LAN-only mode, a printer check code enables detailed status and commands such as pause, resume, cancel, and light control.
+  The plugin serves the page locally, and the printer preset must point its Device tab at that page.
+  OrcaSlicer's built-in FlashForge print host still sends the jobs.
+repository: https://github.com/KennethDale/flashforge-orca-plugin
+categories:
+  - printer-connectivity
+  - monitoring-and-print-farms
+status: available
+status_note: Upstream publishes a Python plugin and documents the required Device tab setup.
+installation:
+  method: python
+  url: https://github.com/KennethDale/flashforge-orca-plugin/releases/latest
+  notes: Install flashforge_tab.py in Plugins, then follow the README to set the Device tab URL in your printer preset.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or newer.
+  platforms:
+    - windows
+    - macos
+  requires_custom_build: false
+  notes: The README gives preset paths for Windows and macOS. Chamber temperature requires a sensor, as on the 5M Pro.
+evidence:
+  - label: Device tab setup and documented platform paths
+    url: https://github.com/KennethDale/flashforge-orca-plugin/blob/5cc3858754ab58629351d5ef204197d758f83a18/README.md
+  - label: Native Device page capability
+    url: https://github.com/KennethDale/flashforge-orca-plugin/blob/5cc3858754ab58629351d5ef204197d758f83a18/flashforge_tab.py
+  - label: Release with installable Python file
+    url: https://github.com/KennethDale/flashforge-orca-plugin/releases/tag/v0.6.0-5cc3858-core.1932686
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

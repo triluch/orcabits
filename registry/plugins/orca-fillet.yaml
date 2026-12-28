@@ -1,0 +1,33 @@
+name: OrcaFillet
+summary: Adds an interactive editor for rounding and chamfering edges on models in OrcaSlicer.
+description: >-
+  OrcaFillet can work with primitives, objects from the build plate, or imported STL meshes.
+  It detects sharp edges and groups them into chains that you can select in the 3D view.
+  Apply a rounded edge or chamfer and inspect the result in the editor before export.
+  The current wheel uses NumPy and Manifold3D for mesh operations.
+repository: https://github.com/RickHardBR/arredondar
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes a wheel and documents installation in the current plugin guide.
+installation:
+  method: wheel
+  url: https://github.com/RickHardBR/arredondar/releases/latest
+  notes: Install the OrcaFillet wheel as a local plugin and open its editor tab. OrcaSlicer installs its Python dependencies.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later, per the guide for the current wheel.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: The author lists these platforms as compatible and does not give a per-platform test record.
+evidence:
+  - label: Current installation and compatibility guide
+    url: https://github.com/RickHardBR/arredondar/blob/bb4ba7bd6407ee77bcd5eff80bbc2fc9506b5c99/docs/index.html
+  - label: Plugin source and dependencies
+    url: https://github.com/RickHardBR/arredondar/blob/bb4ba7bd6407ee77bcd5eff80bbc2fc9506b5c99/orca_fillet_plugin.py
+  - label: Wheel release
+    url: https://github.com/RickHardBR/arredondar/releases/tag/v1.1.1
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

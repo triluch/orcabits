@@ -2,9 +2,10 @@ name: QIDI Box Sync
 summary: Maps QIDI Box slots to OrcaSlicer filament presets and synchronizes the printer's filament list.
 description: >-
   After OrcaSlicer's own filament synchronization, the plugin matches loaded slots to local presets by Box code.
-  The Q2 QidiBox tab can assign those codes to user filament profiles.
+  The plugin tab can assign those codes to user filament profiles.
   It builds a printer filament list from selected QIDI entries and user profiles.
   The tab previews the changes before sending the list to the printer.
+  OrcaSlicer 2.5.4 can also sync the external spool by its code.
 repository: https://github.com/desishe/qidi-box-sync
 categories:
   - filament-and-spool-management
@@ -22,11 +23,13 @@ compatibility:
     - macos
     - linux
   requires_custom_build: false
-  notes: Upstream lists QIDI Q2 firmware 01.01.03.04 and QIDI Plus 5 firmware 01.01.02.02.
+  notes: Upstream lists QIDI Q2 firmware 01.01.03.04, QIDI Plus 5 firmware 01.01.02.02, and QIDI Max4 firmware 01.01.07.02. Upstream checked the Max4 firmware package but did not test a live printer.
 evidence:
   - label: README and supported firmware
-    url: https://github.com/desishe/qidi-box-sync/blob/cae17b1e1e6c6e51eae854ffa1704bee1c52ebf6/README.md
-  - label: Wheel and manual ZIP
-    url: https://github.com/desishe/qidi-box-sync/releases/tag/v1.0.7
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-13"
+    url: https://github.com/desishe/qidi-box-sync/blob/5890b79a5847dec0cb02ad0252b6b0c5b4166b4f/README.md
+  - label: Max4 firmware support
+    url: https://github.com/desishe/qidi-box-sync/releases/tag/v1.0.8
+  - label: External spool sync, wheel, and manual ZIP
+    url: https://github.com/desishe/qidi-box-sync/releases/tag/v1.0.9
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

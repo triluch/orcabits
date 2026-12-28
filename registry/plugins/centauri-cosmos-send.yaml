@@ -1,0 +1,36 @@
+name: Centauri COSMOS Send
+summary: Maps sliced filaments to Canvas lanes when sending a job to a Centauri Carbon running COSMOS firmware.
+description: >-
+  When you choose Upload and Print, the setup window reads the loaded lanes and lets you assign each filament.
+  Auto match compares material and color, and you can adjust the result before sending it.
+  Per-print options can run a resonance check, make a fresh bed mesh, purge old filament, or capture timelapse frames.
+  You can also send the sliced file unchanged.
+  Add the plugin to each process preset where you want the send dialog.
+repository: https://github.com/jontom2702/Open_Centauri_Send
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream provides a Python release and reports real prints on a Centauri Carbon with COSMOS.
+installation:
+  method: python
+  url: https://github.com/jontom2702/Open_Centauri_Send/releases/latest
+  notes: Import centauri_cosmos_send_any.py or subscribe in Orca Cloud, then add Centauri COSMOS Send under Slicing Pipeline Plugin.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or newer with Python plugins.
+  platforms:
+    - windows
+    - linux
+    - macos
+  requires_custom_build: false
+  notes: Upstream tested real prints on Windows and simulated uploads on Linux. macOS is untested. Requires COSMOS printer firmware and a preset with Centauri in its name.
+evidence:
+  - label: Setup, supported firmware, and test matrix
+    url: https://github.com/jontom2702/Open_Centauri_Send/blob/23ae8a5361e5d96551ae32b5f986240bea024963/README.md
+  - label: Installable slicing pipeline plugin
+    url: https://github.com/jontom2702/Open_Centauri_Send/blob/23ae8a5361e5d96551ae32b5f986240bea024963/centauri_cosmos_send_any.py
+  - label: Release with Python file
+    url: https://github.com/jontom2702/Open_Centauri_Send/releases/tag/1.9.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

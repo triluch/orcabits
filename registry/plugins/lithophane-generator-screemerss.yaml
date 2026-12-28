@@ -1,0 +1,32 @@
+name: Lithophane Generator
+summary: Converts photos into printable lithophanes with matching light housings.
+description: >-
+  The plugin offers flat and curved lithophanes, including hearts, stars, puzzles, and cylindrical lamps.
+  You can lay out multiple photos and preview the design before printing.
+  It generates a matching housing, base, or light box for the selected shape.
+  The OrcaSlicer tab can place either the panel or housing on the plate in Windows.
+  On macOS and Linux, the plugin saves the file for manual import instead.
+repository: https://github.com/Screemerss/generatore-litofanie
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes a local Python file and documents both local and Plugin Hub installation.
+installation:
+  method: python
+  url: https://github.com/Screemerss/generatore-litofanie/releases/tag/v1.5.3
+  notes: Install lithophane_generator.py through the Plugins window, or subscribe in the Plugin Hub.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream documents direct plate import on Windows and saving to Downloads on macOS and Linux.
+evidence:
+  - label: OrcaSlicer tab and installation
+    url: https://github.com/Screemerss/generatore-litofanie/blob/d369cb339687c9a07ac99cd94426fe8c218d614e/README.md#plugin-per-orcaslicer
+  - label: Plugin template
+    url: https://github.com/Screemerss/generatore-litofanie/blob/d369cb339687c9a07ac99cd94426fe8c218d614e/orca/plugin_template.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

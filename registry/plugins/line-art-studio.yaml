@@ -1,12 +1,11 @@
 name: Line Art Studio
 summary: Converts a photo into a continuous, constant-width line printed over a generated base.
 description: >-
-  Converts a photo into one continuous, non-self-crossing line, varying the
-  spacing to represent image darkness. During slicing it replaces designated
-  upper layers of its generated base with the artwork. The README shows a
-  physical print on a Bambu Lab X1 Carbon. On non-Bambu printers the preview
-  shows the plain base and users must inspect the exported G-code; automatic
-  base insertion is available only on Windows.
+  Converts a photo to a printable line drawing with continuous path, wave, or Hilbert maze styles.
+  During slicing it replaces designated upper layers of its generated base with the artwork.
+  Adding a base from the tab enables the drawing step and prime tower, and slicing stops if a base has no saved drawing.
+  Automatic base insertion is available only on Windows.
+  On non-Bambu printers the preview shows the plain base, so inspect the exported G-code for the artwork.
 repository: https://github.com/barismert98/orcaslicer-line-art-studio
 categories:
   - toolpaths-and-gcode
@@ -23,8 +22,8 @@ compatibility:
   notes: Automatic base insertion is Windows-only; operating-system support for the plugin itself is not specified.
 evidence:
   - label: README
-    url: https://github.com/barismert98/orcaslicer-line-art-studio/blob/HEAD/README.md
+    url: https://github.com/barismert98/orcaslicer-line-art-studio/blob/aadff969f406d41f8cc57425995a437a6e3cb05e/README.md
   - label: Release with plugin wheel
-    url: https://github.com/barismert98/orcaslicer-line-art-studio/releases/tag/v1.0.0
-updated_at: "2026-11-25"
-reviewed_at: "2026-11-25"
+    url: https://github.com/barismert98/orcaslicer-line-art-studio/releases/tag/v2.0.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

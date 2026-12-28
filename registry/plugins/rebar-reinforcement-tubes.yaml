@@ -1,0 +1,29 @@
+name: Rebar Reinforcement Tubes
+summary: Generates continuous vertical reinforcement tubes inside printed parts during slicing.
+description: >-
+  Choose circular tubes or lobed tubes designed to resist rotation.
+  Place tubes on an automatic grid or enter their exact coordinates.
+  Settings can keep the bores hollow and add resin injection holes at the top or bottom.
+  The tubes appear in the normal slice preview and exported G-code because the plugin generates them during slicing.
+repository: https://github.com/probers1/orca-rebar-tubes
+categories:
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream documents local installation and reports tests with the OrcaSlicer Flatpak on Linux.
+installation:
+  method: python
+  url: https://github.com/probers1/orca-rebar-tubes/blob/87f23e6b1bc49eb51357043c3eb6adf0789d34bf/README.md#installation
+  notes: Install orca_rebar_tubes_any.py, enable its slicing capability, and select it in the process preset's slicing pipeline.
+compatibility:
+  orca_slicer: Python slicing pipeline support; upstream tested OrcaSlicer 2.5.4.
+  platforms:
+    - linux
+  requires_custom_build: false
+  notes: The plugin requires Shapely. Upstream expects Windows and macOS to work but has not tested them.
+evidence:
+  - label: Installation, tube options, and test platform
+    url: https://github.com/probers1/orca-rebar-tubes/blob/87f23e6b1bc49eb51357043c3eb6adf0789d34bf/README.md
+  - label: Installable Python plugin
+    url: https://github.com/probers1/orca-rebar-tubes/blob/87f23e6b1bc49eb51357043c3eb6adf0789d34bf/orca_rebar_tubes_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

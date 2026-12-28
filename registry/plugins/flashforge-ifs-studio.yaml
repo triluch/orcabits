@@ -1,0 +1,33 @@
+name: FlashForge IFS Studio
+summary: Controls AD5X filament slots and sends jobs from a dedicated OrcaSlicer tab.
+description: >-
+  The FlashForge IFS tab reads printer status, temperatures, and the materials and colors in all four IFS slots.
+  It can load and unload filament, edit slot data, and pause, resume, or cancel a job.
+  Match project filaments to slots by material and color, then adjust the matches before sending the job.
+  The tab accepts G-code and can extract a plate's G-code from a 3MF file.
+  It uses the stock FlashForge LAN API by default and also supports Moonraker with Z-Mod.
+repository: https://github.com/copersdann/flashforge-ifs-orca
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+status: available
+status_note: Upstream publishes a self-contained Python plugin and documents native setup and simulated protocol tests.
+installation:
+  method: python
+  url: https://github.com/copersdann/flashforge-ifs-orca/releases/latest
+  notes: Copy flashforge_ifs.py to orca_plugins/flashforge_ifs inside OrcaSlicer's data folder and restart the slicer.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.4 with its bundled Python 3.12.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The README gives a Windows installation path. Stock firmware needs LAN-only mode, the serial number, and a check code.
+evidence:
+  - label: Installation, supported protocols, and testing
+    url: https://github.com/copersdann/flashforge-ifs-orca/blob/28ff3c02659e0c79a8c4f4374df231e8faf9e13f/README.md
+  - label: Installable Python plugin
+    url: https://github.com/copersdann/flashforge-ifs-orca/blob/28ff3c02659e0c79a8c4f4374df231e8faf9e13f/plugin/flashforge_ifs.py
+  - label: Release with Python file
+    url: https://github.com/copersdann/flashforge-ifs-orca/releases/tag/v0.3.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

@@ -14,8 +14,8 @@ status: available
 status_note: README documents installation and file/upload workflows; the plugin requires OrcaSlicer 2.5.0-rc or newer.
 installation:
   method: python
-  url: https://github.com/hyiger/orcaslicer-bgcode-plugin#installation
-  notes: Install the Python plugin using OrcaSlicer's plugin manager.
+  url: https://github.com/hyiger/orcaslicer-bgcode-plugin#using-it
+  notes: Install orca_bgcode_plugin_any.py through OrcaSlicer's plugin manager.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.0 release candidate or newer.
   platforms: []
@@ -23,6 +23,8 @@ compatibility:
   notes: Orca installs gcode-lib and heatshrink2 dependencies on first load; operating-system support is unspecified.
 evidence:
   - label: README
-    url: https://github.com/hyiger/orcaslicer-bgcode-plugin/blob/HEAD/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+    url: https://github.com/hyiger/orcaslicer-bgcode-plugin/blob/bf3202f01057c6ffcb152370c89d951ffe16c5c9/README.md
+  - label: Installable Python file
+    url: https://github.com/hyiger/orcaslicer-bgcode-plugin/blob/bf3202f01057c6ffcb152370c89d951ffe16c5c9/orca_bgcode_plugin_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

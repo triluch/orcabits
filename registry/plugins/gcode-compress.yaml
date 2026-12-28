@@ -1,0 +1,33 @@
+name: gcode-compress
+summary: Compresses OrcaSlicer uploads for printers using Marlin's binary file transfer.
+description: >-
+  The plugin compresses G-code when it is sent to a supported print host.
+  It checks that decoding reproduces the original G-code before it writes the compressed result.
+  Local exports stay as plain G-code.
+  The printer must have binary file transfer and the chosen decoders enabled in Marlin.
+  ESP3D and Marlin's serial upload utility can send the compressed data.
+repository: https://github.com/dbuezas/gcode-compress
+categories:
+  - toolpaths-and-gcode
+  - printer-connectivity
+status: available
+status_note: Upstream supplies a native OrcaSlicer plugin with documented setup and upload requirements.
+installation:
+  method: python
+  url: https://github.com/dbuezas/gcode-compress#orcaslicer-plugin-no-install-needed
+  notes: Install orca/gcode-compress.py and add gcode-compress to the process preset's slicing pipeline. OrcaSlicer installs the Python dependency.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later.
+  platforms:
+    - linux
+    - macos
+    - windows
+  requires_custom_build: false
+  notes: Upstream publishes dependency wheels for these platforms. OctoPrint's plain-text upload does not support this transfer format.
+evidence:
+  - label: Native installation and Marlin requirements
+    url: https://github.com/dbuezas/gcode-compress/blob/b680cebf683e3c2bd112b1dd4cc384313384470e/README.md
+  - label: OrcaSlicer plugin source
+    url: https://github.com/dbuezas/gcode-compress/blob/b680cebf683e3c2bd112b1dd4cc384313384470e/orca/gcode-compress.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

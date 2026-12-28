@@ -4,7 +4,8 @@ description: >-
   Nut Inserter finds specially named modifier bodies and compares their pockets with its nut library.
   A report and preview show the findings before export.
   The slicing-pipeline capability adds an insertion command at the appropriate layer for each nut.
-  The first build supports square nuts on the first plate, with layer-by-layer printing and no support material in the pockets.
+  The author tested G-code export for one flat square nut on the first plate, using layer-by-layer printing without support material in the pocket.
+  The preview wheel also generates commands for heat-set inserts, a workflow the author has not yet tested inside OrcaSlicer.
 repository: https://github.com/Garth-42/FFF-nut-insert-automation-plugin
 categories:
   - analysis-and-costing
@@ -12,9 +13,9 @@ categories:
 status: experimental
 status_note: The author verified G-code export for one square-nut case in OrcaSlicer on macOS but has not tested it on a printer.
 installation:
-  method: source
-  url: https://github.com/Garth-42/FFF-nut-insert-automation-plugin#install-into-orcaslicer
-  notes: Build the wheel with uv build, install it locally, restart OrcaSlicer, and enable Nut insert in the process preset.
+  method: wheel
+  url: https://github.com/Garth-42/FFF-nut-insert-automation-plugin/releases/tag/main-latest
+  notes: Install the preview wheel locally, restart OrcaSlicer, and enable Nut insert in the process preset. The README also gives source build instructions.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 with Python plugin support.
   platforms:
@@ -23,8 +24,10 @@ compatibility:
   notes: The author used OrcaSlicer 2.5.0 on macOS with a Voron Klipper profile. Other platforms and firmware combinations are not verified.
 evidence:
   - label: README, setup and tested scope
-    url: https://github.com/Garth-42/FFF-nut-insert-automation-plugin/blob/f4887b1634d1b2bcdb2037eb8814e72a073076d7/README.md
+    url: https://github.com/Garth-42/FFF-nut-insert-automation-plugin/blob/bdfeb3799174dd5f66416541658fd67e81858a7b/README.md
   - label: Wheel configuration
-    url: https://github.com/Garth-42/FFF-nut-insert-automation-plugin/blob/f4887b1634d1b2bcdb2037eb8814e72a073076d7/pyproject.toml
-updated_at: "2026-11-20"
-reviewed_at: "2026-11-20"
+    url: https://github.com/Garth-42/FFF-nut-insert-automation-plugin/blob/bdfeb3799174dd5f66416541658fd67e81858a7b/pyproject.toml
+  - label: Preview wheel
+    url: https://github.com/Garth-42/FFF-nut-insert-automation-plugin/releases/tag/main-latest
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

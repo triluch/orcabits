@@ -2,7 +2,8 @@ name: Mesh Splitter
 summary: Splits a single mesh into color-coded parts for multi-filament printing.
 description: >-
   Mesh Splitter reads models from the current OrcaSlicer plate in its own tab.
-  It can split a mesh automatically, by disconnected shells, or by points you pick on the model.
+  It can split a mesh automatically, by disconnected shells, or with cuts you place on the model.
+  For a model larger than the bed, Split to fit makes pieces that fit and lays them out across plates.
   Each part can be moved, resized, or replaced with another STL while keeping its filament assignment.
   Add matching pegs and holes or separate dowels to align parts printed separately.
   The plugin saves a multipart 3MF to Downloads, which you import back into OrcaSlicer.
@@ -23,8 +24,8 @@ compatibility:
   notes: Upstream checks native installation and 3MF reimport on OrcaSlicer 2.5.1 Linux AppImage. The separate command-line downloads are not plugin packages.
 evidence:
   - label: README and local installation
-    url: https://github.com/d-carrigg/mesh-splitter/blob/9372ebc4a70ccd2b1352bed253fb6ef515f45d44/README.md
+    url: https://github.com/d-carrigg/mesh-splitter/blob/fa3accab2624a959f9999e6ed519cfcf0f5e1c0f/README.md
   - label: Release with plugin wheel
-    url: https://github.com/d-carrigg/mesh-splitter/releases/tag/v0.3.21
-updated_at: "2026-11-25"
-reviewed_at: "2026-12-13"
+    url: https://github.com/d-carrigg/mesh-splitter/releases/tag/v0.3.22
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

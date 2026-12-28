@@ -12,18 +12,18 @@ status: experimental
 status_note: Upstream provides an alpha wheel and a Windows bundle with the required raft API changes.
 installation:
   method: wheel
-  url: https://github.com/Yawllen/cura-style-raft/releases/tag/v0.1.0a9
+  url: https://github.com/Yawllen/cura-style-raft/releases/tag/v0.1.0a10
   notes: Use the bundle with the plugin already installed, or install the wheel in a compatible patched build.
 compatibility:
-  orca_slicer: Patched OrcaSlicer 2.5.3 with the extended raft plugin API.
+  orca_slicer: Patched OrcaSlicer 2.5.4 with the extended raft plugin API.
   platforms:
     - windows
   requires_custom_build: true
-  notes: The downloadable build targets Windows x64.
+  notes: The Windows x64 bundle includes CuraEngine 5.13.0.
 evidence:
   - label: Installation and host requirements
-    url: https://github.com/Yawllen/cura-style-raft/blob/2a4be3fc6fe3aa3355cbdc657ef9995c27f1a2a3/PLUGIN_INSTALL.md
+    url: https://github.com/Yawllen/cura-style-raft/blob/2194d33bb89176c0470d1df2334550d63f99af0e/README.md
   - label: Alpha wheel and portable build
-    url: https://github.com/Yawllen/cura-style-raft/releases/tag/v0.1.0a9
-updated_at: "2026-12-04"
-reviewed_at: "2026-12-04"
+    url: https://github.com/Yawllen/cura-style-raft/releases/tag/v0.1.0a10
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

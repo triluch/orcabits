@@ -1,0 +1,29 @@
+name: 3DPPM Snapshot
+summary: Shows a local snapshot of selected OrcaSlicer project and preset settings.
+description: >-
+  The snapshot tab reads settings when it opens and lets you request a fresh snapshot.
+  It shows selected process values and can distinguish unsaved process edits from the selected preset.
+  It lists assigned filament presets by slot and shows object-level overrides.
+  The prototype runs without the 3DPPM backend and does not read settings overridden at the plate level.
+repository: https://github.com/speedy764/3DPPM-OrcaConnector
+categories:
+  - profiles-and-calibration
+status: experimental
+status_note: Upstream documents a tested local snapshot prototype. Its planned backend connection is not part of this install.
+installation:
+  method: python
+  url: https://github.com/speedy764/3DPPM-OrcaConnector/blob/HEAD/docs/c03-snapshot-prototype.md#installation
+  notes: Follow the upstream steps to copy 3dppm_snapshot.py into the plugin directory of a separate OrcaSlicer test profile, then restart and activate it.
+compatibility:
+  orca_slicer: Author-tested on OrcaSlicer 2.5.5.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: Upstream tested Windows x64 with OrcaSlicer's embedded Python.
+evidence:
+  - label: Installation and manual test results
+    url: https://github.com/speedy764/3DPPM-OrcaConnector/blob/332fe95e2b2cb55570866422d328cca30dbb2b7e/docs/c03-snapshot-prototype.md
+  - label: Prototype source
+    url: https://github.com/speedy764/3DPPM-OrcaConnector/blob/332fe95e2b2cb55570866422d328cca30dbb2b7e/plugin/3dppm_snapshot.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

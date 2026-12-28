@@ -3,15 +3,14 @@ summary: Shows a live camera grid and printer status with protocol-dependent con
 description: >-
   Flotilla creates a tab with a camera tile for each printer host configured
   in OrcaSlicer. Its expanded view can show status, progress, temperatures,
-  and controls such as pause, resume, cancel, and emergency stop. Moonraker
-  and Elegoo SDCP control are implemented, while other printer types may show
-  camera-only views. The author has tested only a Sovol SV08 and an Elegoo
-  Centauri Carbon; Bambu camera streams require an external relay.
+  and controls such as pause, resume, cancel, and emergency stop.
+  The plugin supports controls over Moonraker and Elegoo SDCP and documents setup for the Snapmaker U1 with PAXX firmware.
+  Bambu camera streams require an external relay.
 repository: https://github.com/bmelton/flotilla
 categories:
   - monitoring-and-print-farms
 status: experimental
-status_note: The README reports testing on exactly two printers and labels other printer types as unverified or unknown.
+status_note: Upstream reports direct testing on a Sovol SV08 and an Elegoo Centauri Carbon. Coverage varies for other printers.
 installation:
   method: python
   url: https://github.com/bmelton/flotilla/releases/latest
@@ -20,11 +19,13 @@ compatibility:
   orca_slicer: OrcaSlicer 2.5 or newer with plugin pages support.
   platforms: []
   requires_custom_build: false
-  notes: Desktop platform support is not specified. Moonraker and Elegoo SDCP are implemented; other protocols are unverified.
+  notes: Desktop platform support is not specified. The Snapmaker U1 has a separate camera setup guide.
 evidence:
   - label: README and installation
-    url: https://github.com/bmelton/flotilla/blob/b09d1d991cb16c31a63cf754b66d6dab4b5cef4b/README.md
+    url: https://github.com/bmelton/flotilla/blob/7477850dbe50516a379977fe653ef913488306bb/README.md
   - label: Release with installable Python file
-    url: https://github.com/bmelton/flotilla/releases/tag/v0.2.0
-updated_at: "2026-11-22"
-reviewed_at: "2026-11-22"
+    url: https://github.com/bmelton/flotilla/releases/tag/v0.4.2
+  - label: Snapmaker U1 setup
+    url: https://github.com/bmelton/flotilla/blob/7477850dbe50516a379977fe653ef913488306bb/docs/snapmaker-u1.md
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

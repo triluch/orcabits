@@ -1,0 +1,29 @@
+name: Spool Tags
+summary: Reads and writes filament spool tags with the Snapmaker U1's built-in RFID reader.
+description: >-
+  A tab shows which spool and tag are present on each U1 toolhead.
+  It writes filament details from an OrcaSlicer preset or a saved spool, including the remaining weight for a used spool.
+  Smart Tag can suggest values or tag blank spools automatically while the printer is idle.
+  The plugin can also link tagged spools to Spoolman or SimplyPrint.
+  The printer needs the Bespok3d RFID reader and Spool Tags Writer integrations.
+repository: https://github.com/LayerLabAU/spool-tags
+categories:
+  - filament-and-spool-management
+status: available
+status_note: Upstream documents manual installation and a wheel build, with separate setup for the printer component.
+installation:
+  method: source
+  url: https://github.com/LayerLabAU/spool-tags#install
+  notes: Install the OrcaSlicer plugin from the Plugin Hub or follow the manual installation instructions. Set up the companion integrations on the U1.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.1 or later.
+  platforms: []
+  requires_custom_build: false
+  notes: Requires a network-connected Snapmaker U1. The author tested 25 mm NTAG215 stickers.
+evidence:
+  - label: Requirements, installation, and build
+    url: https://github.com/LayerLabAU/spool-tags/blob/347a27519b6e188268ed76bac1c35181e474a295/README.md
+  - label: OrcaSlicer plugin source
+    url: https://github.com/LayerLabAU/spool-tags/blob/347a27519b6e188268ed76bac1c35181e474a295/spool_tags.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

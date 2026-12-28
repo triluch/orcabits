@@ -2,7 +2,8 @@ name: Khayt for OrcaSlicer
 summary: Sends sliced projects to a Khayt shop inbox and shows its queue in OrcaSlicer.
 description: >-
   Pair the plugin with a Khayt installation on the same network.
-  Sliced files can go to the shop's From slicer inbox along with the slicer's estimates.
+  Add the Khayt step to a process preset to send exported G-code and slicer estimates to the shop's From slicer inbox.
+  A local outbox holds files when the shop is unavailable and lets you retry a failed send.
   The Khayt tab shows the shop queue and, when the shop enables it, the price calculated by Khayt after export.
   Shops can set a quantity and grant either price-only or price-and-cost access per paired computer; the plugin does not calculate or store prices.
   Staff decide what to do with each file; sending it does not automatically create a job, quote, or print.
@@ -15,7 +16,7 @@ status_note: Upstream publishes an installable wheel and documents pairing with 
 installation:
   method: wheel
   url: https://github.com/KhaytApp/khayt-orca/releases/latest
-  notes: Install the Khayt wheel in OrcaSlicer, then open the Khayt tab and follow the pairing instructions.
+  notes: Install khayt_orca.whl from the release ZIP, then pair from the Khayt tab. When updating from version 0.2.3 or older, follow the upgrade instructions and re-add the Khayt step to each affected process preset.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.1 or later with Python plugins.
   platforms:
@@ -26,8 +27,8 @@ compatibility:
   notes: Requires Khayt for Mac 4.0.0-beta.44 or later, or Khayt for Windows or Linux 4.13.0 or later.
 evidence:
   - label: README, pairing, and compatibility
-    url: https://github.com/KhaytApp/khayt-orca/blob/v0.2.0/README.md
+    url: https://github.com/KhaytApp/khayt-orca/blob/v0.2.4/README.md
   - label: Release with plugin wheel and manifest
-    url: https://github.com/KhaytApp/khayt-orca/releases/tag/v0.2.0
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+    url: https://github.com/KhaytApp/khayt-orca/releases/tag/v0.2.4
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

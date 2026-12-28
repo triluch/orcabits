@@ -1,0 +1,31 @@
+name: bruno filament sync
+summary: Syncs Bambu Lab AMS slots and filament presets through the bruno printer bridge.
+description: >-
+  The printer agent reads the bridge's AMS inventory and makes OrcaSlicer's built-in sync button available on the bridge printer preset.
+  Sync sets the number of filament slots and their colors.
+  A second capability uses the bridge's spool data to replace default filament presets and leaves manually changed slots alone.
+  You can open a panel to review the proposed mapping before applying it.
+  The plugin uses the host address and API key already in the printer preset.
+repository: https://github.com/CaptainUnbrauchbar/bruno-bridge
+categories:
+  - filament-and-spool-management
+  - printer-connectivity
+status: experimental
+status_note: Upstream documents the plugin for its Bambu Lab P2S and AMS setup while the bridge is in development.
+installation:
+  method: python
+  url: https://github.com/CaptainUnbrauchbar/bruno-bridge/blob/HEAD/orca-plugin/README.md#install-first-time
+  notes: Install orca-plugin/bruno_filament_sync.py through Plugins. Set the printer preset's agent to bruno bridge and grant network access to the bridge address.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.4 with Python plugins.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The documented Windows setup requires a running bruno bridge for the Bambu Lab P2S with AMS. Upstream does not document other desktop operating systems.
+evidence:
+  - label: Plugin setup, AMS sync, and preset mapping
+    url: https://github.com/CaptainUnbrauchbar/bruno-bridge/blob/ccf9551b095b08482e4bb9bea3293a35700f5972/orca-plugin/README.md
+  - label: Installable plugin source
+    url: https://github.com/CaptainUnbrauchbar/bruno-bridge/blob/ccf9551b095b08482e4bb9bea3293a35700f5972/orca-plugin/bruno_filament_sync.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

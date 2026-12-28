@@ -1,0 +1,30 @@
+name: Spool Join
+summary: Assigns unused Prusa XL tools as backup spools for the current print.
+description: >-
+  The Spool Join panel shows the project's tools and their assigned materials.
+  Choose an unused tool with the same material as a backup for each active tool.
+  The plugin inserts the Prusa spool-join commands during G-code export or network upload.
+  It saves your defaults and lets you override them in a process preset.
+  The slicer preview does not show the inserted commands, and the plugin cannot check the physical spools.
+repository: https://github.com/unitrix0/spool-join
+categories:
+  - filament-and-spool-management
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream supplies the Python file and documents the Prusa XL tool setup and export checks.
+installation:
+  method: python
+  url: https://github.com/unitrix0/spool-join#install-and-configure
+  notes: Install spool_join.py and select Spool Join as a slicing pipeline plugin in the Prusa XL process preset.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.4 with Python plugin support.
+  platforms: []
+  requires_custom_build: false
+  notes: Requires a Prusa XL with spool-join firmware support and plain-text G-code.
+evidence:
+  - label: Installation and tool assignments
+    url: https://github.com/unitrix0/spool-join/blob/4402eff772e43869f6cbb9c03df783f0e7089c29/README.md
+  - label: Plugin source
+    url: https://github.com/unitrix0/spool-join/blob/4402eff772e43869f6cbb9c03df783f0e7089c29/spool_join.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

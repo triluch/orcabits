@@ -1,0 +1,30 @@
+name: Prism Groups
+summary: Splits a mesh into editable face groups for filament assignment and 3MF export.
+description: >-
+  Prism Groups uses curvature and surface geometry to group existing mesh faces without changing the triangles.
+  Merge, split, subdivide, or lock regions and assign project filaments to them.
+  Save a separate 3MF with the group hierarchy and optional paint, or keep a local checkpoint for later edits.
+  The separate Prism Paint plugin can use these groups as boundaries when it applies gradients.
+repository: https://github.com/tazhis/orca-prism-groups
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes a standalone plugin and reports simulated host tests and OrcaSlicer user feedback.
+installation:
+  method: python
+  url: https://github.com/tazhis/orca-prism-groups/releases/latest
+  notes: Install prism_groups.py as a local plugin and open Prism Groups after adding a mesh and preparing the filament slots.
+compatibility:
+  orca_slicer: OrcaSlicer with Python plugin support and Python 3.12 or later.
+  platforms: []
+  requires_custom_build: false
+  notes: Upstream does not identify which operating systems were tested in OrcaSlicer.
+evidence:
+  - label: Installation, group editing, and test scope
+    url: https://github.com/tazhis/orca-prism-groups/blob/12d9e1d0dcfb49325a4be4c46cfbcfedc3afd4a5/README.md
+  - label: Separate installable plugin and registration
+    url: https://github.com/tazhis/orca-prism-groups/blob/12d9e1d0dcfb49325a4be4c46cfbcfedc3afd4a5/prism_groups.py
+  - label: Python plugin release
+    url: https://github.com/tazhis/orca-prism-groups/releases/tag/v0.7.3
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

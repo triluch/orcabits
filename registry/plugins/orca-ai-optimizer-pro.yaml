@@ -2,8 +2,8 @@ name: Orca AI Optimizer Pro
 summary: Suggests slicing settings, audits G-code, and estimates print prices from an OrcaSlicer panel.
 description: >-
   The plugin reads model geometry and the active printer and filament limits to propose slicer changes.
-  It can work offline or use a configured AI provider for refinement and print-photo diagnosis.
-  A post-slice audit highlights flow peaks, short layers, and other G-code patterns.
+  The Optimize tab offers Full Auto, offline physics, and AI-only modes, with support for custom OpenAI-compatible endpoints and print-photo diagnosis.
+  A post-slice audit highlights flow peaks, short layers, and material used for supports and purging.
   A before-and-after comparison uses actual sliced time, filament weight, and peak flow.
   It can apply suggested settings to the open process profile or save them as a separate preset.
   The pricing panel includes labor, machine wear, and marketplace fees and can export quotes.
@@ -16,19 +16,21 @@ status_note: Upstream documents Plugin Hub and local installation and provides t
 installation:
   method: python
   url: https://github.com/hdonin/orca-ai-optimizer-pro/blob/HEAD/orca_ai_optimizer_pro_any.py
-  notes: Subscribe through Orca Cloud or download the repository's orca_ai_optimizer_pro_any.py and install it through Plugins.
+  notes: Subscribe through Orca Cloud or download orca_ai_optimizer_pro_any.py from the repository and install it through Plugins.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 or newer with Python plugins.
   platforms: []
   requires_custom_build: false
 evidence:
   - label: README and installation
-    url: https://github.com/hdonin/orca-ai-optimizer-pro/blob/7a1d6fb24d42188f4f6ff2793a6d5563d58329a4/readme.md
+    url: https://github.com/hdonin/orca-ai-optimizer-pro/blob/2.4.0/readme.md
   - label: Installable plugin
-    url: https://github.com/hdonin/orca-ai-optimizer-pro/blob/7a1d6fb24d42188f4f6ff2793a6d5563d58329a4/orca_ai_optimizer_pro_any.py
+    url: https://github.com/hdonin/orca-ai-optimizer-pro/blob/2.4.0/orca_ai_optimizer_pro_any.py
   - label: Slicing comparison and local AI endpoints
     url: https://github.com/hdonin/orca-ai-optimizer-pro/releases/tag/2.0.0
-  - label: In-memory profile editing
-    url: https://github.com/hdonin/orca-ai-optimizer-pro/releases/tag/2.1.0
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-13"
+  - label: Custom AI endpoints
+    url: https://github.com/hdonin/orca-ai-optimizer-pro/releases/tag/2.3.3
+  - label: Full Auto, offline, and AI-only modes
+    url: https://github.com/hdonin/orca-ai-optimizer-pro/releases/tag/2.4.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

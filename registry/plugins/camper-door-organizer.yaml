@@ -1,0 +1,34 @@
+name: Camper Studio
+summary: Designs modular camper door organizers and sends the generated parts to OrcaSlicer's build plate.
+description: >-
+  Configure hooks, trays, cup holders, and other modules for compatible camper doors.
+  Add a fit gauge to check the hook size before printing a full set.
+  Send the selected part or the full set of STLs to the Prepare plate.
+  The OrcaSlicer tab downloads and caches the design editor so it can also open a cached copy offline.
+  Use the history picker to reload previously exported parts.
+repository: https://github.com/noweheere/orca-camper-door-organizer-plugin
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes a Python plugin and documents both local installation and Orca Cloud installation.
+installation:
+  method: python
+  url: https://github.com/noweheere/orca-camper-door-organizer-plugin/releases/latest
+  notes: Install camper_door_organizer_any.py through Plugins, or subscribe in Orca Cloud under Camper Door Organizer Generator.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later with Python plugins. Upstream also documents OrcaMCP support.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream documents local installation on all three platforms. Internet access is needed to download or refresh the editor.
+evidence:
+  - label: Camper modules, plate handoff, and installation
+    url: https://github.com/noweheere/orca-camper-door-organizer-plugin/blob/147cb8570e673fb08d575d215605f00c50845928/README.md
+  - label: Plugin display name and native page registration
+    url: https://github.com/noweheere/orca-camper-door-organizer-plugin/blob/147cb8570e673fb08d575d215605f00c50845928/camper_door_organizer_any.py
+  - label: Release with Python plugin
+    url: https://github.com/noweheere/orca-camper-door-organizer-plugin/releases/tag/v2.3.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

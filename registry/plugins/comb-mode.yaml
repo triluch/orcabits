@@ -12,7 +12,7 @@ status: experimental
 status_note: The repository supplies a native slicing step and manual installation instructions; it works on emitted G-code.
 installation:
   method: python
-  url: https://github.com/Nandaje/orcaslicer-combing#install
+  url: https://github.com/Nandaje/orcaslicer-combing#-installation
   notes: Copy comb_plugin.py into the documented plugin subdirectory, restart OrcaSlicer, and activate Comb Mode.
 compatibility:
   orca_slicer: OrcaSlicer with Python slicing pipeline support.
@@ -22,8 +22,8 @@ compatibility:
   notes: Upstream documents installation on Windows.
 evidence:
   - label: README and setup
-    url: https://github.com/Nandaje/orcaslicer-combing/blob/945af14eba2f1fe20289042430094846dde6dc14/README.md
+    url: https://github.com/Nandaje/orcaslicer-combing/blob/bcaefed1244d71e8836f4fb68292b8e563e1f339/README.md
   - label: Slicing step source
-    url: https://github.com/Nandaje/orcaslicer-combing/blob/945af14eba2f1fe20289042430094846dde6dc14/comb_plugin.py
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-13"
+    url: https://github.com/Nandaje/orcaslicer-combing/blob/bcaefed1244d71e8836f4fb68292b8e563e1f339/comb_plugin.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

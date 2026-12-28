@@ -1,0 +1,35 @@
+name: FlashForge Creator 5 / Creator 5 Pro Plugin
+summary: Adds a control and monitoring tab for FlashForge Creator 5 printers on stock or modified firmware.
+description: >-
+  The Creator 5 Pro tab shows printer telemetry, filament slots, and live camera video.
+  It can synchronize slot information to OrcaSlicer and pause, resume, or cancel a print.
+  Stock FlashForge LAN mode needs the printer's IP address, serial number, and check code.
+  Moonraker mode adds filament loading, print history, and timelapse management when the firmware exposes those functions.
+  The stock firmware can start an internal 3MF print but cannot list or download timelapse videos through its LAN API.
+repository: https://github.com/LMcSeam/flashforge-creator5-orca-plugin
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+status: available
+status_note: Upstream publishes a single Python file and reports tests on a real Creator 5 Pro in stock LAN and Zmod modes.
+installation:
+  method: python
+  url: https://github.com/LMcSeam/flashforge-creator5-orca-plugin#installation
+  notes: Copy flashforge_creator5_plugin.py into its dedicated plugin folder, restart OrcaSlicer, and open the Creator 5 Pro tab.
+compatibility:
+  orca_slicer: Requires OrcaSlicer's Python plugin system; upstream does not state a minimum slicer version.
+  platforms:
+    - windows
+    - linux
+    - macos
+  requires_custom_build: false
+  notes: Tested on Linux Flatpak and Windows ARM. The author gives macOS setup instructions but has not tested macOS, the standard Creator 5, or Open Creator firmware on hardware.
+evidence:
+  - label: Installation, firmware modes, and author test matrix
+    url: https://github.com/LMcSeam/flashforge-creator5-orca-plugin/blob/bfda6e1123df32f5c1d6599c27f008741bdceb44/README.md
+  - label: Native Python plugin file
+    url: https://github.com/LMcSeam/flashforge-creator5-orca-plugin/blob/bfda6e1123df32f5c1d6599c27f008741bdceb44/flashforge_creator5_plugin.py
+  - label: First public release
+    url: https://github.com/LMcSeam/flashforge-creator5-orca-plugin/releases/tag/v1.0.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

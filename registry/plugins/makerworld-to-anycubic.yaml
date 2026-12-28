@@ -1,10 +1,10 @@
 name: MakerWorld to Anycubic Converter
 summary: Converts MakerWorld 3MF projects to stock Anycubic printer profiles.
 description: >-
-  Pick an Anycubic machine profile from the plugin's tab and load a MakerWorld project.
-  The converter replaces the source machine settings while preserving process choices such as layer height, supports, and infill.
-  It keeps multicolor painting and maps the original material types to Anycubic system presets.
-  It also normalizes incompatible settings from newer Bambu Studio projects and removes conflicting plate overrides.
+  Load a MakerWorld project and use the printer, process, and filament presets currently selected in OrcaSlicer.
+  You can instead select an Anycubic machine profile in the plugin.
+  The converter preserves multicolor painting and can map the original material types to Anycubic system presets.
+  It removes conflicting plate overrides and adjusts object positions for the target bed size in multi-plate projects.
 repository: https://github.com/rukasos/makerworld-to-kobra-x
 categories:
   - profiles-and-calibration
@@ -22,8 +22,10 @@ compatibility:
   notes: Upstream describes it as cross-platform but does not name tested operating systems.
 evidence:
   - label: README and conversion workflow
-    url: https://github.com/rukasos/makerworld-to-kobra-x/blob/f796b1e2bbde9d59fe11489b542e03448ab9dda8/README.md
+    url: https://github.com/rukasos/makerworld-to-kobra-x/blob/045326b331cc6847dbb4cf97bb590a0185bf3684/README.md
   - label: Installable Python file
-    url: https://github.com/rukasos/makerworld-to-kobra-x/blob/f796b1e2bbde9d59fe11489b542e03448ab9dda8/makerworld_kobra_x_any.py
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+    url: https://github.com/rukasos/makerworld-to-kobra-x/blob/045326b331cc6847dbb4cf97bb590a0185bf3684/makerworld_kobra_x_any.py
+  - label: Multi-plate conversion and active profiles
+    url: https://github.com/rukasos/makerworld-to-kobra-x/releases/tag/v1.1.2
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

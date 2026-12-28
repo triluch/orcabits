@@ -1,0 +1,30 @@
+name: Spool Ledger
+summary: Tracks the filament remaining on each spool when you send a print from OrcaSlicer.
+description: >-
+  The Spools tab shows loaded spools, stock, and recent print use.
+  When OrcaSlicer sends a print through a supported connection, the plugin subtracts the sliced filament weight from the spools used.
+  Manual logging is available for other printers or jobs sent outside OrcaSlicer.
+  You can back up spool records and optionally publish them to Home Assistant over MQTT.
+repository: https://github.com/cooper645/spool-ledger
+categories:
+  - filament-and-spool-management
+status: available
+status_note: Upstream provides a local download and documents a working Bambu Lab P1S and AMS setup.
+installation:
+  method: python
+  url: https://github.com/cooper645/spool-ledger#set-it-up
+  notes: Install spool_ledger_any.py locally or subscribe in the Plugin Hub, then configure the connection in the Spools tab.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later.
+  platforms:
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: The author confirmed automatic tracking on macOS with a Bambu Lab P1S and one first-generation AMS. The tab opened on Linux, but the author did not send a print from it. Windows is unconfirmed.
+evidence:
+  - label: Setup and tested printer configurations
+    url: https://github.com/cooper645/spool-ledger/blob/898ef3bf92daea0fc8e8034fb14677e2e5b2f208/README.md
+  - label: Plugin source
+    url: https://github.com/cooper645/spool-ledger/blob/898ef3bf92daea0fc8e8034fb14677e2e5b2f208/spool_ledger_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

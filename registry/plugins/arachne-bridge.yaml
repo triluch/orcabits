@@ -1,0 +1,30 @@
+name: ARACHNE Bridge (experimental)
+summary: Previews spiderweb-shaped bridge paths in a docked OrcaSlicer panel.
+description: >-
+  ARACHNE Bridge lays out a web of chords and rings for a near-circular opening.
+  The proposed path raises the nozzle slightly where it crosses a strand already laid down.
+  The docked preview shows the move order, crossing lifts, and optional travel moves for a selected bridge.
+  The installed plugin runs in report-only mode by default and leaves the exported G-code unchanged.
+repository: https://github.com/dirkburger-sys/arachne-bridge
+categories:
+  - toolpaths-and-gcode
+  - analysis-and-costing
+status: experimental
+status_note: Upstream labels the native plugin a preview and publishes its first public release as a prerelease.
+installation:
+  method: python
+  url: https://github.com/dirkburger-sys/arachne-bridge/blob/51d1fd58c02f317e329526b658723e1c962f6990/docs/USAGE.md#preview-a-bridge-while-slicing-in-orcaslicer
+  notes: Install arachne_bridge.py locally and grant read access to OrcaSlicer's temporary model folder.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.3 with Python plugin support, per the setup guide.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Native preview and separate command-line workflow
+    url: https://github.com/dirkburger-sys/arachne-bridge/blob/51d1fd58c02f317e329526b658723e1c962f6990/docs/USAGE.md
+  - label: Installable script and report-only default
+    url: https://github.com/dirkburger-sys/arachne-bridge/blob/51d1fd58c02f317e329526b658723e1c962f6990/arachne_bridge.py
+  - label: Public prerelease
+    url: https://github.com/dirkburger-sys/arachne-bridge/releases/tag/v0.4.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

@@ -5,7 +5,9 @@ description: >-
   and matches updates by stable spool ID. Its dashboard supports configurable
   synchronization of selected profile settings and lets users preview
   conflicts before applying changes. Ordinary sync preserves separate nozzle
-  temperatures, minimum fan speeds, and flow limits for configured extruder variants. It can add a configurable spool-selection
+  temperatures, minimum fan speeds, and flow limits for configured extruder variants.
+  Manual Slot Sync can apply matching profiles for loaded spools on supported Moonraker setups, and Live Link shows CANVAS lanes on compatible COSMOS setups.
+  The plugin can add a configurable spool-selection
   command to filament start G-code, while filament consumption remains the
   responsibility of a printer-side integration. The README documents an
   experimental Bambu Studio export option separately from the core workflow.
@@ -28,10 +30,14 @@ compatibility:
   notes: The same release wheel is documented for Windows x86-64, Linux x86-64/ARM64, and macOS Intel/Apple Silicon.
 evidence:
   - label: README and installation
-    url: https://github.com/Gadonk/pipspool-orcaslicer/blob/4a70448dce550cd6e8ce948161023ec0af4a70ce/README.md
+    url: https://github.com/Gadonk/pipspool-orcaslicer/blob/814e06a53f9d6cfc731f8541549b0fda9e29518a/README.md
   - label: Extruder variant sync and temperature handling
     url: https://github.com/Gadonk/pipspool-orcaslicer/releases/tag/v2.2.34
   - label: Variant-specific fan speed and flow handling
     url: https://github.com/Gadonk/pipspool-orcaslicer/releases/tag/v3.0.1
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+  - label: Manual Slot Sync
+    url: https://github.com/Gadonk/pipspool-orcaslicer/releases/tag/v3.0.6
+  - label: CANVAS lanes in Live Link
+    url: https://github.com/Gadonk/pipspool-orcaslicer/releases/tag/v3.0.11
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

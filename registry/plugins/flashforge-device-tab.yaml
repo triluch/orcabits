@@ -1,12 +1,12 @@
 name: FlashForge Device Tab
 summary: Adds monitoring, file browsing, history, and job controls for FlashForge printers.
 description: >-
-  The monitor can open in Device or in a separate FlashForge tab, with Classic and Modern layouts.
+  The monitor can open in Device or in a separate FlashForge tab, with a Classic layout or a resizable Modern layout.
   It shows job progress, temperatures, a 30-minute chart, and an optional camera stream.
   It can browse printer files and previews and keeps print history across OrcaSlicer restarts, with filters and CSV export.
   It can pause, resume, or cancel the current job and start a stored file while the printer is idle.
   An authenticated Adventurer 5M can also receive prepared files without starting a print.
-  Optional alerts cover first layers, long pauses, and requests for attention; features vary by printer and firmware.
+  On supported idle printers, the monitor can set the bed temperature, and optional alerts cover first layers, long pauses, and requests for attention.
 repository: https://github.com/UshMask/flashforge-device-tab
 categories:
   - printer-connectivity
@@ -21,13 +21,15 @@ compatibility:
   platforms:
     - windows
   requires_custom_build: false
-  notes: Windows x64 is the documented supported platform.
+  notes: Windows x64 is the documented supported platform. Bed temperature control is experimental and was tested with simulators only.
 evidence:
   - label: README
-    url: https://github.com/UshMask/flashforge-device-tab/blob/v1.16.0/README.md
+    url: https://github.com/UshMask/flashforge-device-tab/blob/f86bb181d177af09fb2d3a0f7c7b17a7edb208dc/README.md
   - label: Release with optional FlashForge tab
     url: https://github.com/UshMask/flashforge-device-tab/releases/tag/v1.16.0
-  - label: Release with independent printer polling
-    url: https://github.com/UshMask/flashforge-device-tab/releases/tag/v1.14.5
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+  - label: Resizable Modern monitor
+    url: https://github.com/UshMask/flashforge-device-tab/releases/tag/v1.20.0
+  - label: Experimental idle bed temperature control
+    url: https://github.com/UshMask/flashforge-device-tab/releases/tag/v1.18.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

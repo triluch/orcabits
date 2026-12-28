@@ -1,0 +1,31 @@
+name: Color Change Pause
+summary: Adds pauses at selected filament changes in a multicolor print.
+description: >-
+  A timeline under the preview shows the color changes in the sliced job.
+  Select individual changes, first-layer changes, or changes that load a specific filament.
+  On the tested Bambu setup, you can change the selections without slicing again.
+  The plugin uses the printer profile's Pause G-code, and the selections are not saved to the project file.
+repository: https://github.com/lglasgow/orca-color-change-pause
+categories:
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream publishes a local plugin file and reports tests with a Bambu Lab H2D.
+installation:
+  method: python
+  url: https://github.com/lglasgow/orca-color-change-pause/releases/latest
+  notes: Install color_change_pause.py, grant the requested file access, and add Color Change Pause to each process preset that needs it.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python slicing pipeline plugins.
+  platforms:
+    - macos
+  requires_custom_build: false
+  notes: Upstream tested OrcaSlicer 2.5.4 on macOS with a Bambu Lab H2D. Other platforms and non-Bambu printers are untested; the documented workflow for non-Bambu printers requires a second export.
+evidence:
+  - label: Setup, timeline controls, and compatibility
+    url: https://github.com/lglasgow/orca-color-change-pause/blob/39f665ffb7566f8825174859081d555e404e82d9/README.md
+  - label: Installable Python plugin
+    url: https://github.com/lglasgow/orca-color-change-pause/blob/39f665ffb7566f8825174859081d555e404e82d9/color_change_pause.py
+  - label: Python plugin release
+    url: https://github.com/lglasgow/orca-color-change-pause/releases/tag/v0.1.7
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

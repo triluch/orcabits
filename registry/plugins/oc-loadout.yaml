@@ -1,0 +1,33 @@
+name: OC Loadout
+summary: Opens a per-print setup dialog when you send a plate to an OpenCreator printer.
+description: >-
+  The dialog maps the sliced tools to their filament lanes and can suggest a match by material and color.
+  You can set temperatures and choose per-print options for calibration, purge, leveling, and time-lapse.
+  The plugin applies the changes before OrcaSlicer's normal network upload.
+  It can also send the file unchanged or cancel the upload.
+  File exports and uploads that use the 3MF path do not open the dialog.
+repository: https://github.com/ni4223/oc-loadout
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+status: available
+status_note: Upstream supplies a local Python file and documents the required OpenCreator and OrcaSlicer settings.
+installation:
+  method: python
+  url: https://github.com/ni4223/oc-loadout#install
+  notes: Copy oc_loadout_any.py into the OrcaSlicer plugin directory and add OC Loadout to the process preset's slicing pipeline.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugin support.
+  platforms:
+    - linux
+    - macos
+    - windows
+  requires_custom_build: false
+  notes: Upstream describes a platform-independent plugin. Requires a FlashForge Creator 5 or Creator 5 Pro running OpenCreator firmware, connected through Moonraker with plain G-code upload.
+evidence:
+  - label: Installation, supported printers, and send workflow
+    url: https://github.com/ni4223/oc-loadout/blob/7f4d69321e578759e61880ae44e93dcb49ae3b34/README.md
+  - label: Plugin source
+    url: https://github.com/ni4223/oc-loadout/blob/7f4d69321e578759e61880ae44e93dcb49ae3b34/oc_loadout_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

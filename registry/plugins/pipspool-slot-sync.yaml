@@ -2,8 +2,8 @@ name: PipSpool Slot Sync
 summary: Selects the PipSpool filament profile that matches each spool loaded on a Moonraker printer.
 description: >-
   PipSpool Slot Sync reads the spool ID for each lane from Moonraker and selects the matching profile in the current project.
-  It honors an explicit Spoolman preset override when one is available.
-  Unlike the original Orca Spoolman Presets plugin, it does not create or modify presets; PipSpool supplies them.
+  It honors an explicit Spoolman preset override, then looks for a compatible PipSpool calibration for the selected printer and nozzle.
+  It uses existing PipSpool profiles and resets tools without a loaded spool to a generic profile.
   Run it after synchronizing the filament list in OrcaSlicer so the slot count and colors are set.
   The Slot Sync tab stores a Moonraker URL per printer preset and can optionally sync on printer changes or new projects.
 repository: https://github.com/HappyPants9999/orca_spoolman_presets
@@ -23,8 +23,8 @@ compatibility:
   notes: Needs synchronized PipSpool profiles and Moonraker with Spoolman and lane data that includes the loaded spool IDs.
 evidence:
   - label: Fork differences and installation
-    url: https://github.com/HappyPants9999/orca_spoolman_presets/blob/80990e993292c85ea1b445a01387230b443d5006/README.md
+    url: https://github.com/HappyPants9999/orca_spoolman_presets/blob/e819a66ee7b0f316e422dfa6f7cba0cdbc94dd99/README.md
   - label: Installable plugin source
-    url: https://github.com/HappyPants9999/orca_spoolman_presets/blob/80990e993292c85ea1b445a01387230b443d5006/orca_spoolman_presets.py
-updated_at: "2026-12-04"
-reviewed_at: "2026-12-04"
+    url: https://github.com/HappyPants9999/orca_spoolman_presets/blob/e819a66ee7b0f316e422dfa6f7cba0cdbc94dd99/orca_spoolman_presets.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

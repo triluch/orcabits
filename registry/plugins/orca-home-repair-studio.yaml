@@ -5,6 +5,7 @@ description: >-
   Adjust its dimensions to fit the item being repaired.
   Queue multiple copies or mix parts from several templates in one repair kit.
   The plugin packs the kit onto a plate and exports it as 3MF or STL.
+  The 3MF export can center the parts on the active printer bed and map the selected filament colors.
 repository: https://github.com/hdonin/orca-home-repair-studio
 categories:
   - modeling-and-textures
@@ -13,15 +14,17 @@ status_note: Upstream provides the single-file plugin without a published platfo
 installation:
   method: python
   url: https://github.com/hdonin/orca-home-repair-studio/blob/HEAD/orca_home_repair_studio_any.py
-  notes: Install orca_home_repair_studio_any.py through Plugins. The script declares NumPy and rectpack.
+  notes: Install orca_home_repair_studio_any.py through Plugins. OrcaSlicer installs the declared Python dependencies.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
   platforms: []
   requires_custom_build: false
 evidence:
   - label: Templates and repair kit workflow
-    url: https://github.com/hdonin/orca-home-repair-studio/blob/00904759a24676315391fc2e2226f7711e8ef46e/README.md
+    url: https://github.com/hdonin/orca-home-repair-studio/blob/95c8e45e303cae3e6a246a611e2611ce2a505616/README.md
   - label: Installable Python file and dependencies
-    url: https://github.com/hdonin/orca-home-repair-studio/blob/00904759a24676315391fc2e2226f7711e8ef46e/orca_home_repair_studio_any.py
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+    url: https://github.com/hdonin/orca-home-repair-studio/blob/95c8e45e303cae3e6a246a611e2611ce2a505616/orca_home_repair_studio_any.py
+  - label: Bed centering and filament colors
+    url: https://github.com/hdonin/orca-home-repair-studio/releases/tag/1.6.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"
