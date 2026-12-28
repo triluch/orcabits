@@ -4,7 +4,7 @@ description: >-
   The Print Calculator tab updates from the G-code each time you slice a plate.
   It tracks material by color and includes electricity, printer wear, failures, labor, and packaging.
   Add your margin and tax to estimate the selling price per part.
-  In multi-plate projects, the plugin retains each sliced plate's price and shows a project total.
+  You can group plates into jobs, see a job total, and calculate the cost, selling price, and profit per set of parts.
   Quotes can show or hide tax, print time, material type, and filament weight.
 repository: https://github.com/Bitrute/print-calculator
 categories:
@@ -14,7 +14,7 @@ status_note: The author provides an installable release and reports checking mat
 installation:
   method: python
   url: https://github.com/Bitrute/print-calculator/releases/latest
-  notes: Install print_calculator.py locally or subscribe through Orca Cloud, then set your rates in the plugin.
+  notes: Install print_calculator_any.py locally or follow the release ZIP instructions. You can also subscribe through Orca Cloud.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.0 or later with plugins enabled.
   platforms:
@@ -25,10 +25,10 @@ compatibility:
   notes: The author documents install paths for all three platforms. The calculator is for FDM prints.
 evidence:
   - label: README and cost workflow
-    url: https://github.com/Bitrute/print-calculator/blob/d46d6e2cbf1dab344d9f331b079112665dc5da95/README.md
-  - label: Release with installable plugin
-    url: https://github.com/Bitrute/print-calculator/releases/tag/v2.10.0
+    url: https://github.com/Bitrute/print-calculator/blob/v2.19.0/README.md
+  - label: Release with installable plugin and job set pricing
+    url: https://github.com/Bitrute/print-calculator/releases/tag/v2.19.0
   - label: Quote display options
     url: https://github.com/Bitrute/print-calculator/releases/tag/v2.13.0
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-13"
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

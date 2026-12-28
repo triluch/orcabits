@@ -3,9 +3,9 @@ summary: Adds printing and a control dashboard for Anycubic Kobra printers on th
 description: >-
   The plugin registers a printer agent for OrcaSlicer's Print and Send dialogs
   and adds a Kobra Control tab with status, camera, files, and ACE slot data.
-  It also documents Spoolman integration and controls for the local printer.
+  It also supports Spoolman and estimates Kobra X filament-change time from sliced G-code.
   It can share ACE slot data with Spooler without opening a second connection to the printer.
-  Setup can add Anycubic Cloud printers and show live video on supported models.
+  Supported Anycubic Cloud models can show live video and accept per-print options such as auto-leveling and timelapse.
   The Printers tab shows local and cloud jobs together, and supported Rinkhals printers can connect through Moonraker.
 repository: https://github.com/bloodf/kobracontrol
 categories:
@@ -23,7 +23,7 @@ compatibility:
   notes: The cloud camera is unavailable on Linux. Some controls are disabled or experimental through Anycubic Cloud or Rinkhals.
 evidence:
   - label: README
-    url: https://github.com/bloodf/kobracontrol/blob/c414db4f36d4c96f2b232c368ad6cfe56e3d0408/README.md
+    url: https://github.com/bloodf/kobracontrol/blob/3dfc5e9600c9d3ecd26fdd5790aa1592884c7861/README.md
   - label: Orca Cloud listing
     url: https://cloud.orcaslicer.com/p/59c786285255
   - label: Release with shared Spooler connection support
@@ -36,5 +36,9 @@ evidence:
     url: https://github.com/bloodf/kobracontrol/releases/tag/v0.28.0
   - label: Cloud and Rinkhals control limits
     url: https://github.com/bloodf/kobracontrol/releases/tag/v0.27.1
-updated_at: "2026-12-08"
-reviewed_at: "2026-12-13"
+  - label: Cloud print options
+    url: https://github.com/bloodf/kobracontrol/releases/tag/v0.36.0
+  - label: Kobra X filament-change timing
+    url: https://github.com/bloodf/kobracontrol/releases/tag/v0.37.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

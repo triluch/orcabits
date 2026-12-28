@@ -3,8 +3,8 @@ summary: Connects stock OrcaSlicer to an AI assistant for preset changes and sli
 description: >-
   The plugin exposes slicer settings and presets through a local connection to the companion MCP server.
   A panel guides you through connecting a supported AI app and shows its connection status.
-  The assistant can read the results of a slice you run, but the stock plugin cannot slice or move models itself.
-  Those additional operations require the separately distributed OrcaSlicer build, not the plugin.
+  The assistant can read the results of a slice you run and show how often each filament retracts.
+  Slicing, moving models, and assigning filament to objects require the separately distributed OrcaSlicer build.
 repository: https://github.com/MaxEllis/orcaslicer-mcp
 categories:
   - ai-and-automation
@@ -25,8 +25,10 @@ compatibility:
   notes: The author documents the stock plugin workflow on Windows, macOS, and Linux.
 evidence:
   - label: README and stock plugin comparison
-    url: https://github.com/MaxEllis/orcaslicer-mcp/blob/35c6a086e1334c0f7b0b408ab4d13249c904d67e/README.md
+    url: https://github.com/MaxEllis/orcaslicer-mcp/blob/v0.1.33/README.md
+  - label: Retraction analysis with the stock plugin
+    url: https://github.com/MaxEllis/orcaslicer-mcp/releases/tag/v0.1.30
   - label: Release with plugin and companion bundle
-    url: https://github.com/MaxEllis/orcaslicer-mcp/releases/tag/v0.1.29
-updated_at: "2026-12-01"
-reviewed_at: "2026-12-01"
+    url: https://github.com/MaxEllis/orcaslicer-mcp/releases/tag/v0.1.33
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

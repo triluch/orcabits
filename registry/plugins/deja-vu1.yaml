@@ -1,0 +1,33 @@
+name: Deja Vu1
+summary: Shows Snapmaker U1 status in OrcaSlicer and checks exported G-code through Deja Vu1.
+description: >-
+  The plugin adds a panel beside the plate for printers registered with your Deja Vu1 server.
+  The panel shows job progress, time remaining, and the color and material loaded in each print head.
+  An optional slicing-pipeline step copies exported G-code to the server for a preflight check.
+  OrcaSlicer shows the result, including anything that blocks the print, while the original export stays unchanged.
+  To start the print, open it in Deja Vu1 and use Confirm Print.
+repository: https://github.com/Jbyjre/Deja_VU1
+categories:
+  - monitoring-and-print-farms
+  - analysis-and-costing
+status: experimental
+status_note: Upstream tested requests against a real Deja Vu1 server with a simulated OrcaSlicer plugin host.
+installation:
+  method: python
+  url: https://github.com/Jbyjre/Deja_VU1/blob/HEAD/orca-plugin/README.md#install
+  notes: Close OrcaSlicer and copy the orca-plugin/deja-vu1 folder into orca_plugins in its configuration directory. Open the panel from Plugins.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream documents installation paths for all three platforms. A running Deja Vu1 server is required, and no platform has been tested in a real OrcaSlicer instance.
+evidence:
+  - label: Installation, workflow, and test scope
+    url: https://github.com/Jbyjre/Deja_VU1/blob/eb1935514ecceaf12d8e6da56033408e89b48c90/orca-plugin/README.md
+  - label: Installable plugin source
+    url: https://github.com/Jbyjre/Deja_VU1/blob/eb1935514ecceaf12d8e6da56033408e89b48c90/orca-plugin/deja-vu1/deja_vu1.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

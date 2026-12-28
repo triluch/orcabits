@@ -10,21 +10,20 @@ categories:
   - toolpaths-and-gcode
   - profiles-and-calibration
 status: experimental
-status_note: Version 0.1.0 is installable through a locally built wheel; the author documents testing with OrcaSlicer 2.5.3.
+status_note: Upstream publishes a wheel and documents slicing checks on plates with one or two filaments.
 installation:
-  method: source
-  url: https://github.com/akaspin/orca-even-speed/blob/12059cbbfe27401486928d20126cb473bd5cb328/README.md#install
-  notes: Build and install with python3 build.py --install, or build a wheel and install it through OrcaSlicer's Plugins window.
+  method: wheel
+  url: https://github.com/akaspin/orca-even-speed/releases/latest
+  notes: Install even_speed.whl locally through Plugins.
 compatibility:
-  orca_slicer: OrcaSlicer 2.5 with plugin support; author tested 2.5.3.
+  orca_slicer: OrcaSlicer 2.5 or newer with plugin support; author tested 2.5.3 and 2.5.4.
   platforms: []
   requires_custom_build: false
+  notes: Supports Bambu Lab printers only.
 evidence:
   - label: README, installation, and test instructions
-    url: https://github.com/akaspin/orca-even-speed/blob/12059cbbfe27401486928d20126cb473bd5cb328/README.md
-  - label: Plugin capabilities and registration
-    url: https://github.com/akaspin/orca-even-speed/blob/12059cbbfe27401486928d20126cb473bd5cb328/even_speed/__init__.py
-  - label: Wheel build and installation script
-    url: https://github.com/akaspin/orca-even-speed/blob/12059cbbfe27401486928d20126cb473bd5cb328/build.py
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+    url: https://github.com/akaspin/orca-even-speed/blob/5ab6e70c7cb1841bc9c2efedbba13699a8e696db/README.md
+  - label: Release wheel and slicing checks
+    url: https://github.com/akaspin/orca-even-speed/releases/tag/v0.2.4
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

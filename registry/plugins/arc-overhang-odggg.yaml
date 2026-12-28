@@ -5,6 +5,7 @@ description: >-
   Arc paths can overlap inner walls and use anchoring rings for enclosed roofs.
   The plugin lets you control part and auxiliary cooling independently on affected layers.
   Its tab previews eligible bridges after slicing, while the pipeline writes the final changes at export.
+  You can save local profiles, skip selected layers, and retry individual bridges within the size limits.
 repository: https://github.com/odggg/orca-arc-overhangs
 categories:
   - toolpaths-and-gcode
@@ -21,8 +22,8 @@ compatibility:
   notes: It can only replace paths that OrcaSlicer marks as bridges or internal bridges.
 evidence:
   - label: README, installation, and toolpath limits
-    url: https://github.com/odggg/orca-arc-overhangs/blob/ea99ef0db95bd1eca5aa7ee7621939e305a501eb/README.md
+    url: https://github.com/odggg/orca-arc-overhangs/blob/ad62868f9122df8ab641b387541761a9a7a00cf6/README.md
   - label: Installable wheel
-    url: https://github.com/odggg/orca-arc-overhangs/releases/tag/v1.0.1
-updated_at: "2026-12-08"
-reviewed_at: "2026-12-08"
+    url: https://github.com/odggg/orca-arc-overhangs/releases/tag/v1.0.2
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

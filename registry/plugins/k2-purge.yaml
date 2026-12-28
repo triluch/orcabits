@@ -1,0 +1,34 @@
+name: K2 Purge
+summary: Reduces filament purged through the chute during color changes on a Creality K2 Pro with CFS.
+description: >-
+  This ChromaSave derivative takes purge amounts from OrcaSlicer's flushing table and subtracts what the prime tower already purges.
+  It moves the filament swap over the chute and can cut early to leave some material for infill or the tower.
+  Before export, it checks that each change still has one cut and one purge in order.
+  The plugin uses fixed CFS slot assignments and requires its matching Klipper macro on the printer.
+  Changes happen when you export or send the file and do not appear in the preview.
+repository: https://github.com/NokoLiko/k2purge_plugin
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: Upstream labels it beta and reports a six-change print on a K2 Pro; early cuts, long chute purges, and pause and resume remain untested.
+installation:
+  method: wheel
+  url: https://github.com/NokoLiko/k2purge_plugin/releases/tag/v0.2.0
+  notes: Install the wheel and matching SmartPurge_K2.cfg macro from the same release, then add K2 Purge to the process preset.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or newer.
+  platforms:
+    - linux
+  requires_custom_build: false
+  notes: Upstream tested the Linux Flatpak with a Creality K2 Pro and CFS. Use the documented fixed mapping between filaments and CFS slots.
+evidence:
+  - label: Installation and differences from ChromaSave
+    url: https://github.com/NokoLiko/k2purge_plugin/blob/e7189b1489c703e7a5f4f059c84284bd60c23b91/README.md
+  - label: Native slicing pipeline registration
+    url: https://github.com/NokoLiko/k2purge_plugin/blob/e7189b1489c703e7a5f4f059c84284bd60c23b91/src/k2purge_plugin/plugin.py
+  - label: Hardware and operating system test notes
+    url: https://github.com/NokoLiko/k2purge_plugin/blob/e7189b1489c703e7a5f4f059c84284bd60c23b91/TESTING.md
+  - label: Beta wheel and matching macro
+    url: https://github.com/NokoLiko/k2purge_plugin/releases/tag/v0.2.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

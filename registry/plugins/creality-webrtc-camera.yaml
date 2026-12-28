@@ -1,0 +1,33 @@
+name: Creality WebRTC Camera (K2 / Hi)
+summary: Shows Fluidd and the live Creality WebRTC camera side by side in OrcaSlicer.
+description: >-
+  The plugin can show the split view in the Device tab, in a separate Creality Camera tab, or in both.
+  It reads the printer address from the selected preset and follows preset changes.
+  For the Device tab, set the printer preset's Device UI URL to the local page the plugin serves.
+  The native Klipper or Moonraker upload path still handles printing.
+  The plugin uses the printer's local WebRTC stream and needs no external camera relay.
+repository: https://github.com/jordyke20/orca-creality-webrtc-camera
+categories:
+  - printer-connectivity
+  - monitoring-and-print-farms
+status: available
+status_note: Upstream publishes a single Python file and reports live testing with a Creality K2 Pro.
+installation:
+  method: python
+  url: https://github.com/jordyke20/orca-creality-webrtc-camera/releases/latest
+  notes: Import creality_webrtc_camera_plugin.py and follow the README if you want to use the standard Device tab.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.4 or newer.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The author tested Windows 11 with a K2 Pro. K2, K2 Plus, Hi, and K1C (2025) remain unverified, as do the macOS and Linux web views.
+evidence:
+  - label: Installation and author compatibility matrix
+    url: https://github.com/jordyke20/orca-creality-webrtc-camera/blob/e36533026ac21e97c1fbe327fb1439772542c7d0/README.md
+  - label: Installable Python plugin
+    url: https://github.com/jordyke20/orca-creality-webrtc-camera/blob/e36533026ac21e97c1fbe327fb1439772542c7d0/creality_webrtc_camera_plugin.py
+  - label: Release and verification notes
+    url: https://github.com/jordyke20/orca-creality-webrtc-camera/releases/tag/v2.0.1
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

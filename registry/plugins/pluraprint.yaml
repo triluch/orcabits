@@ -1,0 +1,38 @@
+name: Pluraprint
+summary: Sends editable OrcaSlicer projects to Pluraprint for server-side slicing.
+description: >-
+  The plugin brings your organization's printer, process, and filament presets into OrcaSlicer.
+  It checks the selected presets and settings before slicing and explains why a project cannot be sent.
+  When you send a project, Pluraprint slices it on the server and the plugin shows progress, time, material, and cost when available.
+  On your own computer, sign in through a browser and follow the job from the Pluraprint panel.
+  At a shared kiosk, Pluraprint Desktop identifies the user and opens the submitted job for review.
+repository: https://github.com/Pluraprint/orcaslicer-plugin
+categories:
+  - monitoring-and-print-farms
+  - workflow-and-integrations
+status: available
+status_note: Pluraprint 7.7.1 documents the personal-computer workflow. The optional printer agent is experimental.
+installation:
+  method: wheel
+  url: https://github.com/Pluraprint/orcaslicer-plugin/releases/tag/v0.1.0
+  notes: Install pluraprint.whl without renaming it. Use a Pluraprint instance with server slicing enabled. Kiosks also require Pluraprint Desktop.
+compatibility:
+  orca_slicer: Plugin version 0.1.0 accepts OrcaSlicer 2.5.3 only.
+  platforms:
+    - windows
+    - macos
+  requires_custom_build: false
+  notes: The qualification guide specifies Windows x64 and macOS on Apple silicon.
+evidence:
+  - label: Pluraprint 7.7.1 release notes
+    url: https://pluraprint.com/changelog
+  - label: Installation without Desktop
+    url: https://github.com/Pluraprint/orcaslicer-plugin/blob/a1428c61850802e731f34015dbbf598d270255f5/docs/development.md#without-desktop
+  - label: Plugin wheel and compatibility manifest
+    url: https://github.com/Pluraprint/orcaslicer-plugin/releases/tag/v0.1.0
+  - label: Plugin capabilities
+    url: https://github.com/Pluraprint/orcaslicer-plugin/blob/a1428c61850802e731f34015dbbf598d270255f5/src/pluraprint_orcaslicer/plugin.py
+  - label: Kiosk setup and platform requirements
+    url: https://pluraprint.com/docs/desktop/orca-kiosk
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

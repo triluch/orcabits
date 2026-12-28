@@ -2,9 +2,10 @@ name: Replix Check
 summary: Checks print settings and shows volumetric flow bottlenecks without changing the project.
 description: >-
   The preflight panel checks conditions such as abrasive filament on brass, layer height, and pressure advance.
-  After slicing, it charts volumetric flow by layer and compares peaks with the filament profile limit.
-  An optional comparison accepts print telemetry from a CSV.
-  The plugin can export a PDF report and runs without a cloud connection.
+  After slicing, it compares observed volumetric flow with filament profile limits and an optional measured flow limit.
+  The height inspector helps trace a print defect to nearby changes in G-code, and a sequential-print check flags low-clearance moves over finished objects.
+  Optional Klipper telemetry from a CSV can be aligned with the corresponding G-code.
+  The plugin runs locally and can open a printable report for PDF export.
 repository: https://github.com/benjamedinam/replix-check
 categories:
   - analysis-and-costing
@@ -12,16 +13,20 @@ status: available
 status_note: Upstream publishes a Python plugin and documents its read-only checks and Orca Cloud listing.
 installation:
   method: python
-  url: https://github.com/benjamedinam/replix-check/releases/tag/v0.1.0
+  url: https://github.com/benjamedinam/replix-check/releases/latest
   notes: Install replix_check_any.py from the release or subscribe through Orca Cloud.
 compatibility:
-  orca_slicer: OrcaSlicer 2.5.1 or newer with Python plugins.
-  platforms: []
+  orca_slicer: OrcaSlicer 2.5 or newer with Python plugins.
+  platforms:
+    - windows
+    - macos
+    - linux
   requires_custom_build: false
+  notes: The author documents installation on all three platforms.
 evidence:
   - label: README and diagnostic workflow
-    url: https://github.com/benjamedinam/replix-check/blob/3d6732882afb81cd5b736f6aa7c434d96c6b72cf/README.md
+    url: https://github.com/benjamedinam/replix-check/blob/v0.3.0/README.md
   - label: Release with installable plugin
-    url: https://github.com/benjamedinam/replix-check/releases/tag/v0.1.0
-updated_at: "2026-12-01"
-reviewed_at: "2026-12-01"
+    url: https://github.com/benjamedinam/replix-check/releases/tag/v0.3.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

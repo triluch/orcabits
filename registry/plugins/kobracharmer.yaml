@@ -1,0 +1,31 @@
+name: Kobracharmer Printer Agent
+summary: Sends jobs with calibration and filament drying settings from OrcaSlicer to a Kobracharmer queue.
+description: >-
+  The printer agent connects OrcaSlicer to Kobracharmer for an Anycubic Kobra in LAN mode.
+  It reads ACE slot materials and colors for filament sync and print mapping.
+  In the print dialog, you can select bed leveling, flow calibration, and resonance compensation options for the job.
+  You can also choose a drying preset to run before or during printing.
+  Print adds the selected plate to the queue, while Send uploads it on hold.
+repository: https://github.com/gwiersma/kobracharmer
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+  - monitoring-and-print-farms
+status: experimental
+status_note: Upstream describes the printer agent as experimental.
+installation:
+  method: python
+  url: https://github.com/gwiersma/kobracharmer/blob/HEAD/docs/slicers.md#orcaslicer-send-calibration-choices-with-the-print
+  notes: Install integrations/orcaslicer/kobra_lan_monitor.py, enable experimental printer agents, and select Kobracharmer in the printer preset. Enter the server address and slicer API key.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.3 or later with experimental printer agents enabled.
+  platforms: []
+  requires_custom_build: false
+  notes: Requires Kobracharmer 1.2.0 or later. Material and duration controls for drying require server version 1.3.0 and agent version 0.2.4 or later.
+evidence:
+  - label: Slicer setup, requirements, and queue behavior
+    url: https://github.com/gwiersma/kobracharmer/blob/3a44eb8284f8354622811740ddbd465f0079fed4/docs/slicers.md#orcaslicer-send-calibration-choices-with-the-print
+  - label: Installable printer agent
+    url: https://github.com/gwiersma/kobracharmer/blob/3a44eb8284f8354622811740ddbd465f0079fed4/integrations/orcaslicer/kobra_lan_monitor.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

@@ -1,4 +1,4 @@
-updated_at: "2026-12-13"
+updated_at: "2026-12-28"
 exclusions:
   - repository: https://github.com/zaosoula/orcaslicer-plugin-spoolman
     scope: repository
@@ -348,14 +348,6 @@ exclusions:
       - label: README and test procedure
         url: https://github.com/sqa2022/orcaslicer-retraction-check/blob/3758b6383f52814b3e20dd49f625370a30bb6235/README.md
     reviewed_at: "2026-12-04"
-  - repository: https://github.com/Pluraprint/orcaslicer-plugin
-    scope: repository
-    reason: not-installable
-    note: Both modes need a compatible Pluraprint server and kiosks also need Pluraprint Desktop. Upstream says compatible releases are not yet available.
-    evidence:
-      - label: Upstream availability and requirements
-        url: https://github.com/Pluraprint/orcaslicer-plugin/blob/a1428c61850802e731f34015dbbf598d270255f5/README.md
-    reviewed_at: "2026-12-13"
   - repository: https://github.com/hunamandomi-byte/potwright
     scope: repository
     reason: not-installable
@@ -651,3 +643,206 @@ exclusions:
       - label: README and Windows application setup
         url: https://github.com/jeffrudd51/ForgeControl/blob/9146a383fd3841adcd0012a267a0970f5766877a/README.md
     reviewed_at: "2026-12-13"
+  - repository: https://github.com/afterlight-engineering/open-maker
+    scope: repository
+    reason: out-of-scope
+    note: Browser and desktop CAD application with an agent plugin; it does not install into OrcaSlicer.
+    evidence:
+      - label: Application and installation
+        url: https://github.com/afterlight-engineering/open-maker/blob/92ce578dc325017fa999a5089833375456e37b46/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/outprinted/outprinted
+    scope: repository
+    reason: out-of-scope
+    note: Desktop and agent-based modeling system that works with external slicers; its plugin installs into coding agents.
+    evidence:
+      - label: Desktop and agent installation
+        url: https://github.com/outprinted/outprinted/blob/8431e1c461f6d971dfcd0fd9d07b9922a04b3dba/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/coffeewhistle/layer4
+    scope: repository
+    reason: out-of-scope
+    note: External analysis and print tuning tools invoke OrcaSlicer through its command-line interface.
+    evidence:
+      - label: Analysis workflow and CLI
+        url: https://github.com/coffeewhistle/layer4/blob/c3d3eda91ad4ecd0c624547df3785e8959dd27cc/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/jaozinn17/orcaslicer-u1-mais
+    scope: repository
+    reason: out-of-scope
+    note: Distributes Windows builds of a patched slicer rather than a separate plugin.
+    evidence:
+      - label: Patches and release workflow
+        url: https://github.com/jaozinn17/orcaslicer-u1-mais/blob/306104af945d0b86ab7b9e9d1636d8bd3e6dbc2a/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/Buttonmasher6969420/orca-slicer-plugins
+    scope: repository
+    reason: out-of-scope
+    note: Contains command-line STL and G-code post-processing scripts with no OrcaSlicer plugin registration.
+    evidence:
+      - label: Command-line and post-processing workflows
+        url: https://github.com/Buttonmasher6969420/orca-slicer-plugins/blob/8c304dba695ce08e8379dcd470b1420d4560b8d7/orca%20slicer%20plugins/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/lpaln/Bed_Picker
+    scope: repository
+    reason: out-of-scope
+    note: Windows popup launched by an OrcaSlicer post-processing hook, with no native plugin registration.
+    evidence:
+      - label: Post-processing setup
+        url: https://github.com/lpaln/Bed_Picker/blob/ff47e20e361079f1c1c6340e70ed266b26a5db7a/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/LayerLabAU/bespok3d-plugins
+    scope: repository
+    reason: out-of-scope
+    note: Installs printer-side plugins into Bespok3d. The separate Spool Tags plugin is installed into OrcaSlicer.
+    evidence:
+      - label: Printer-side installation
+        url: https://github.com/LayerLabAU/bespok3d-plugins/blob/957c46866c51831a1576e0796e085ecb5416cc99/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/The-Dorkknight/lokwalls
+    scope: repository
+    reason: out-of-scope
+    note: OrcaSlicer uses an external G-code post-processor and model tool. The native plugin is for Cura.
+    evidence:
+      - label: Installation by slicer
+        url: https://github.com/The-Dorkknight/lokwalls/blob/33e54584539591eb6e2d66ea3a326849662e9e6b/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/PolakSS/striark-sparkx-i7-camera
+    scope: repository
+    reason: out-of-scope
+    note: Installs a camera extension on the printer for use in its Fluidd interface, including when Fluidd is embedded in OrcaSlicer.
+    evidence:
+      - label: Printer-side installation
+        url: https://github.com/PolakSS/striark-sparkx-i7-camera/blob/70b475887ceb3ba4cd645d71c6d9df301b99bb0f/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/velaslicer-plugins/bambu-lan
+    scope: repository
+    reason: out-of-scope
+    note: Installs into Vela Slicer.NET rather than OrcaSlicer.
+    evidence:
+      - label: Vela Slicer.NET installation
+        url: https://github.com/velaslicer-plugins/bambu-lan/blob/7d9fae9ac46da8072a435f7704dc5ecb7b8e5224/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/akuur/orcaslicer-rpc
+    scope: repository
+    reason: out-of-scope
+    note: A separate service reads OrcaSlicer logs and backup metadata to display Discord presence.
+    evidence:
+      - label: Service setup and data sources
+        url: https://github.com/akuur/orcaslicer-rpc/blob/43a74942137f1ab6e437fa0c4f76a01e898d1c3e/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/jwilss/spool-stock
+    scope: repository
+    reason: not-installable
+    note: The public repository and releases now return HTTP 404. No replacement source or public artifacts could be confirmed for Spool Stock or its separate probe plugin.
+    evidence:
+      - label: Upstream GitHub repository
+        url: https://api.github.com/repos/jwilss/spool-stock
+      - label: Upstream GitHub releases
+        url: https://api.github.com/repos/jwilss/spool-stock/releases
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/Pannawat2008/vertifins
+    scope: repository
+    reason: out-of-scope
+    note: The browser studio adds support fins to exported model files. It does not install into OrcaSlicer.
+    evidence:
+      - label: Browser studio and export formats
+        url: https://github.com/Pannawat2008/vertifins/blob/920b31343d722e56ab2e73ea03a7402ff74a02b9/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/ducati1198/WM_Ultra_Vanilla_Klipper
+    scope: repository
+    reason: out-of-scope
+    note: Installs printer-side software. The author's OrcaSlicer plugin is maintained in a separate repository.
+    evidence:
+      - label: Firmware scope and separate plugin
+        url: https://github.com/ducati1198/WM_Ultra_Vanilla_Klipper/blob/b3b6d4d60da70db976c47cc82f53922c27ff5af9/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/zjenia-tech/manta-nonplanar
+    scope: repository
+    reason: duplicate
+    note: The standalone Manta planner bundles an unmodified experimental build of the listed Non-planar plugin. It uses the original installation key and can replace the existing installation.
+    evidence:
+      - label: Bundled build, source, and installation key
+        url: https://github.com/zjenia-tech/manta-nonplanar/blob/a0309f8e8a260779d6dbd88dfe7439edc5a86f97/assets/orca/NOTICE.txt
+      - label: Installation and replacement behavior
+        url: https://github.com/zjenia-tech/manta-nonplanar/blob/a0309f8e8a260779d6dbd88dfe7439edc5a86f97/references/v6.md#use-the-matching-orca-plugin-for-a-machine-file
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/tienou/orcaslicer-support-contacts
+    scope: repository
+    reason: out-of-scope
+    note: Installs as a skill in Codex or Claude Code and analyzes exported G-code with a local script.
+    evidence:
+      - label: Skill installation and local analysis
+        url: https://github.com/tienou/orcaslicer-support-contacts/blob/f7bbde0c021a1393738007041d2bf974ccc0d619/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/sscheidl/slice-ninja
+    scope: repository
+    reason: out-of-scope
+    note: OrcaSlicer application fork. Its sandbox contains developer examples rather than a separately distributed end-user plugin.
+    evidence:
+      - label: Slicer application version
+        url: https://github.com/sscheidl/slice-ninja/blob/629fdd638b26a82a625b05aa70b0b1200a531f91/version.inc
+      - label: Developer examples
+        url: https://github.com/sscheidl/slice-ninja/tree/629fdd638b26a82a625b05aa70b0b1200a531f91/sandboxes
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/TOMASRECVI/OrcaQiDi-Q2
+    scope: repository
+    reason: out-of-scope
+    note: Distributes a modified Windows build of OrcaSlicer with a translated copy of the listed WarRig plugin. No separate plugin artifact is published.
+    evidence:
+      - label: Bundled slicer and WarRig translation
+        url: https://github.com/TOMASRECVI/OrcaQiDi-Q2/blob/5f9d13d1fcddc7376372b4958520555b7d7d8824/README.md
+      - label: Windows slicer installer
+        url: https://github.com/TOMASRECVI/OrcaQiDi-Q2/releases/tag/v1.0.0
+      - label: Listed WarRig plugin
+        url: https://github.com/RuntimeRangerVS/WarRigOrcaslicerPlugin/blob/3e3332f68d08d3e0ae48d1bea570dcd87ac6f0dd/README.md
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/milewski/nooken-snapmaker-u1-plugin
+    scope: repository
+    reason: out-of-scope
+    note: Installs into Nooken. It reads local OrcaSlicer profiles to suggest a printer address.
+    evidence:
+      - label: Nooken installation and printer pairing
+        url: https://github.com/milewski/nooken-snapmaker-u1-plugin/blob/6012c04192e4278efb25d5c85ab2da39b1f3f22b/README.md
+      - label: Nooken plugin manifest
+        url: https://github.com/milewski/nooken-snapmaker-u1-plugin/blob/6012c04192e4278efb25d5c85ab2da39b1f3f22b/plugin.json
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/fustvmax-png/multiace-u1-slicer
+    scope: repository
+    reason: out-of-scope
+    note: Distributes a Windows slicer fork with MultiACE built in. There is no separate install path for the bundled plugins.
+    evidence:
+      - label: Slicer distribution
+        url: https://github.com/fustvmax-png/multiace-u1-slicer/blob/40b35519b96097bc376818a8a5600e3f82def86e/README.md
+      - label: Bundled plugin
+        url: https://github.com/fustvmax-png/multiace-u1-slicer/blob/40b35519b96097bc376818a8a5600e3f82def86e/overlay/resources/multiace_plugins/multiace_u1_sync/multiace_u1_sync_orca.py
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/bloodf/orca-ui-foundation
+    scope: repository
+    reason: out-of-scope
+    note: Shared UI library for plugin developers with no end-user plugin.
+    evidence:
+      - label: Use as a plugin dependency
+        url: https://github.com/bloodf/orca-ui-foundation/blob/91f11f60341b0752fa6b75b19487f90f227296e6/README.md#using-it-in-a-plugin
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/adlerazevedo/support-fins
+    scope: repository
+    reason: duplicate
+    note: Copy of the listed Support Fins plugin, using the same PrintFins integration and build.
+    evidence:
+      - label: OrcaSlicer plugin instructions
+        url: https://github.com/adlerazevedo/support-fins/blob/889009574ce5999ad5feb0853bfb0881e5165ed9/plugins/orca/README.md
+      - label: Listed Support Fins plugin
+        url: https://github.com/gittrahan/support-fins
+    reviewed_at: "2026-12-28"
+  - repository: https://github.com/ajani190819-ops/support-fins
+    scope: plugin
+    plugin_id: undahang
+    reason: duplicate
+    note: The older Wave Overhangs prototype uses the same package and selector as the listed Undahang plugin.
+    evidence:
+      - label: Earlier Wave Overhangs prototype
+        url: https://github.com/ajani190819-ops/support-fins/blob/2b1b810422aa795e3635adc170af13cb24ac7475/support-fins/plugins/orca-wave/README.md
+      - label: Current Undahang plugin
+        url: https://github.com/ajani190819-ops/Tests/blob/60118c727456d7b0d8d07c6ff198c9028e844c53/plugins/wave-overhangs/README.md
+    reviewed_at: "2026-12-28"

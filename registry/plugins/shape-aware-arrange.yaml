@@ -5,7 +5,8 @@ description: >-
   Its Fill operation adds copies of plate objects until no more fit.
   The plugin saves the arrangement as a new project and opens it in OrcaSlicer.
   It can reserve prime-tower space and keep parts apart for print-by-object clearance.
-  The calculation still excludes part brims, supports, skirts, and travel moves.
+  You can reserve a margin along the bed edge for brims and skirts.
+  The arrangement calculation excludes part brims, supports, skirts, and travel moves.
 repository: https://github.com/bloodf/orca_organizer
 categories:
   - modeling-and-textures
@@ -13,14 +14,19 @@ status: available
 status_note: The README documents Orca Cloud installation and functioning arrange and fill controls.
 installation:
   method: python
-  url: https://github.com/bloodf/orca_organizer#install
+  url: https://github.com/bloodf/orca_organizer#-install
   notes: Subscribe through Orca Cloud or install the plugin using the repository instructions.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 or later.
   platforms: []
   requires_custom_build: false
+  notes: The panel needs a WebView with Chrome 111 or Safari 16.4 features or newer.
 evidence:
   - label: README
-    url: https://github.com/bloodf/orca_organizer/blob/9c8d5c7bbed68f50d816626eb0a77f24d6e27da6/README.md
-updated_at: "2026-12-01"
-reviewed_at: "2026-12-13"
+    url: https://github.com/bloodf/orca_organizer/blob/9b44e8082bca1e28af192a0c22134197d2492288/README.md
+  - label: Panel WebView requirement
+    url: https://github.com/bloodf/orca_organizer/releases/tag/v0.21.0
+  - label: Bed edge margin
+    url: https://github.com/bloodf/orca_organizer/releases/tag/v0.22.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

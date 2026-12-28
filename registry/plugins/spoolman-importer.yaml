@@ -5,8 +5,8 @@ description: >-
   previewing generated filament presets. It can track linked preset files,
   preview managed-field updates, and back up presets before changes. Field
   mappings support built-in and custom SpoolMan values, with recovery and
-  diagnostic tools also documented. It is a development prerelease tested on
-  OrcaSlicer 2.6.0-dev, and general two-way synchronization is not provided.
+  diagnostic tools also documented. It is a development prerelease and does not
+  provide general two-way synchronization.
 repository: https://github.com/StodgyWaif/orcaslicer-spoolman-plugin
 categories:
   - filament-and-spool-management
@@ -14,18 +14,22 @@ status: experimental
 status_note: The project labels itself a development prerelease and says compatibility beyond its tested environment is not fully verified.
 installation:
   method: python
-  url: https://github.com/StodgyWaif/orcaslicer-spoolman-plugin/releases
-  notes: The release page provides spoolman_plugin_win_x86_64.py; README also recommends Orca Cloud installation.
+  url: https://github.com/StodgyWaif/orcaslicer-spoolman-plugin/releases/tag/v1.0.85
+  notes: Install spoolman_plugin_any.py through Plugins. If the old Windows-only plugin also appears, disable it before activating the new one.
 compatibility:
-  orca_slicer: The project reports testing in OrcaSlicer 2.6.0-dev; other compatibility is not fully verified.
+  orca_slicer: Upstream tested OrcaSlicer 2.6.0-dev on Windows 11 and 2.5.4 Flatpak on Ubuntu 26.04.
   platforms:
     - windows
+    - linux
+    - macos
   requires_custom_build: false
-  notes: The documented manual release artifact is Windows x86-64 only; a compatible plugin-enabled build is required.
+  notes: macOS configuration support is documented but untested on hardware. Native Linux installation and Linux Plugin Hub installation are not verified.
 evidence:
   - label: README and installation
-    url: https://github.com/StodgyWaif/orcaslicer-spoolman-plugin/blob/main/README.md
+    url: https://github.com/StodgyWaif/orcaslicer-spoolman-plugin/blob/780296ea5097cf4147565bd2d8a4b8b10cced381/README.md
   - label: Installation guide
-    url: https://github.com/StodgyWaif/orcaslicer-spoolman-plugin/blob/main/INSTALLATION.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-20"
+    url: https://github.com/StodgyWaif/orcaslicer-spoolman-plugin/blob/780296ea5097cf4147565bd2d8a4b8b10cced381/INSTALLATION.md
+  - label: Universal Python prerelease and tested environments
+    url: https://github.com/StodgyWaif/orcaslicer-spoolman-plugin/releases/tag/v1.0.85
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

@@ -1,0 +1,34 @@
+name: Song Keychain
+summary: Turns a Spotify link into a printable keychain with a Spotify Code.
+description: >-
+  Paste a link to a track, album, playlist, or artist and preview the code and keychain shape.
+  Choose a flush inlay or raised code in two colors, or engrave the code into a single-color part.
+  Add a frame, choose a keyring style, and put custom text below the code or on the back.
+  The plugin gets codes and display names from unofficial Spotify web endpoints.
+  The author recommends scanning the finished part with the Spotify app before printing more copies.
+repository: https://github.com/barismert98/orcaslicer-song-keychain
+categories:
+  - modeling-and-textures
+status: experimental
+status_note: The author reports successful code retrieval and slicing, but no confirmed phone scan of a printed code.
+installation:
+  method: wheel
+  url: https://github.com/barismert98/orcaslicer-song-keychain/releases/latest
+  notes: Install the song_keychain wheel through Plugins. The plugin needs network access to Spotify endpoints and background thread permission.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later with Python plugins.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The author tested on Windows with OrcaSlicer 2.5.3. Direct plate loading is Windows-only; the plugin can save a file for manual import on other systems.
+evidence:
+  - label: Keychain workflow and service requirements
+    url: https://github.com/barismert98/orcaslicer-song-keychain/blob/6e274f3e28e5f4b2308034a3f6f6c23a84fc4c03/README.md
+  - label: Compatibility, permission prompts, and tests
+    url: https://github.com/barismert98/orcaslicer-song-keychain/blob/6e274f3e28e5f4b2308034a3f6f6c23a84fc4c03/docs/PLUGIN.md
+  - label: OrcaSlicer wheel configuration
+    url: https://github.com/barismert98/orcaslicer-song-keychain/blob/6e274f3e28e5f4b2308034a3f6f6c23a84fc4c03/pyproject.toml
+  - label: Release wheel
+    url: https://github.com/barismert98/orcaslicer-song-keychain/releases/tag/v1.0.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

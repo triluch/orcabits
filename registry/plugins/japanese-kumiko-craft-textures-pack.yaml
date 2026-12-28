@@ -1,0 +1,29 @@
+name: Japanese & Kumiko Craft Textures Pack
+summary: Adds 36 seamless heightmaps based on Japanese woodwork, textiles, ceramics, and gardens.
+description: >-
+  The pack supplies grayscale textures at 2048 by 2048 pixels.
+  Woodwork patterns include Kumiko lattices, shoji screens, and parquet mosaics.
+  Other patterns include Sashiko stitches, Seigaiha waves, Kintsugi veins, and raked sand.
+  Choose a pattern in OrcaSlicer's Texture Displacement library and adjust its scale and depth for the model.
+repository: https://github.com/hdonin/japanese-kumiko-craft-textures-pack
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes a wheel with the heightmaps and native resource texture registration.
+installation:
+  method: wheel
+  url: https://github.com/hdonin/japanese-kumiko-craft-textures-pack/blob/HEAD/sevenlabs_japanese_kumiko_textures-1.0.0-py3-none-any.whl
+  notes: Download the wheel and install it through Plugins. Select the pack in Texture Displacement.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with the Resource Texture plugin API.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Texture inventory and resolution
+    url: https://github.com/hdonin/japanese-kumiko-craft-textures-pack/blob/53339682cc6d856553d10a9557f9c8688b91e28c/README.md
+  - label: Native texture library registration
+    url: https://github.com/hdonin/japanese-kumiko-craft-textures-pack/blob/53339682cc6d856553d10a9557f9c8688b91e28c/sevenlabs_japanese_kumiko_textures/__init__.py
+  - label: Installable wheel
+    url: https://github.com/hdonin/japanese-kumiko-craft-textures-pack/blob/53339682cc6d856553d10a9557f9c8688b91e28c/sevenlabs_japanese_kumiko_textures-1.0.0-py3-none-any.whl
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

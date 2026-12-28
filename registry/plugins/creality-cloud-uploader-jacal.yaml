@@ -6,6 +6,7 @@ description: >-
   pipeline step uploads the final G-code after other post-processing plugins
   and can start the print on a selected printer. If the printer is offline or
   busy, the uploaded file remains in the Creality Cloud library.
+  The plugin can also add a plate to the Creality Cloud Workbench queue for a later start.
 repository: https://github.com/itsJaCaL/orca-plugins
 categories:
   - printer-connectivity
@@ -14,18 +15,21 @@ status: available
 status_note: Upstream documents Orca Cloud subscription, local installation, and pipeline setup.
 installation:
   method: python
-  url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Creality%20Cloud%20Uploader/README.md#install
+  url: https://github.com/itsJaCaL/orca-plugins/blob/bd11f8c377ab9ee5adb77acceb88e6f195821049/Creality%20Cloud%20Uploader/README.md#install
   notes: Subscribe through the Orca Cloud listing or install creality_cloud_direct_uploader_any_any.py locally; add its step to the slicing pipeline.
 compatibility:
   orca_slicer: OrcaSlicer with native Python plugin and slicing-pipeline support; upstream does not state a minimum version.
   platforms: []
   requires_custom_build: false
+  notes: Adding a plate to the Workbench queue requires Creality Cloud Workbench 1.8.0 or later.
 evidence:
   - label: Plugin README
-    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Creality%20Cloud%20Uploader/README.md
+    url: https://github.com/itsJaCaL/orca-plugins/blob/bd11f8c377ab9ee5adb77acceb88e6f195821049/Creality%20Cloud%20Uploader/README.md
   - label: Plugin source
-    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/Creality%20Cloud%20Uploader/creality_cloud_direct_uploader_any_any.py
+    url: https://github.com/itsJaCaL/orca-plugins/blob/bd11f8c377ab9ee5adb77acceb88e6f195821049/Creality%20Cloud%20Uploader/creality_cloud_direct_uploader_any_any.py
   - label: Orca Cloud listing
     url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/56485060-8704-482c-bc19-b7a6ab3368df
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+  - label: Workbench queue integration
+    url: https://github.com/itsJaCaL/orca-plugins/releases/tag/creality-cloud-uploader-v1.10.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

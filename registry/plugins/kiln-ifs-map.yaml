@@ -1,29 +1,29 @@
 name: Kiln IFS Tool Map
-summary: Maps sliced tools to matching Flashforge AD5X IFS slots using Kiln OS printer data.
+summary: Maps sliced tools to matching IFS slots or AFC lanes on a FlashForge AD5X running Kiln OS.
 description: >-
-  At export or upload, the plugin reads used tools, their material and color,
-  and the loaded IFS slots through Moonraker. It matches compatible materials
-  and nearest colors, then inserts print-specific IFS_MAP_TOOL commands into
-  the G-code. Users can configure whether unmatched tools stop export or keep
-  their default slot, and whether an offline printer is skipped or causes an
-  error. It requires Kiln OS 0.0.4 or later and changes only that print's
-  G-code mapping.
-repository: https://github.com/djvalic/kiln-orca
+  At export or upload, the plugin reads loaded filament through Moonraker and compares materials and colors with the tools used in the slice.
+  It writes IFS slot assignments or AFC lane commands into the G-code.
+  An optional review window lets you change the picks or skip mapping before the file is written.
+  That window can also set bed mesh and time-lapse options for the current print.
+  Multiple IFS units through a splitter require Kiln OS v1.3.0-rc7 or later.
+repository: https://github.com/kilnos-labs/kiln-orca
 categories:
   - filament-and-spool-management
 status: available
-status_note: The README documents local-plugin installation and the export/upload workflow.
+status_note: Upstream publishes the plugin and documents the IFS and AFC mapping workflows.
 installation:
   method: python
-  url: https://github.com/djvalic/kiln-orca/blob/main/kiln_ifs_map.py
-  notes: Install the Python plugin, configure printer_url, and enable it in the slicing pipeline.
+  url: https://github.com/kilnos-labs/kiln-orca/releases/tag/v1.2.1
+  notes: Install kiln_ifs_map.py and enable it in the slicing pipeline. The plugin can use the physical printer's host or a configured Moonraker address.
 compatibility:
   orca_slicer: Nightly builds or OrcaSlicer releases after 2.4.2 with Python plugin support.
   platforms: []
   requires_custom_build: false
-  notes: Desktop platforms are not specified. Requires a Flashforge AD5X running Kiln OS 0.0.4 or later.
+  notes: Requires a FlashForge AD5X running Kiln OS 0.0.4 or later. The review dialog needs OrcaSlicer's plugin window API.
 evidence:
   - label: README and installation
-    url: https://github.com/djvalic/kiln-orca/blob/main/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-25"
+    url: https://github.com/kilnos-labs/kiln-orca/blob/56c86e7a51f876f25adb12126076d2d559659edf/README.md
+  - label: Plugin file and printer profiles
+    url: https://github.com/kilnos-labs/kiln-orca/releases/tag/v1.2.1
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

@@ -1,0 +1,27 @@
+name: EduLab & Montessori Studio
+summary: Designs customizable teaching aids for math, geometry, reading, and tactile learning.
+description: >-
+  Choose a template such as a fraction tray, teaching clock, tracing board, or Braille tile.
+  Adjust the model and add your own lettering, icons, or uploaded artwork in the 2D editor.
+  Add an engraved name underneath a part and inspect it in the 3D preview.
+  Export STL or a multicolor 3MF that uses the active project's filament colors.
+repository: https://github.com/hdonin/edulab-montessori-studio
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream documents local Python installation and the packaged script is in the repository.
+installation:
+  method: python
+  url: https://github.com/hdonin/edulab-montessori-studio/blob/HEAD/edulab_montessori_studio_any.py
+  notes: Download edulab_montessori_studio_any.py and install it through Plugins, or install from Orca Cloud.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Teaching aid templates, exports, and installation
+    url: https://github.com/hdonin/edulab-montessori-studio/blob/694a98a3ec1d14f4cc766cef6f413d6f712c7632/README.md
+  - label: Installable Python file and capability registration
+    url: https://github.com/hdonin/edulab-montessori-studio/blob/694a98a3ec1d14f4cc766cef6f413d6f712c7632/edulab_montessori_studio_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

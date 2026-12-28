@@ -1,0 +1,32 @@
+name: Elegoo CC2 Device
+summary: Adds cloud uploads and a printer dashboard in OrcaSlicer's Device tab for a Centauri Carbon 2.
+description: >-
+  The Device tab shows the camera, job progress, temperatures, filament slots, and printer files.
+  The plugin accepts jobs through a local OctoPrint connection and sends them to a printer linked to an Elegoo account.
+  Upload and Print can start a job automatically when the printer is idle and the plugin finds an unambiguous Canvas slot for every filament.
+  If a match is unclear, it asks you to choose the slot before starting.
+  The workflow requires Elegoo sign-in and is intended for cloud-connected printers.
+repository: https://github.com/Alexays/orca-cc2-device
+categories:
+  - printer-connectivity
+status: experimental
+status_note: Upstream labels it experimental and reports a first real print only on Apple Silicon macOS.
+installation:
+  method: python
+  url: https://github.com/Alexays/orca-cc2-device/releases/latest
+  notes: Import cc2_device.py, follow the README to set the local OctoPrint host in the printer preset, and sign in from Device.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 with Python plugins.
+  platforms:
+    - macos
+  requires_custom_build: false
+  notes: Upstream has not run the plugin inside OrcaSlicer on Windows, Linux, or Intel Macs.
+evidence:
+  - label: Installation, cloud workflow, and test scope
+    url: https://github.com/Alexays/orca-cc2-device/blob/82c4c849f0591cd05e0f58de7a872e36f3cf1014/README.md
+  - label: Native Device server registration
+    url: https://github.com/Alexays/orca-cc2-device/blob/82c4c849f0591cd05e0f58de7a872e36f3cf1014/plugin.py
+  - label: First public release and test scope
+    url: https://github.com/Alexays/orca-cc2-device/releases/tag/v0.1.1
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

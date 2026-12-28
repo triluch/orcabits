@@ -14,8 +14,8 @@ status: available
 status_note: README documents versioned installation and repetition workflows for Windows and OrcaSlicer 2.5.0-rc or newer.
 installation:
   method: python
-  url: https://github.com/adilo-maker/task-multiplier#installation
-  notes: Install the released Python plugin through OrcaSlicer's plugin manager.
+  url: https://github.com/adilo-maker/task-multiplier/releases/latest
+  notes: Extract the release ZIP and install task_multiplier.py locally through Plugins.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.0 release candidate or newer with native Python plugins.
   platforms:
@@ -24,6 +24,8 @@ compatibility:
   notes: Windows is the platform stated by the project; looping modes depend on printer firmware and setup.
 evidence:
   - label: README
-    url: https://github.com/adilo-maker/task-multiplier/blob/HEAD/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+    url: https://github.com/adilo-maker/task-multiplier/blob/b69ed0ddf32148ce1af3d5d0c5dbb670fcaaf54a/README.md
+  - label: Release with the plugin ZIP
+    url: https://github.com/adilo-maker/task-multiplier/releases/tag/v1.0.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

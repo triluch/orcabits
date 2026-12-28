@@ -4,7 +4,8 @@ description: >-
   The cleaner keeps geometry, part names, and 3MF color groups while removing foreign printer and plate settings.
   Export parts for one color or bundle separate color exports in a ZIP.
   The plugin can also extract disconnected shells from STL or 3MF and arrange them flat on a plate.
-  A mesh report shows dimensions, volume, and open edges.
+  The plugin converts OBJ, PLY, GLB, and STL files to clean 3MF projects and reports mesh problems.
+  The mesh repair tool can close holes and correct face directions, and you can set the seam position for each object.
 repository: https://github.com/hdonin/orca-3mf-cleaner-splitter
 categories:
   - modeling-and-textures
@@ -14,15 +15,17 @@ status_note: Upstream provides a native Python entry file without a published pl
 installation:
   method: python
   url: https://github.com/hdonin/orca-3mf-cleaner-splitter/blob/HEAD/orca_3mf_cleaner_splitter_any.py
-  notes: Install orca_3mf_cleaner_splitter_any.py through Plugins. The script declares NumPy, lxml, and rectpack.
+  notes: Install orca_3mf_cleaner_splitter_any.py through Plugins. The script declares NumPy and lxml.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
   platforms: []
   requires_custom_build: false
 evidence:
   - label: README and conversion features
-    url: https://github.com/hdonin/orca-3mf-cleaner-splitter/blob/44652e75bd01987942fb170afe23da38cc128c25/README.md
+    url: https://github.com/hdonin/orca-3mf-cleaner-splitter/blob/ce9f3bdbc787290515a658c30ff716863d98e3ba/README.md
   - label: Installable Python file
-    url: https://github.com/hdonin/orca-3mf-cleaner-splitter/blob/44652e75bd01987942fb170afe23da38cc128c25/orca_3mf_cleaner_splitter_any.py
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+    url: https://github.com/hdonin/orca-3mf-cleaner-splitter/blob/ce9f3bdbc787290515a658c30ff716863d98e3ba/orca_3mf_cleaner_splitter_any.py
+  - label: Mesh tools and seam controls
+    url: https://github.com/hdonin/orca-3mf-cleaner-splitter/releases/tag/2.1.1
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

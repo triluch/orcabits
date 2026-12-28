@@ -12,23 +12,21 @@ categories:
   - modeling-and-textures
   - toolpaths-and-gcode
 status: available
-status_note: Upstream documents a build command and local installation of the generated plugin file.
+status_note: Upstream publishes the plugin through Orca Cloud and documents local installation.
 installation:
-  method: source
-  url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/MagForge/README.md#install-local-testing
-  notes: Run python tools/build.py in the MagForge folder, then install MagForge_any_any.py locally; first load installs numpy through OrcaSlicer's bundled uv.
+  method: python
+  url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/55759785-848b-4abe-8942-3d4d456f3f01
+  notes: Subscribe through Orca Cloud or build and install MagForge_any_any.py using the upstream instructions.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 or later with native Python plugin support.
   platforms: []
   requires_custom_build: false
 evidence:
   - label: Plugin README
-    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/MagForge/README.md
-  - label: Plugin source
-    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/MagForge/MagForge_any_any.py
-  - label: Repository plugin index
-    url: https://github.com/itsJaCaL/orca-plugins/blob/dc93132b385aa0457093bd86f26b6d81e21fc6b8/README.md#plugins
+    url: https://github.com/itsJaCaL/orca-plugins/blob/bd11f8c377ab9ee5adb77acceb88e6f195821049/MagForge/README.md
+  - label: Orca Cloud publication and permission changes
+    url: https://github.com/itsJaCaL/orca-plugins/blob/bd11f8c377ab9ee5adb77acceb88e6f195821049/MagForge/CHANGELOG.md
   - label: Orca Cloud listing
     url: https://cloud.orcaslicer.com/app/plugins/shared-plugins/55759785-848b-4abe-8942-3d4d456f3f01
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

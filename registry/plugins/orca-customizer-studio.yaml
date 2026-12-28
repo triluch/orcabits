@@ -1,7 +1,8 @@
 name: Orca Customizer Studio
 summary: Creates personalized signs, keychains, toppers, and other models inside OrcaSlicer.
 description: >-
-  The plugin provides parametric templates with a live preview and libraries for fonts and icons.
+  The plugin provides parametric templates in an interactive 3D editor where you can move, resize, and rotate design elements.
+  It can search installed system fonts and make keychains that follow a name's outline.
   It can convert an uploaded image into separate color layers for a design.
   Other templates create cookie cutters, embossing dies, lightboxes, and raised QR plaques.
   Designs export as STL or as multicolor 3MF for use on the build plate.
@@ -20,8 +21,10 @@ compatibility:
   requires_custom_build: false
 evidence:
   - label: README and design templates
-    url: https://github.com/hdonin/orca-customizer-studio/blob/f7949182aa86234014430a3cb874415666a46a6c/README.md
+    url: https://github.com/hdonin/orca-customizer-studio/blob/b55ef842ee6d722e25d18a8bff636847012fa1b2/README.md
   - label: Installable plugin
-    url: https://github.com/hdonin/orca-customizer-studio/blob/f7949182aa86234014430a3cb874415666a46a6c/orca_customizer_studio_any.py
-updated_at: "2026-12-06"
-reviewed_at: "2026-12-13"
+    url: https://github.com/hdonin/orca-customizer-studio/blob/b55ef842ee6d722e25d18a8bff636847012fa1b2/orca_customizer_studio_any.py
+  - label: Font search and contour keychains
+    url: https://github.com/hdonin/orca-customizer-studio/releases/tag/4.3.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

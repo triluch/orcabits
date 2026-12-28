@@ -3,7 +3,8 @@ summary: Manages Spoolman or Bambu Cloud spools, printer links, print progress, 
 description: >-
   Spoolio displays spool inventory and lets users manage Spoolman records from its OrcaSlicer tab.
   Its printer view tracks loaded spools and job progress, checks selected spools before slicing, and can book filament use after printing, including for spools assigned without RFID tags.
-  It supports live links to Bambu Cloud and Creality K1/K2 printers on stock firmware, while Happy Hare can map sliced tools to gates on Klipper printers.
+  Live links include Bambu, Creality K1/K2, and Flashforge printers such as the Creator 5 Pro on stock firmware.
+  Spoolman records can store the last drying date and when the spool is due for drying again.
   Optional two-way preset sync can save edited filament settings back to Spoolman after slicing.
   Klipper, PrusaLink, and OctoPrint live links remain untested on hardware.
 repository: https://github.com/danm1989/spoolio-orcaslicer
@@ -12,9 +13,9 @@ categories:
 status: experimental
 status_note: Installable releases are documented, but Klipper, PrusaLink, and OctoPrint live links lack hardware testing.
 installation:
-  method: python
+  method: wheel
   url: https://github.com/danm1989/spoolio-orcaslicer/releases/latest
-  notes: Download the platform-specific Python plugin from the latest release and install it in OrcaSlicer's plugin directory.
+  notes: Install the release wheel through Plugins. Remove the old Python file if you installed it manually.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.0 or later.
   platforms:
@@ -22,13 +23,15 @@ compatibility:
     - macos
     - linux
   requires_custom_build: false
-  notes: Release files are listed for Windows, macOS, and Linux on x86-64 and ARM64; Bambu Cloud requires LAN mode for printer links.
+  notes: Upstream lists Windows, macOS, and Linux on x86-64 and ARM64. The release supplies one wheel for all platforms. Bambu Cloud requires LAN mode for printer links.
 evidence:
   - label: README and installation
-    url: https://github.com/danm1989/spoolio-orcaslicer/blob/2b7d436d7bebe5455ecb75707944abd7e808093d/README.md
+    url: https://github.com/danm1989/spoolio-orcaslicer/blob/57fe000f5730d5326f813ce183bfe2a7fca06a1f/README.md
   - label: Stats-only tracking release
     url: https://github.com/danm1989/spoolio-orcaslicer/releases/tag/v0.12.0
   - label: Release with two-way preset settings sync
     url: https://github.com/danm1989/spoolio-orcaslicer/releases/tag/v0.15.0
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+  - label: Universal wheel, Flashforge Live Link, and drying records
+    url: https://github.com/danm1989/spoolio-orcaslicer/releases/tag/v0.19.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

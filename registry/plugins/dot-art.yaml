@@ -4,14 +4,13 @@ description: >-
   Turns an uploaded image into a grid of variable-size dots whose dimensions
   represent image tone. Each dot is extruded with the nozzle stationary as a
   dome in a contrasting filament on a base. The documented first test print
-  used a Bambu Lab X1 Carbon and showed visible strings between dots. The plugin
-  replaces the base's upper layer, and the README notes that the ordinary
-  OrcaSlicer time and material estimates are inaccurate for the result.
+  used a Bambu Lab X1 Carbon and showed visible strings between dots.
+  The plugin replaces the upper layer of its generated base with the dot pattern.
 repository: https://github.com/barismert98/orcaslicer-dot-art
 categories:
   - toolpaths-and-gcode
 status: experimental
-status_note: The README shows an initial test print and identifies later listed features as not yet printed.
+status_note: Upstream publishes a wheel and documents an initial test print and slicer previews.
 installation:
   method: wheel
   url: https://github.com/barismert98/orcaslicer-dot-art/releases/latest
@@ -23,8 +22,10 @@ compatibility:
   notes: The example print used a Bambu Lab X1 Carbon; host operating-system support is not specified.
 evidence:
   - label: README
-    url: https://github.com/barismert98/orcaslicer-dot-art/blob/HEAD/README.md
+    url: https://github.com/barismert98/orcaslicer-dot-art/blob/de28990f63fbd616022419ae5ceef1ad4b2c234f/README.md
+  - label: Initial print and workflow
+    url: https://github.com/barismert98/orcaslicer-dot-art/blob/v1.0.0/README.md
   - label: Release with plugin wheel
     url: https://github.com/barismert98/orcaslicer-dot-art/releases/tag/v1.0.0
-updated_at: "2026-11-25"
-reviewed_at: "2026-11-25"
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

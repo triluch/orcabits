@@ -1,0 +1,29 @@
+name: Vase Mode & Modern Decor Textures Pack
+summary: Adds 36 seamless heightmaps for vases, planters, lampshades, and other decor.
+description: >-
+  The pack supplies grayscale textures at 2048 by 2048 pixels.
+  Patterns include flutes, geometric reliefs, ceramic surfaces, and woven designs.
+  Select a texture in OrcaSlicer's Texture Displacement library to apply it to a model.
+  The author provides depth and layer-height guidance for spiral vase and standard wall printing.
+repository: https://github.com/hdonin/vase-mode-modern-decor-textures-pack
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes a wheel with the heightmaps and native resource texture registration.
+installation:
+  method: wheel
+  url: https://github.com/hdonin/vase-mode-modern-decor-textures-pack/blob/HEAD/sevenlabs_vase_decor_textures-1.0.0-py3-none-any.whl
+  notes: Download the wheel and install it through Plugins. Select the pack in Texture Displacement.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with the Resource Texture plugin API.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Texture inventory and print settings
+    url: https://github.com/hdonin/vase-mode-modern-decor-textures-pack/blob/ded9381ae733569e07634e0a629e6cd443f6e9b2/README.md
+  - label: Native texture library registration
+    url: https://github.com/hdonin/vase-mode-modern-decor-textures-pack/blob/ded9381ae733569e07634e0a629e6cd443f6e9b2/sevenlabs_vase_decor_textures/__init__.py
+  - label: Installable wheel
+    url: https://github.com/hdonin/vase-mode-modern-decor-textures-pack/blob/ded9381ae733569e07634e0a629e6cd443f6e9b2/sevenlabs_vase_decor_textures-1.0.0-py3-none-any.whl
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

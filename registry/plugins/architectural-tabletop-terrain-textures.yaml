@@ -1,0 +1,29 @@
+name: Architectural & Tabletop Terrain Textures Pack
+summary: Adds 36 seamless heightmaps for architectural models, dioramas, and tabletop terrain.
+description: >-
+  The pack supplies grayscale textures at 2048 by 2048 pixels.
+  Masonry patterns include brick bonds, castle walls, and cobblestones.
+  Other patterns cover building materials such as roof tiles and planks and terrain features such as cracked mud and rock layers.
+  Choose a texture from the OrcaSlicer Texture Displacement library and adjust its scale and depth for the model.
+repository: https://github.com/hdonin/architectural-tabletop-terrain-textures
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes a wheel with the heightmaps and native resource texture registration.
+installation:
+  method: wheel
+  url: https://github.com/hdonin/architectural-tabletop-terrain-textures/blob/HEAD/sevenlabs_arch_terrain_textures-1.0.0-py3-none-any.whl
+  notes: Download the wheel and install it through Plugins. Select the pack in Texture Displacement.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with the Resource Texture plugin API.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Texture inventory and resolution
+    url: https://github.com/hdonin/architectural-tabletop-terrain-textures/blob/6094c38e11c40461163f1f61a7813f956527c3a2/README.md
+  - label: Native texture library registration
+    url: https://github.com/hdonin/architectural-tabletop-terrain-textures/blob/6094c38e11c40461163f1f61a7813f956527c3a2/sevenlabs_arch_terrain_textures/__init__.py
+  - label: Installable wheel
+    url: https://github.com/hdonin/architectural-tabletop-terrain-textures/blob/6094c38e11c40461163f1f61a7813f956527c3a2/sevenlabs_arch_terrain_textures-1.0.0-py3-none-any.whl
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

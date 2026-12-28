@@ -1,0 +1,32 @@
+name: Drawer Organizer
+summary: Designs custom drawer inserts and splits them into pieces that fit your printer bed.
+description: >-
+  Enter the drawer and build-plate dimensions or start with an example design.
+  Divide the insert into compartments and set the wall heights and finger notches.
+  Preview the assembled insert or separate the tiles in the 3D view.
+  Choose which tiles to export and download one ZIP with an STL for each tile.
+  The OrcaSlicer tab loads the design app from the author's website.
+repository: https://github.com/filaraujo/orca-plugin-drawer-organizer
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream documents Orca Cloud installation and publishes a native Python plugin in GitHub releases.
+installation:
+  method: python
+  url: https://github.com/filaraujo/orca-plugin-drawer-organizer#install
+  notes: Subscribe in Orca Cloud and activate in OrcaSlicer while signed in to the same account. The plugin needs internet access to load its editor.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later with Orca Cloud plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Drawer design and export workflow
+    url: https://github.com/filaraujo/orca-plugin-drawer-organizer/blob/1311d14079ffe07e73ba5801f92614b0f218019c/README.md
+  - label: Installation and connection requirements
+    url: https://github.com/filaraujo/orca-plugin-drawer-organizer/blob/1311d14079ffe07e73ba5801f92614b0f218019c/docs/guide/install.md
+  - label: Native page capability
+    url: https://github.com/filaraujo/orca-plugin-drawer-organizer/blob/1311d14079ffe07e73ba5801f92614b0f218019c/host/drawer_insert.py
+  - label: Release with Python plugin
+    url: https://github.com/filaraujo/orca-plugin-drawer-organizer/releases/tag/v0.47.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

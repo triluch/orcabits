@@ -1,0 +1,29 @@
+name: Paint Depth (Multi-Color)
+summary: Limits how deep painted filaments extend into the sides of multicolor prints.
+description: >-
+  Paint Depth confines side-surface colors to an outer shell to reduce show-through and painted filament use.
+  Set the depth and minimum wall count globally or separately for each filament slot.
+  Per-object settings can override those values, and a base filament can fill the interior.
+  The plugin can smooth depth transitions across layers but cannot create a new region for a filament slot absent from the object.
+repository: https://github.com/GitRuozhi/slicer-paint-depth-plugins
+categories:
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream publishes a standalone OrcaSlicer plugin and documents how to use it with the stock slicer.
+installation:
+  method: python
+  url: https://github.com/GitRuozhi/slicer-paint-depth-plugins/releases/latest
+  notes: Install paint_depth.py as a local plugin, then select Paint Depth under Slicing Pipeline Plugin in advanced process settings.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.4 or later with Python slicing pipeline plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: OrcaSlicer adapter, setup, and limits
+    url: https://github.com/GitRuozhi/slicer-paint-depth-plugins/blob/ab6da5e92f1591815f6b7894bca988487581db65/adapters/orcaslicer/README.md
+  - label: Plugin manifest
+    url: https://github.com/GitRuozhi/slicer-paint-depth-plugins/blob/ab6da5e92f1591815f6b7894bca988487581db65/adapters/orcaslicer/plugin_meta.toml
+  - label: Release with Python plugin
+    url: https://github.com/GitRuozhi/slicer-paint-depth-plugins/releases/tag/v1.3.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

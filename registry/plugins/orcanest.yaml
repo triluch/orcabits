@@ -1,0 +1,31 @@
+name: OrcaNest
+summary: Arranges parts by their actual outlines so concave shapes can fit together on the build plate.
+description: >-
+  OrcaNest uses gaps and holes in projected part outlines to find space that convex-hull packing can miss.
+  It can fill a plate with complete kits, add parts to gaps in an existing layout, or group a small batch near the center.
+  The plugin runs OrcaSlicer in the background to include actual support footprints in the search.
+  Apply or undo the layout in the open project, and use print by layer for densely nested parts.
+repository: https://github.com/hyyz17200/OrcaNest
+categories:
+  - workflow-and-integrations
+status: experimental
+status_note: Upstream ships a wheel for the official OrcaSlicer nightly and reports Windows testing only.
+installation:
+  method: wheel
+  url: https://github.com/hyyz17200/OrcaNest/releases/latest
+  notes: Install the release wheel or use Orca Cloud. Allow the plugin to run OrcaSlicer in the background so it can calculate support outlines.
+compatibility:
+  orca_slicer: OrcaSlicer 2.6 nightly or later; stable 2.5 lacks the required plugin API.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: Upstream tested Windows only. Parts with supports can rotate in quarter turns during nesting.
+evidence:
+  - label: Installation, nesting workflow, and limits
+    url: https://github.com/hyyz17200/OrcaNest/blob/1bc1bfddec524dffba5c7d9b44c9a506f1eaef04/README.md
+  - label: OrcaSlicer script registration
+    url: https://github.com/hyyz17200/OrcaNest/blob/1bc1bfddec524dffba5c7d9b44c9a506f1eaef04/orcanest/plugin.py
+  - label: Wheel release and nightly requirement
+    url: https://github.com/hyyz17200/OrcaNest/releases/tag/v0.11.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

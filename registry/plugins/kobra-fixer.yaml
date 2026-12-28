@@ -1,0 +1,32 @@
+name: Kobra Fixer
+summary: Inspects, repairs, and uploads G-code for the Anycubic Kobra 3 Max.
+description: >-
+  The Kobra Fixer tab shows a plate preview and a report for a sliced print.
+  It can save a corrected copy of the G-code and send that copy to the printer over Anycubic LAN or Moonraker.
+  On Rinkhals with Moonraker, you can separately confirm the start of the print from the tab.
+  Standard OrcaSlicer can open an exported G-code package, while direct import of a sliced plate uses OrcaMCP.
+repository: https://github.com/noweheere/kobra-fixer-orca-plugin
+categories:
+  - printer-connectivity
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream publishes standalone Python files and documents use with stock firmware and Rinkhals.
+installation:
+  method: python
+  url: https://github.com/noweheere/kobra-fixer-orca-plugin/releases/tag/v1.3.1
+  notes: Install kobra-fixer-orca.py using Install local plugin, then activate the Kobra 3 Max Fixer tab.
+compatibility:
+  orca_slicer: OrcaSlicer or OrcaMCP 2.5.0 or later with Python plugins and the Pages API.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: Upstream lists x86-64 and ARM64 and reports testing direct plate import on Windows with OrcaMCP.
+evidence:
+  - label: Installation, supported firmware, and compatibility
+    url: https://github.com/noweheere/kobra-fixer-orca-plugin/blob/6b24fe29c79b3230b26a7229f0fc5b90737d25cb/README.md
+  - label: Release and plugin file
+    url: https://github.com/noweheere/kobra-fixer-orca-plugin/releases/tag/v1.3.1
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

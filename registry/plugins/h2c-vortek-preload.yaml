@@ -1,0 +1,30 @@
+name: H2C Vortek Preload
+summary: Moves the first purge of each used right-side Bambu Lab H2C Vortek hotend into printer startup.
+description: >-
+  H2C Vortek Preload inserts the purge steps after bed leveling and before the first layer.
+  That lets the first mid-print use of each right-side hotend run without its initial purge over the print.
+  The plugin uses each filament's purge settings and skips flexible filaments by default.
+  Enable it on the H2C process preset with the included setup action or through the slicing pipeline selector.
+repository: https://github.com/mgalpert/orca-h2c-preload
+categories:
+  - toolpaths-and-gcode
+status: available
+status_note: The first public release includes the plugin and reports single-color and four-color H2C print tests.
+installation:
+  method: python
+  url: https://github.com/mgalpert/orca-h2c-preload/releases/latest
+  notes: Install h2c_vortek_preload.py and enable H2C Vortek Preload on the H2C process preset.
+compatibility:
+  orca_slicer: OrcaSlicer 2.6.0-dev nightly or later.
+  platforms: []
+  requires_custom_build: false
+  notes: For the Bambu Lab H2C and its right-side Vortek hotends.
+evidence:
+  - label: Installation, printer settings, and startup behavior
+    url: https://github.com/mgalpert/orca-h2c-preload/blob/bf5d7facab8454a263c910ad7cc75fcda1a61b91/README.md
+  - label: Installable Python plugin
+    url: https://github.com/mgalpert/orca-h2c-preload/blob/bf5d7facab8454a263c910ad7cc75fcda1a61b91/h2c_vortek_preload.py
+  - label: Public release and H2C test results
+    url: https://github.com/mgalpert/orca-h2c-preload/releases/tag/v0.1.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

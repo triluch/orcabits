@@ -1,0 +1,32 @@
+name: RollerPrimer
+summary: Primes the new nozzle of a Snapmaker U1 on the printer's roller after each tool change.
+description: >-
+  RollerPrimer adds priming moves to sliced G-code so the U1 can use its existing roller in place of a prime tower.
+  Its calibration window finds the roller position for each tool and measures the priming length for each tool and filament.
+  The calibration window connects to the printer over the local network.
+  Enable the plugin in the process preset and turn off the prime tower before slicing.
+repository: https://github.com/N0b11d1/rollerprimer
+categories:
+  - toolpaths-and-gcode
+  - profiles-and-calibration
+status: experimental
+status_note: Upstream marks it in development and reports remaining artifacts in physical trials on one U1.
+installation:
+  method: wheel
+  url: https://github.com/N0b11d1/rollerprimer/blob/2a7850cd5caa2732efd2f5d6c3436487068fb014/README.md#install
+  notes: Keep the filename rollerprimer.whl when installing the wheel. Activate it, grant the documented permissions, and add RollerPrimer to the slicing pipeline.
+compatibility:
+  orca_slicer: Python slicing pipeline support; upstream documents setup on OrcaSlicer 2.5.4.
+  platforms:
+    - linux
+  requires_custom_build: false
+  notes: Requires a Snapmaker U1. Upstream shows the calibration UI on Linux and has not tested Windows or Snapmaker Orca.
+evidence:
+  - label: Installation, calibration, and test results
+    url: https://github.com/N0b11d1/rollerprimer/blob/2a7850cd5caa2732efd2f5d6c3436487068fb014/README.md
+  - label: Installable wheel
+    url: https://github.com/N0b11d1/rollerprimer/blob/2a7850cd5caa2732efd2f5d6c3436487068fb014/rollerprimer.whl
+  - label: Slicing and calibration registrations
+    url: https://github.com/N0b11d1/rollerprimer/blob/2a7850cd5caa2732efd2f5d6c3436487068fb014/src/rollerprimer/plugin.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

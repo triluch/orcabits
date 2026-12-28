@@ -7,6 +7,7 @@ description: >-
   preset have changed, it preserves a separately named conflict copy rather
   than silently replacing either version. The plugin stores its Git settings
   in the local clone rather than writing your global Git configuration.
+  An optional setting also synchronizes presets in subfolders such as filament/base/.
 repository: https://github.com/dhumpf/orca-git-sync
 categories:
   - profiles-and-calibration
@@ -26,8 +27,10 @@ compatibility:
   notes: These operating systems are explicitly listed as supported by the README.
 evidence:
   - label: README
-    url: https://github.com/dhumpf/orca-git-sync/blob/7859793e7dde3b9b630a10e5dbc2d1cc52c4b82e/README.md
-  - label: Release with clone-local settings
-    url: https://github.com/dhumpf/orca-git-sync/releases/tag/v0.4.0
-updated_at: "2026-11-27"
-reviewed_at: "2026-11-27"
+    url: https://github.com/dhumpf/orca-git-sync/blob/d0764ffb8645f5de0b23a9bec5b77b46be92a969/README.md
+  - label: Preset subfolder sync
+    url: https://github.com/dhumpf/orca-git-sync/releases/tag/v0.4.4
+  - label: Current plugin release
+    url: https://github.com/dhumpf/orca-git-sync/releases/tag/v0.4.5
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

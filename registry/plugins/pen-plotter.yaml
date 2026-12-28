@@ -1,0 +1,34 @@
+name: Pen Plotter
+summary: Turns text placed on a preview sheet into a pen-plotting job for a 3D printer.
+description: >-
+  Type a note or label in a single-line font and position it on a preview of the paper.
+  The generated job moves a pen instead of extruding filament and leaves the heaters off.
+  The plugin includes a printable holder and asks for measurements of the mounted pen.
+  It requires a rehearsal with no pen fitted before it lets you produce a drawing job.
+  The printer must pause after homing so you can fit the pen before the drawing moves.
+repository: https://github.com/barismert98/orcaslicer-pen-plotter
+categories:
+  - toolpaths-and-gcode
+status: experimental
+status_note: The author tested only the initial motion on a physical X1 Carbon. The pause, holder fit, and drawing moves remain untested on a printer.
+installation:
+  method: wheel
+  url: https://github.com/barismert98/orcaslicer-pen-plotter/releases/latest
+  notes: Install the pen_plotter wheel through Plugins.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later with Python plugins.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: Jobs open automatically on Windows. The author documents manual project opening on other systems but has not tested it.
+evidence:
+  - label: Plotting workflow and limits of printer tests
+    url: https://github.com/barismert98/orcaslicer-pen-plotter/blob/6f002ac420cf6c953df571513d67e82ada7bbd60/README.md
+  - label: Pen setup and project loading
+    url: https://github.com/barismert98/orcaslicer-pen-plotter/blob/6f002ac420cf6c953df571513d67e82ada7bbd60/docs/PLUGIN.md
+  - label: OrcaSlicer wheel configuration
+    url: https://github.com/barismert98/orcaslicer-pen-plotter/blob/6f002ac420cf6c953df571513d67e82ada7bbd60/pyproject.toml
+  - label: Release wheel
+    url: https://github.com/barismert98/orcaslicer-pen-plotter/releases/tag/v0.3.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

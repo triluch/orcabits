@@ -1,0 +1,34 @@
+name: Creality Enhanced
+summary: Connects OrcaSlicer to Creality printers over the local network or Creality Cloud.
+description: >-
+  The plugin adds a printer agent, a Creality Device page, and filament assignment for compatible printers.
+  The Device page shows the printer's status and gives access to stored jobs and media.
+  A separate Python companion manages printer and cloud connections.
+  Available controls, camera features, and filament mapping depend on the printer, firmware, and accessories.
+repository: https://github.com/marcotuliomatos/creality-enhanded
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+status: experimental
+status_note: Upstream provides development builds. It reports real hardware and cloud testing with a Creality Hi and standard CFS, and simulation or source checks for other workflows.
+installation:
+  method: source
+  url: https://github.com/marcotuliomatos/creality-enhanded/blob/HEAD/docs/INSTALLATION.md#build
+  notes: Run python3 -B tools/build_plugin.py to build matching wheels. Install the companion in its separate Python 3.12 environment and the plugin through OrcaSlicer's Plugins window.
+compatibility:
+  orca_slicer: Upstream targets OrcaSlicer 2.5.4 with embedded Python 3.12.
+  platforms:
+    - linux
+    - windows
+    - macos
+  requires_custom_build: false
+  notes: Upstream observed installation on Linux with 2.5.4. Earlier 2.5.2 checks covered Linux and simulated devices on Windows x64 and Intel macOS. Apple silicon was outside those checks.
+evidence:
+  - label: Build and installation for the plugin and companion
+    url: https://github.com/marcotuliomatos/creality-enhanded/blob/fc298595a3431cbf1e69f742d3e7a3543e955052/docs/INSTALLATION.md
+  - label: Printer and platform test evidence
+    url: https://github.com/marcotuliomatos/creality-enhanded/blob/fc298595a3431cbf1e69f742d3e7a3543e955052/docs/COMPATIBILITY.md
+  - label: Registered plugin capabilities
+    url: https://github.com/marcotuliomatos/creality-enhanded/blob/fc298595a3431cbf1e69f742d3e7a3543e955052/src/creality_enhanded_plugin/__init__.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

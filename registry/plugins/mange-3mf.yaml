@@ -1,10 +1,10 @@
 name: Munch-3MF
 summary: Converts multicolor 3MF projects for the selected printer while preserving the original colors.
 description: >-
-  Drop in a 3MF from MakerWorld, PrusaSlicer, or a CAD tool.
+  Open a 3MF from MakerWorld, PrusaSlicer, or a CAD tool, or let the plugin pick it up from its watch folder.
   It preserves painted colors, modifiers, layer ranges, and plate names while replacing the source printer and process settings.
   Review each color's mapping and choose from your own filament presets or the system presets enabled for your printer.
-  The OrcaSlicer color picker supports solids and gradients and suggests nearby shades for the selected color.
+  An optional browser extension can send MakerWorld models to the plugin on Windows.
   You can add or merge colors or export a separate project for each plate.
   You can edit the remembered filament, nozzle, process, and plate settings without changing OrcaSlicer's active selections.
 repository: https://github.com/Dragg30000/munch-3mf
@@ -24,8 +24,8 @@ compatibility:
   notes: Supports multiple printer families. A Snapmaker U1 needs multiACE for more than four tools in a single project; separate plate files are another option when each plate fits.
 evidence:
   - label: README and setup
-    url: https://github.com/Dragg30000/munch-3mf/blob/53211ce79a34b300d24e5f7d6daed64467a10a76/README.md
+    url: https://github.com/Dragg30000/munch-3mf/blob/04df967db72a44f76a8d830dbf5b6dd01b0f440a/README.md
   - label: Release with plugin file
-    url: https://github.com/Dragg30000/munch-3mf/releases/tag/v0.13.1
-updated_at: "2026-12-08"
-reviewed_at: "2026-12-13"
+    url: https://github.com/Dragg30000/munch-3mf/releases/tag/v0.18.3
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

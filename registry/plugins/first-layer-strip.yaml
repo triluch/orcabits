@@ -1,0 +1,29 @@
+name: First Layer Strip
+summary: Inserts a test strip before the part's first layer so you can adjust Z offset during the print.
+description: >-
+  The strip prints along an edge of a rectangular bed and uses the first layer settings of the process preset by default.
+  It can move sideways, shorten, or move to the rear edge to clear the part, skirt, brim, and supports.
+  With Klipper and Exclude objects enabled, the strip is a separate object that you can cancel.
+  The plugin adds the strip to the exported or sent G-code, so the normal preview and time estimate omit it.
+repository: https://github.com/vladimirgamalyan/orcaslicer-first-layer-strip
+categories:
+  - profiles-and-calibration
+  - toolpaths-and-gcode
+status: available
+status_note: The author provides a local Python file and reports tests with OrcaSlicer and a Klipper printer.
+installation:
+  method: python
+  url: https://github.com/vladimirgamalyan/orcaslicer-first-layer-strip/blob/84e637b5b0db96e5c8200199b7a82cd1251a465f/plugin/first_layer_strip_any.py
+  notes: Install the Python file locally or subscribe through Orca Cloud, then select First Layer Strip in the slicing pipeline.
+compatibility:
+  orca_slicer: Python slicing pipeline support; upstream tested OrcaSlicer 2.5.3 and 2.5.4.
+  platforms: []
+  requires_custom_build: false
+  notes: Requires a rectangular bed. The author tested an Elegoo Neptune 4 Pro running Klipper.
+evidence:
+  - label: Setup, test printer, and placement rules
+    url: https://github.com/vladimirgamalyan/orcaslicer-first-layer-strip/blob/84e637b5b0db96e5c8200199b7a82cd1251a465f/README.md
+  - label: Installable Python plugin
+    url: https://github.com/vladimirgamalyan/orcaslicer-first-layer-strip/blob/84e637b5b0db96e5c8200199b7a82cd1251a465f/plugin/first_layer_strip_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

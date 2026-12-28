@@ -1,4 +1,4 @@
-name: OrcaCAD
+name: Mintplate
 summary: Adds a parametric model library and an OpenSCAD editor to OrcaSlicer.
 description: >-
   Pick a model such as a Gridfinity bin, case, bracket, or nameplate from the library.
@@ -6,6 +6,7 @@ description: >-
   The Code tab can render custom OpenSCAD code with the bundled libraries.
   Send to plate exports the design as an STL and hands it back to OrcaSlicer.
   The plugin can reuse an installed OpenSCAD or download the engine separately.
+  The plugin was previously called OrcaCAD and still uses the orcad.py installation file.
 repository: https://github.com/yazdannl/orcad-plugin
 categories:
   - modeling-and-textures
@@ -25,8 +26,8 @@ compatibility:
   notes: Engine downloads are documented for Windows x86-64, Linux x86-64 and ARM64, and Intel and Apple Silicon Macs.
 evidence:
   - label: README and installation
-    url: https://github.com/yazdannl/orcad-plugin/blob/13265f9a1f270663fcf6d1252dc70a07b36d0ef8/README.md
+    url: https://github.com/yazdannl/orcad-plugin/blob/5c081401ecb46564bb241d56ccfc0e908e130015/README.md
   - label: Installable release
-    url: https://github.com/yazdannl/orcad-plugin/releases/tag/v0.9.27
-updated_at: "2026-11-20"
-reviewed_at: "2026-12-13"
+    url: https://github.com/yazdannl/orcad-plugin/releases/tag/v0.12.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

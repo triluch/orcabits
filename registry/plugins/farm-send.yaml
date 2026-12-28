@@ -22,13 +22,13 @@ compatibility:
   platforms:
     - linux
   requires_custom_build: false
-  notes: Upstream tested the Centauri Carbon 2 and Snapmaker U1 on Linux. First-generation Centauri Carbon support was tested only against a stand-in; Windows, macOS, and multicolor Centauri jobs are untested.
+  notes: Upstream tested the Centauri Carbon 2 and Snapmaker U1 on Linux. A user confirmed status, upload, and start on the first-generation Centauri Carbon. Windows, macOS, and multicolor Centauri jobs are untested.
 evidence:
   - label: README and installation
-    url: https://github.com/mlugo-apx/orca-farm-send/blob/04088af7cfcf1fef747b8ba6480ea207fab62b71/README.md
+    url: https://github.com/mlugo-apx/orca-farm-send/blob/04850d3da5c44fca154b08d17f5e942ee0f41838/README.md
   - label: Per-color routing and plate restore
     url: https://github.com/mlugo-apx/orca-farm-send/releases/tag/v0.6.2
   - label: Release with the plugin file
-    url: https://github.com/mlugo-apx/orca-farm-send/releases/tag/v0.6.3
-updated_at: "2026-12-08"
-reviewed_at: "2026-12-08"
+    url: https://github.com/mlugo-apx/orca-farm-send/releases/tag/v0.6.11
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

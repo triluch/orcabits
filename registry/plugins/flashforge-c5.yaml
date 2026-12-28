@@ -1,12 +1,13 @@
 name: FlashForge C5
-summary: Adds LAN printing and a printer-control tab for FlashForge Creator 5 and 5 Pro.
+summary: Adds LAN printing and a printer-control tab for supported FlashForge Creator and Adventurer printers.
 description: >-
   The plugin provides a printer agent for OrcaSlicer's Print and Send workflow
   and a separate tab for monitoring the Creator 5 and 5 Pro. The tab shows live
   status, temperatures, camera, printer files and previews, and print controls.
   It connects over the local network without a cloud login and supports multiple printers,
   with a printer picker, fleet view, and separate print history for each machine.
-  OrcaSlicer 2.5.0 or newer and a printer in LAN/offline mode are required.
+  The Adventurer 5M, 5M Pro, and AD5X can use the monitor, print controls, and printer agent without a camera feed.
+  Manual motion on Adventurer models is experimental and off by default.
 repository: https://github.com/ben0551/orca-flashforge-c5
 categories:
   - printer-connectivity
@@ -20,13 +21,15 @@ compatibility:
   orca_slicer: OrcaSlicer 2.5.0 or newer.
   platforms: []
   requires_custom_build: false
-  notes: Platform support is not specified.
+  notes: Requires LAN/offline mode. Upstream tested Adventurer features with simulators only. AD5X manual motion requires firmware 1.1.6 or later. Desktop platforms are not specified.
 evidence:
   - label: README
-    url: https://github.com/ben0551/orca-flashforge-c5/blob/3a22bb584e940b3d2f5f18e2f7b884628fd45287/README.md
+    url: https://github.com/ben0551/orca-flashforge-c5/blob/50107713d616d25c9768587c9e95a8cead5059a6/README.md
   - label: Plugin source
-    url: https://github.com/ben0551/orca-flashforge-c5/blob/v1.5.0/flashforge-c5_any.py
+    url: https://github.com/ben0551/orca-flashforge-c5/blob/50107713d616d25c9768587c9e95a8cead5059a6/flashforge-c5_any.py
   - label: Multi-printer and fleet-view release
     url: https://github.com/ben0551/orca-flashforge-c5/releases/tag/v1.5.0
-updated_at: "2026-11-25"
-reviewed_at: "2026-12-13"
+  - label: Adventurer printer support and test limits
+    url: https://github.com/ben0551/orca-flashforge-c5/releases/tag/v2.1.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

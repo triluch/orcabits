@@ -1,0 +1,34 @@
+name: VelvetOS Slicer Control
+summary: Connects an open OrcaSlicer project to the Slyto MCP service.
+description: >-
+  This optional Slyto plugin runs in a local OrcaSlicer session started by Slyto.
+  It lets an MCP client inspect the active project, request a copy of it, and change supported presets.
+  The plugin exchanges request and response files with the local Slyto service.
+  Preset edits stay unsaved in OrcaSlicer so you can review them before saving.
+repository: https://github.com/velvet-workspace/slyto
+categories:
+  - ai-and-automation
+  - workflow-and-integrations
+status: experimental
+status_note: The plugin ships in a Slyto alpha release. Upstream's transport tests use a simulated OrcaSlicer host.
+installation:
+  method: python
+  url: https://github.com/velvet-workspace/slyto/blob/9bd4e4ca66213b2ba3b103188e629ccbdd7da7d8/universal_slicer/plugins/velvetos_universal_control.py
+  notes: Install the matching Slyto release on Windows. In the OrcaSlicer instance started by Slyto, install, activate, and run velvetos_universal_control.py through Plugins.
+compatibility:
+  orca_slicer: The Slyto live connection requires stock OrcaSlicer 2.5.2.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The script must match the copy bundled with the Slyto release. This Windows requirement applies to the live OrcaSlicer connection.
+evidence:
+  - label: Slyto alpha release that bundles the script
+    url: https://github.com/velvet-workspace/slyto/releases/tag/v0.3.0-alpha.59
+  - label: Installable script and capabilities
+    url: https://github.com/velvet-workspace/slyto/blob/9bd4e4ca66213b2ba3b103188e629ccbdd7da7d8/universal_slicer/plugins/velvetos_universal_control.py
+  - label: Installation and host checks in the live connection
+    url: https://github.com/velvet-workspace/slyto/blob/9bd4e4ca66213b2ba3b103188e629ccbdd7da7d8/universal_slicer/live_bridge.py
+  - label: Transport test scope
+    url: https://github.com/velvet-workspace/slyto/blob/9bd4e4ca66213b2ba3b103188e629ccbdd7da7d8/universal_slicer/tests/test_live_bridge.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

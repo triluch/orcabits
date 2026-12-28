@@ -1,0 +1,30 @@
+name: SpoolEase Sync
+summary: Syncs spool weights from a SpoolEase console to a Bambu cloud filament library.
+description: >-
+  A tab shows the open spools on the console and the proposed library changes.
+  You can link a spool to an existing entry or add a new entry.
+  The plugin calculates remaining weight from the last weighing, the empty spool weight, and subsequent printing.
+  An optional check compares the sliced print with the filament loaded and warns if there is not enough.
+  The separate Bambu Filament Manager plugin displays the library in OrcaSlicer.
+repository: https://github.com/angst911/orca-spoolease-sync
+categories:
+  - filament-and-spool-management
+status: available
+status_note: Upstream provides a local Python file and documents the required companion plugins.
+installation:
+  method: python
+  url: https://github.com/angst911/orca-spoolease-sync#install
+  notes: Install spoolease_sync.py and configure a SpoolEase console HTTPS address and API token.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 with Python plugin support.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The author used OrcaSlicer 2.5.4 on Windows. The setup uses Open Bambu Networking with a signed-in Bambu account and Bambu Filament Manager 0.3.2 or later.
+evidence:
+  - label: Setup and spool matching
+    url: https://github.com/angst911/orca-spoolease-sync/blob/868509f93218034bba1d8ce042889fd4b686686c/README.md
+  - label: Plugin source
+    url: https://github.com/angst911/orca-spoolease-sync/blob/868509f93218034bba1d8ce042889fd4b686686c/spoolease_sync.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

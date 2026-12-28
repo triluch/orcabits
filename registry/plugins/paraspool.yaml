@@ -13,8 +13,8 @@ status: available
 status_note: The README documents the plugin, its build/package workflow, and physically tested adapter presets.
 installation:
   method: python
-  url: https://github.com/bmelton/paraspool#orca-slicer-plugin
-  notes: Install the built paraspool_v<version>_any.py file through Orca Cloud or the local plugin flow.
+  url: https://github.com/bmelton/paraspool/blob/main/README.md#orcaslicer-plugin
+  notes: Install through Orca Cloud, or build paraspool_v<version>_any.py from the main branch and install it locally.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 or later.
   platforms: []
@@ -22,6 +22,6 @@ compatibility:
   notes: OpenSCAD is not required by the bundled Python model generator.
 evidence:
   - label: README
-    url: https://github.com/bmelton/paraspool/blob/main/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+    url: https://github.com/bmelton/paraspool/blob/8e76d352166723ada1557f1006ae790c5cbefb19/README.md#orcaslicer-plugin
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

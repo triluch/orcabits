@@ -1,0 +1,34 @@
+name: Shadow Lamp
+summary: Designs printable LED lamps that project an image as a shadow on a wall.
+description: >-
+  Load a PNG, JPG, or SVG and position it in the simulated wall view.
+  The plugin turns the image into openings in folding panels or in four walls for a rectangular box.
+  Compare the projected shape with the source image to find lost details and inspect thin or disconnected parts.
+  Send the printable parts to the plate and use the assembly guide to fit the LED and panels.
+  A separate test lamp helps you see which details your setup can project.
+repository: https://github.com/barismert98/orcaslicer-shadow-lamp
+categories:
+  - modeling-and-textures
+status: experimental
+status_note: The author tested plate loading and slicing of the current release, but has not verified its projected shadows on a real wall.
+installation:
+  method: wheel
+  url: https://github.com/barismert98/orcaslicer-shadow-lamp/releases/latest
+  notes: Install the shadow_lamp wheel through Plugins or subscribe in Orca Cloud.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later with Python plugins.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: The author tested OrcaSlicer 2.5.3 on Windows. Direct plate loading is Windows-only; on other systems the plugin gives you a file to import.
+evidence:
+  - label: Lamp modes and component requirements
+    url: https://github.com/barismert98/orcaslicer-shadow-lamp/blob/57018988e85a844ff3becd9eebb75903aa1207d6/README.md
+  - label: Installation, platform limits, and tests
+    url: https://github.com/barismert98/orcaslicer-shadow-lamp/blob/57018988e85a844ff3becd9eebb75903aa1207d6/docs/PLUGIN.md
+  - label: OrcaSlicer wheel configuration
+    url: https://github.com/barismert98/orcaslicer-shadow-lamp/blob/57018988e85a844ff3becd9eebb75903aa1207d6/pyproject.toml
+  - label: Release wheel
+    url: https://github.com/barismert98/orcaslicer-shadow-lamp/releases/tag/v1.0.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

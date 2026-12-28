@@ -1,0 +1,31 @@
+name: 3DPreview
+summary: Renders the latest slice or a saved G-code file inside OrcaSlicer.
+description: >-
+  Open the 3DPreview tab after slicing a plate to inspect the print layer by layer.
+  The renderer uses the sliced toolpaths and their filament colors.
+  You can try different filament finishes and save an image of the result.
+  Preview settings change only the image and do not send commands to the printer.
+repository: https://github.com/e0en/3dpreview
+categories:
+  - analysis-and-costing
+status: available
+status_note: Upstream publishes platform-specific wheels and documents installation from Orca Cloud.
+installation:
+  method: wheel
+  url: https://github.com/e0en/3dpreview/releases/tag/orcaslicer-v0.9.5
+  notes: Choose the wheel for your platform, or subscribe in the Plugin Hub. OrcaSlicer can prompt for permission to run the bundled local renderer.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.4 or later.
+  platforms:
+    - linux
+    - windows
+    - macos
+  requires_custom_build: false
+  notes: Upstream tested OrcaSlicer on Linux x64 with Flatpak. It publishes Windows x64 and macOS 12 or later wheels for Intel and Apple Silicon. The macOS renderer requires Metal.
+evidence:
+  - label: Plugin guide and compatibility
+    url: https://github.com/e0en/3dpreview/blob/64b5413c43b884942f2bd8597f14b3368fb72dc2/plugins/orcaslicer/README.md
+  - label: OrcaSlicer event integration
+    url: https://github.com/e0en/3dpreview/blob/64b5413c43b884942f2bd8597f14b3368fb72dc2/plugins/orcaslicer/events.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

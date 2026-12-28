@@ -2,8 +2,8 @@ name: MakerWorld Tab
 summary: Browses MakerWorld models and downloads their print profiles from an OrcaSlicer tab.
 description: >-
   Browse home feeds, categories, collections, contests, or search results without leaving OrcaSlicer.
-  Model pages show the licence, designer, gallery, and available print profiles.
-  Sign in to see your saved collections, likes, and download history.
+  Model pages show the licence, designer, gallery, print profiles, reviews, and comments.
+  Sign in to save models to your collections and view your likes and download history.
   Linux Flatpak can open downloaded models directly in Prepare; other builds require opening the file manually.
 repository: https://github.com/Royrdan/orca-makerworld-tab
 categories:
@@ -25,8 +25,8 @@ compatibility:
   notes: Direct opening uses the Linux Flatpak launcher. The plugin relies on MakerWorld's undocumented web API.
 evidence:
   - label: README, installation, and platform limits
-    url: https://github.com/Royrdan/orca-makerworld-tab/blob/9c9bd92d63b1fc6585c323fc5ebb425da4710c60/README.md
+    url: https://github.com/Royrdan/orca-makerworld-tab/blob/5fb0a303aa81ec105d24446d5023e9cc5be56df8/README.md
   - label: Installable plugin file
-    url: https://github.com/Royrdan/orca-makerworld-tab/blob/9c9bd92d63b1fc6585c323fc5ebb425da4710c60/makerworld_tab.py
-updated_at: "2026-11-27"
-reviewed_at: "2026-11-27"
+    url: https://github.com/Royrdan/orca-makerworld-tab/blob/5fb0a303aa81ec105d24446d5023e9cc5be56df8/makerworld_tab.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

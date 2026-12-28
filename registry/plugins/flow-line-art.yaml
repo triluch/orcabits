@@ -1,9 +1,9 @@
 name: Flow Line Art
 summary: Converts an image into a continuous line-art path by varying extrusion flow.
 description: >-
-  Builds a printable disc whose image is represented by changes in line width
-  along a continuous path. The plugin offers spiral, zigzag, and Hilbert
-  layouts and replaces the designated upper layers of its generated base.
+  Builds a printable image using changes in line width along a continuous path.
+  It offers spiral, wave, and other layouts as well as three styles that use one line width.
+  The slicing step replaces designated upper layers of the generated base with the artwork.
   Physical prints are documented on a Bambu Lab X1 Carbon, while Klipper G-code
   has been sliced but not printed. Preview on non-Bambu printers shows the plain
   base, and automatic base insertion is documented as Windows-only.
@@ -23,8 +23,8 @@ compatibility:
   notes: Automatic insertion of the generated base is Windows-only; operating-system support for the plugin itself is not stated.
 evidence:
   - label: README
-    url: https://github.com/barismert98/orcaslicer-flow-line-art/blob/HEAD/README.md
+    url: https://github.com/barismert98/orcaslicer-flow-line-art/blob/5a3d62ad921a363fa498a26f4c8bd82c3575212f/README.md
   - label: Release with plugin wheel
-    url: https://github.com/barismert98/orcaslicer-flow-line-art/releases/tag/v1.4.6
-updated_at: "2026-11-27"
-reviewed_at: "2026-11-27"
+    url: https://github.com/barismert98/orcaslicer-flow-line-art/releases/tag/v2.0.1
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

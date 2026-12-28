@@ -3,9 +3,8 @@ summary: Adds AI chat, model analysis, defect-photo diagnosis, and preset-settin
 description: >-
   The plugin combines chat with current preset context, 3D geometry and
   overhang analysis, defect-photo diagnosis, G-code auditing, and sliced toolpath
-  and support previews. It supports
-  cloud providers and local model endpoints, with no fixed model vendor. Users
-  can selectively apply suggested settings to slicer presets. An optional
+  and support previews. It supports cloud providers and local model endpoints and can cache repeated prompt content for Anthropic models.
+  Users can apply selected settings to slicer presets, check proposed temperature changes, and restore settings with undo or snapshots. An optional
   local MCP server lets compatible clients inspect the slicer and, if
   permitted, change settings. The server is off by default and can be
   enabled in read-only mode. The interface can follow OrcaSlicer's language or use a manual override.
@@ -16,8 +15,8 @@ status: available
 status_note: The README documents Cloud and local installation and selective application of suggested settings.
 installation:
   method: python
-  url: https://github.com/Belik1982/orca-ai-assistant#-installation
-  notes: Install the repository's orca_ai_assistant_any.py file or subscribe through Orca Cloud.
+  url: https://github.com/Belik1982/orca-ai-assistant/releases/latest
+  notes: Install orca_ai_assistant_any.py from the release or subscribe through Orca Cloud.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 or newer.
   platforms: []
@@ -25,12 +24,10 @@ compatibility:
   notes: Tested platform coverage is not specified.
 evidence:
   - label: README
-    url: https://github.com/Belik1982/orca-ai-assistant/blob/6155db327c92c2a0397d527b9e98cdf73c85160d/README.md
+    url: https://github.com/Belik1982/orca-ai-assistant/blob/v3.3.3/README.md
   - label: Installable plugin file
-    url: https://github.com/Belik1982/orca-ai-assistant/blob/6155db327c92c2a0397d527b9e98cdf73c85160d/orca_ai_assistant_any.py
-  - label: Local MCP server release
-    url: https://github.com/Belik1982/orca-ai-assistant/releases/tag/v3.1.0
-  - label: Slicer language synchronization
-    url: https://github.com/Belik1982/orca-ai-assistant/releases/tag/v3.2.2
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+    url: https://github.com/Belik1982/orca-ai-assistant/blob/v3.3.3/orca_ai_assistant_any.py
+  - label: Release with preset, G-code, and provider fixes
+    url: https://github.com/Belik1982/orca-ai-assistant/releases/tag/v3.3.3
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

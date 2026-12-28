@@ -1,0 +1,33 @@
+name: Elegoo Centauri Carbon 2 with Canvas LAN
+summary: Adds a dedicated OrcaSlicer tab for a locally connected Elegoo Centauri Carbon 2 with Canvas.
+description: >-
+  The tab shows printer status, file history, and the camera, and sends light, motion, and temperature commands.
+  It can upload sliced files, map their tools to Canvas trays, and start a job after confirmation.
+  It can also match tray materials to existing filament presets and assign a match to a project slot.
+  The printer must be in LAN-only mode, with its local IP address and access code entered in the tab.
+  First activation needs the MQTT dependency, which OrcaSlicer can fetch from a package index.
+repository: https://github.com/MiguelCaldasMSOrg/CC2LANOrcaPlugin
+categories:
+  - printer-connectivity
+  - filament-and-spool-management
+status: experimental
+status_note: The author tested installation and basic monitoring and controls on a real printer, but tested uploads, printing, and Canvas operations only in simulation.
+installation:
+  method: source
+  url: https://github.com/MiguelCaldasMSOrg/CC2LANOrcaPlugin#install-in-orcaslicer
+  notes: Build the wheel with scripts/build_wheel.py using the documented Windows Python setup, then import it in Plugins.
+compatibility:
+  orca_slicer: Author-tested with OrcaSlicer 2.5.4.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: Tested on Windows with Centauri Carbon 2 firmware 02.02.00.03. Printer communication uses the local network only.
+evidence:
+  - label: Install, build, and physical verification notes
+    url: https://github.com/MiguelCaldasMSOrg/CC2LANOrcaPlugin/blob/2225517e0f80912f1fe3dd67b01371f877b76a2f/README.md
+  - label: Wheel build script
+    url: https://github.com/MiguelCaldasMSOrg/CC2LANOrcaPlugin/blob/2225517e0f80912f1fe3dd67b01371f877b76a2f/scripts/build_wheel.py
+  - label: Native page entry point
+    url: https://github.com/MiguelCaldasMSOrg/CC2LANOrcaPlugin/blob/2225517e0f80912f1fe3dd67b01371f877b76a2f/src/centauri_canvas/__init__.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

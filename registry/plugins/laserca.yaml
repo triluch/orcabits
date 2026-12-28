@@ -1,12 +1,11 @@
 name: Laserca
 summary: Adds a laser workspace for vector editing, G-code generation, preview, and job sending.
 description: >-
-  Laserca adds vector editing, DXF import, text outlines, cut and engrave
-  layers, and G-code generation with speed and power preview. Jobs can be sent
-  over serial or supported printer APIs. The project provides a platform-
-  independent wheel and documents installation on Windows, Linux, and macOS.
-  It requires compatible laser hardware and appropriate eye protection,
-  enclosure, and ventilation.
+  Laserca imports DXF, SVG, and Gerber drawings and provides vector and node editing.
+  It generates and previews G-code for cut and engrave layers, including grayscale or dithered image engraving.
+  Jobs can be sent over serial or supported printer APIs.
+  Experimental Ruida support adds USB and network connections and import and export of Ruida job files.
+  The plugin requires compatible laser hardware and appropriate eye protection, enclosure, and ventilation.
 repository: https://github.com/CICHR/Laserca-OrcaSlicer_Plugin
 categories:
   - workflow-and-integrations
@@ -14,8 +13,8 @@ status: available
 status_note: The README documents a versioned wheel and install procedure for Windows, Linux, and macOS.
 installation:
   method: wheel
-  url: https://github.com/CICHR/Laserca-OrcaSlicer_Plugin#installation
-  notes: Install the release wheel or build a platform-independent wheel with Python 3.12 or newer.
+  url: https://github.com/CICHR/Laserca-OrcaSlicer_Plugin/releases/latest
+  notes: Install the release wheel locally or subscribe through Orca Cloud. You can also build a platform-independent wheel with Python 3.12 or newer.
 compatibility:
   orca_slicer: Python plugin support is required; a minimum OrcaSlicer version is not stated.
   platforms:
@@ -23,11 +22,13 @@ compatibility:
     - linux
     - macos
   requires_custom_build: false
-  notes: The README documents installation for all three platforms.
+  notes: The README documents installation on all three platforms. The author tested Ruida jobs and jogging over USB on an RDLC320. Ruida network connections, saved job files, and other Ruida controllers are untested.
 evidence:
   - label: README
-    url: https://github.com/CICHR/Laserca-OrcaSlicer_Plugin/blob/main/README.md
-  - label: Build instructions
-    url: https://github.com/CICHR/Laserca-OrcaSlicer_Plugin/blob/main/docs/INSTALL.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+    url: https://github.com/CICHR/Laserca-OrcaSlicer_Plugin/blob/v1.2.1/README.md
+  - label: Installation and controller support
+    url: https://github.com/CICHR/Laserca-OrcaSlicer_Plugin/blob/v1.2.1/docs/INSTALL.md
+  - label: Release with installable wheel
+    url: https://github.com/CICHR/Laserca-OrcaSlicer_Plugin/releases/tag/v1.2.1
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

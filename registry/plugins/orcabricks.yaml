@@ -12,16 +12,16 @@ status: available
 status_note: Upstream provides a local plugin and documents Plugin Hub installation and slicing.
 installation:
   method: python
-  url: https://github.com/Xalies/OrcaBricks#install-manually
-  notes: Install OrcaBricks_any.py through Plugins or subscribe through Orca Cloud, then follow the slicing pipeline setup.
+  url: https://github.com/Xalies/OrcaBricks#install-in-orcaslicer
+  notes: Install OrcaBricks_any.py from the repository or subscribe through Orca Cloud, then follow the slicing pipeline setup. The release ZIP is for external post-processing.
 compatibility:
   orca_slicer: OrcaSlicer 2.5.2 with Python plugins, as used in the instructions.
   platforms: []
   requires_custom_build: false
 evidence:
   - label: README and printing workflow
-    url: https://github.com/Xalies/OrcaBricks/blob/de650a4de90ed996113a9c5c64d16463229dea85/README.md
+    url: https://github.com/Xalies/OrcaBricks/blob/38b2cbb80db6ba4c675e5f867bf98d3ce325fc11/README.md#install-in-orcaslicer
   - label: Installable plugin
-    url: https://github.com/Xalies/OrcaBricks/blob/de650a4de90ed996113a9c5c64d16463229dea85/OrcaBricks_any.py
-updated_at: "2026-12-01"
-reviewed_at: "2026-12-13"
+    url: https://github.com/Xalies/OrcaBricks/blob/38b2cbb80db6ba4c675e5f867bf98d3ce325fc11/OrcaBricks_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

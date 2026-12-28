@@ -1,11 +1,12 @@
 name: WarRig
-summary: Manages WarRig settings and prepares print-start G-code for a QIDI Q2 from OrcaSlicer.
+summary: Manages WarRig settings and prepares print-start G-code for QIDI Q2 and Q2C printers.
 description: >-
-  The WarRig tab reads and updates settings on a QIDI Q2 running WarRig firmware.
+  The WarRig tab reads and updates settings on a QIDI Q2 or Q2C running WarRig firmware.
   A setup action configures the printer and process presets for WarRig's print-start workflow.
   The system view shows the bed mesh, input-shaper results, and maintenance due; print history reports recent jobs and totals.
   The overview shows the external spool, object map, filament changes, and bed-cooling wait, with controls to skip objects and operate the spool.
-  New controls such as bed drying require the current WarRig firmware, and the plugin leaves G-code unchanged on printers without WarRig.
+  The plugin can apply separate Z offsets by plate and material at print start.
+  It hides chamber-heater controls on the Q2C and leaves G-code unchanged on printers without WarRig.
 repository: https://github.com/RuntimeRangerVS/WarRigOrcaslicerPlugin
 categories:
   - printer-connectivity
@@ -15,17 +16,19 @@ status_note: Upstream publishes an installable ZIP and documents the required pr
 installation:
   method: python
   url: https://github.com/RuntimeRangerVS/WarRigOrcaslicerPlugin/releases/latest
-  notes: Extract the WarRig folder into OrcaSlicer's plugin directory, then open the WarRig tab and run Set up.
+  notes: Install the release ZIP through Plugins or extract the WarRig folder into OrcaSlicer's plugin directory, then open the WarRig tab and run Set up.
 compatibility:
   orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
   platforms:
     - windows
   requires_custom_build: false
-  notes: Upstream documents Windows installation. The printer must be a QIDI Q2 running WarRig firmware.
+  notes: Upstream documents Windows installation and requires current WarRig firmware on the QIDI Q2 or Q2C. Per-material Z offsets require WarRig print macros 109.
 evidence:
   - label: README, installation, and setup
-    url: https://github.com/RuntimeRangerVS/WarRigOrcaslicerPlugin/blob/3e3332f68d08d3e0ae48d1bea570dcd87ac6f0dd/README.md
+    url: https://github.com/RuntimeRangerVS/WarRigOrcaslicerPlugin/blob/f587da02e5a5fda1af296b924c5edbfa8e227010/README.md
   - label: Release with plugin ZIP
-    url: https://github.com/RuntimeRangerVS/WarRigOrcaslicerPlugin/releases/tag/V1.7.1
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+    url: https://github.com/RuntimeRangerVS/WarRigOrcaslicerPlugin/releases/tag/V1.8.6
+  - label: Q2C support
+    url: https://github.com/RuntimeRangerVS/WarRigOrcaslicerPlugin/releases/tag/V1.8.5
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

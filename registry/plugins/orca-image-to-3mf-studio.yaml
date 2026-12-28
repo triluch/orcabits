@@ -4,6 +4,7 @@ description: >-
   Load a PNG, JPG, WebP, or SVG and reduce it to a printable palette that can match the loaded filaments.
   Choose a flush face-down inlay, raised relief, or stepped heights for single-nozzle color swaps.
   The editor can add a keychain loop and recesses for magnets or NFC tags.
+  The multicolor 3MF export preserves the active printer and process presets and maps colors to the active filament slots.
   Image processing runs locally using NumPy and manifold3d.
 repository: https://github.com/hdonin/orca-image-to-3mf-studio
 categories:
@@ -24,8 +25,10 @@ compatibility:
   notes: Upstream metadata lists all three platforms.
 evidence:
   - label: Installable script and feature documentation
-    url: https://github.com/hdonin/orca-image-to-3mf-studio/blob/38be96c1e56310a83597de5023c46282da1114e2/orca_image_to_3mf_studio_any.py
+    url: https://github.com/hdonin/orca-image-to-3mf-studio/blob/2f32b43ded3d39db398b11a457a9710a7677a711/orca_image_to_3mf_studio_any.py
   - label: Platform and version metadata
     url: https://github.com/hdonin/orca-image-to-3mf-studio/blob/38be96c1e56310a83597de5023c46282da1114e2/metadata.json
-updated_at: "2026-12-08"
-reviewed_at: "2026-12-13"
+  - label: Active presets and filament slots
+    url: https://github.com/hdonin/orca-image-to-3mf-studio/releases/tag/1.2.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

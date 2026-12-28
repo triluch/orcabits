@@ -1,0 +1,29 @@
+name: Bridge PA Pipeline Injector
+summary: Applies a series of Klipper pressure advance values to stepped bridge calibration prints.
+description: >-
+  The plugin adds pressure advance commands at the layer heights of a stepped bridge model.
+  Its included 3MF contains six bridge spans at successive heights, and a Fusion 360 source file lets you change the span geometry.
+  Set the starting pressure advance, increment, bridge count, and layer heights in the slicing pipeline configuration.
+  Reopen the exported G-code and select Pressure Advance in the preview to see the applied values.
+repository: https://github.com/BTAARMIX/OrcaSlicer-Bridge-PA-Calibration
+categories:
+  - profiles-and-calibration
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream supplies the native Python plugin, a matching calibration model, and a walkthrough.
+installation:
+  method: python
+  url: https://github.com/BTAARMIX/OrcaSlicer-Bridge-PA-Calibration/blob/2b9cdd125528592a0a35ea4c9f6334cd11011af5/README.md#step-1-install-the-orcaslicer-plugin
+  notes: Install bridge_pa_pipeline_plugin.py, then add Bridge PA Calibration (Klipper) to the process preset.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or later with Python slicing pipeline plugins.
+  platforms: []
+  requires_custom_build: false
+  notes: Klipper is required. The supplied model uses a first layer height and layer height of 0.20 mm.
+evidence:
+  - label: Installation and calibration walkthrough
+    url: https://github.com/BTAARMIX/OrcaSlicer-Bridge-PA-Calibration/blob/2b9cdd125528592a0a35ea4c9f6334cd11011af5/README.md
+  - label: Installable Python plugin
+    url: https://github.com/BTAARMIX/OrcaSlicer-Bridge-PA-Calibration/blob/2b9cdd125528592a0a35ea4c9f6334cd11011af5/bridge_pa_pipeline_plugin.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

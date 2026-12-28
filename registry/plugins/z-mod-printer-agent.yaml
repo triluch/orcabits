@@ -5,6 +5,7 @@ description: >-
   The native print dialog can map filaments and send either G-code or a sliced 3MF.
   The Device tab shows temperatures, print progress, and the camera and can pause, resume, or cancel a print.
   Supported multicolor printers can also report slots and load or unload filament.
+  On a Z-Mod printer with AFC and Spoolman, the plugin can match loaded spool IDs to user filament presets.
 repository: https://github.com/ghzserg/zmod_orca
 categories:
   - printer-connectivity
@@ -25,8 +26,10 @@ compatibility:
   notes: Upstream declares Windows, macOS, and Linux support with incomplete test coverage. Requires Z-Mod on Adventurer 5M or 5M Pro, AD5X, Creator 5, or Creator 5 Pro.
 evidence:
   - label: README, supported printers, and setup
-    url: https://github.com/ghzserg/zmod_orca/blob/edc5ae9a40e5b412eef068d9e4c6fc70755241fb/README.md
+    url: https://github.com/ghzserg/zmod_orca/blob/41f820965225c45c4b5a3c209278bc09eb85df9b/README.md
   - label: Installable Python release
-    url: https://github.com/ghzserg/zmod_orca/releases/tag/v0.1.9
-updated_at: "2026-12-13"
-reviewed_at: "2026-12-13"
+    url: https://github.com/ghzserg/zmod_orca/releases/tag/v0.1.16
+  - label: Spoolman preset matching and requirements
+    url: https://github.com/ghzserg/zmod_orca/blob/41f820965225c45c4b5a3c209278bc09eb85df9b/docs/spoolman.md
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

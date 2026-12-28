@@ -1,0 +1,29 @@
+name: Elegoo Neptune Thumbnail Overlay
+summary: Adds print statistics to the thumbnail on compatible Elegoo Neptune touchscreens.
+description: >-
+  The slicing pipeline plugin adds print time, model height, filament weight, and cost around the thumbnail.
+  It reads COLPIC thumbnails from the printer preset and lets you choose which fields appear.
+  Its default Cura compatibility mode adds the G-code comments that stock Elegoo firmware needs to recognize the thumbnail.
+  The plugin changes only comments, so motion commands and PNG previews are unaffected.
+  Enable it in each process preset where you want the overlay.
+repository: https://github.com/michaeladixon/elegoo-neptune-thumbnail-overlay-plugin
+categories:
+  - toolpaths-and-gcode
+status: available
+status_note: Upstream publishes the ready-to-install Python file and reports testing with an Elegoo Neptune 4 Plus.
+installation:
+  method: python
+  url: https://github.com/michaeladixon/elegoo-neptune-thumbnail-overlay-plugin#install
+  notes: Import elegoo_neptune_thumbnail_overlay_any.py or subscribe in Orca Cloud, then add Neptune Thumbnail Overlay under Slicing Pipeline Plugin.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.0 or newer.
+  platforms: []
+  requires_custom_build: false
+  notes: The printer preset needs COLPIC thumbnails. Upstream tested a Neptune 4 Plus and does not specify the desktop platform.
+evidence:
+  - label: Install, COLPIC setup, and tested printer
+    url: https://github.com/michaeladixon/elegoo-neptune-thumbnail-overlay-plugin/blob/5f47f6830fbbd817d9fd71aa804f7863708cd1d6834029d5bebd1dc7d83fc6ac/README.md
+  - label: Installable Python plugin
+    url: https://github.com/michaeladixon/elegoo-neptune-thumbnail-overlay-plugin/blob/5f47f6830fbbd817d9fd71aa804f7863708cd1d6834029d5bebd1dc7d83fc6ac/elegoo_neptune_thumbnail_overlay_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

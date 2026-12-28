@@ -1,0 +1,28 @@
+name: Orca Anamorphic Shadow Studio
+summary: Designs wall-mounted shadow frames and tabletop LED projectors from custom artwork.
+description: >-
+  Start with a built-in silhouette, upload an image, or enter custom text.
+  Choose a wall frame with ray-cast sides, or a tabletop box with a projection slide shaped to correct the image angle.
+  The frame can print as one piece or as a flat pack for assembly.
+  For a tabletop slide, choose a single-color stencil with automatically added bridges or a clear-and-black two-color print.
+  Inspect the result in a wall simulation and a 3D preview.
+repository: https://github.com/hdonin/orca-anamorphic-shadow-studio
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream provides a local Python install path, and the current script is in the repository.
+installation:
+  method: python
+  url: https://github.com/hdonin/orca-anamorphic-shadow-studio/blob/HEAD/orca_anamorphic_shadow_studio_any.py
+  notes: Download orca_anamorphic_shadow_studio_any.py and install it through Plugins, or install from Orca Cloud.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms: []
+  requires_custom_build: false
+evidence:
+  - label: Frame and projector modes and installation
+    url: https://github.com/hdonin/orca-anamorphic-shadow-studio/blob/7183c5790a1bc69ca8bf8a2bc9bcfc177c0c1224/README.md
+  - label: Installable Python file and capability registration
+    url: https://github.com/hdonin/orca-anamorphic-shadow-studio/blob/7183c5790a1bc69ca8bf8a2bc9bcfc177c0c1224/orca_anamorphic_shadow_studio_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

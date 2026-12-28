@@ -1,0 +1,30 @@
+name: Printer Power
+summary: Controls a Klipper printer's power through a Shelly smart plug from OrcaSlicer.
+description: >-
+  A panel under the 3D view shows plug power draw and whether the printer is booting, ready, or printing.
+  Turning the plug on starts the printer, and the panel shows its progress until Klipper responds.
+  With the printer kit installed, power-off cools the nozzle and shuts down Klipper's host before the plug cuts power.
+  You can also enable that sequence after a print, even if OrcaSlicer is closed.
+  The setup needs a Shelly Gen2 or newer plug and a reachable local Moonraker server for the Klipper functions.
+repository: https://github.com/vladimirgamalyan/orcaslicer-printer-power
+categories:
+  - printer-connectivity
+  - workflow-and-integrations
+status: available
+status_note: Upstream provides a Python file and Orca Cloud subscription and reports testing a Shelly Plug M Gen3 with a Neptune 4 Pro.
+installation:
+  method: python
+  url: https://github.com/vladimirgamalyan/orcaslicer-printer-power#printer-power
+  notes: Import plugin/printer_power_any.py or subscribe in Orca Cloud. Follow the printer kit instructions to enable the full shutdown sequence.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.3 or newer.
+  platforms: []
+  requires_custom_build: false
+  notes: Requires a Shelly plug with the RPC API. The author states that the plug and Moonraker must be reachable over the LAN without a password.
+evidence:
+  - label: Installation, printer kit, and test hardware
+    url: https://github.com/vladimirgamalyan/orcaslicer-printer-power/blob/bdc61221fcff9ded93e70c64a6c7d516b7da3d58/README.md
+  - label: Installable native panel
+    url: https://github.com/vladimirgamalyan/orcaslicer-printer-power/blob/bdc61221fcff9ded93e70c64a6c7d516b7da3d58/plugin/printer_power_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

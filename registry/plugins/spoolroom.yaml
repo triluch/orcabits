@@ -1,0 +1,28 @@
+name: Spoolroom for OrcaSlicer
+summary: Checks filament against your Spoolroom inventory and logs use when printing finishes.
+description: >-
+  The Spoolroom tab lists the spools in your account and lets you choose one for each filament in OrcaSlicer.
+  After slicing, it shows whether each chosen spool has enough filament left.
+  Spoolroom subtracts the used weight from the assigned spool when a print finishes.
+  A one-time connection code links OrcaSlicer to the account.
+repository: https://github.com/Ironstone-Foundry/spoolroom-orca-plugin
+categories:
+  - filament-and-spool-management
+status: available
+status_note: Upstream provides the Python file and documents setup, permissions, and upgrades.
+installation:
+  method: python
+  url: https://github.com/Ironstone-Foundry/spoolroom-orca-plugin/releases/tag/v0.23.2
+  notes: Keep the filename spoolroom_any.py. Install it locally and enter a connection code from your Spoolroom account.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later.
+  platforms: []
+  requires_custom_build: false
+  notes: A Spoolroom account is required.
+evidence:
+  - label: Setup and data flow
+    url: https://github.com/Ironstone-Foundry/spoolroom-orca-plugin/blob/f3f49e4e3da1f64a1963f0cf0b673ecf2a380dba/README.md
+  - label: Plugin source
+    url: https://github.com/Ironstone-Foundry/spoolroom-orca-plugin/blob/f3f49e4e3da1f64a1963f0cf0b673ecf2a380dba/spoolroom_any.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

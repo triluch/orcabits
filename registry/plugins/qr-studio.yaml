@@ -1,0 +1,34 @@
+name: QR Studio
+summary: Turns links, Wi-Fi details, and other text into printable QR codes.
+description: >-
+  Shape the code as a plate, keychain, or coaster and add an optional caption.
+  The plugin decodes the code from the generated geometry before it hands the part to OrcaSlicer.
+  Use two contrasting filaments for an inlay or raised code.
+  In single-filament mode the plugin gives you the layer at which to add a pause for a color change.
+  It requires a printer profile with a 0.4 mm nozzle.
+repository: https://github.com/barismert98/orcaslicer-qr-studio
+categories:
+  - modeling-and-textures
+status: available
+status_note: Upstream publishes a wheel and reports printing and scanning all supported code types on a Bambu Lab X1 Carbon.
+installation:
+  method: wheel
+  url: https://github.com/barismert98/orcaslicer-qr-studio/releases/latest
+  notes: Install qr_studio through Plugins. The plugin needs background thread permission and downloads dependencies on first use.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5 or later with Python plugins.
+  platforms:
+    - windows
+    - macos
+    - linux
+  requires_custom_build: false
+  notes: The author tested direct plate loading on Windows 10 with OrcaSlicer 2.5.1. The documented manual import route on macOS and Linux is untested.
+evidence:
+  - label: QR code formats, installation, and print tests
+    url: https://github.com/barismert98/orcaslicer-qr-studio/blob/a06ecf5e18b1854cd1ba720216a91c3526aea5e5/README.md
+  - label: OrcaSlicer wheel configuration
+    url: https://github.com/barismert98/orcaslicer-qr-studio/blob/a06ecf5e18b1854cd1ba720216a91c3526aea5e5/pyproject.toml
+  - label: Release wheel
+    url: https://github.com/barismert98/orcaslicer-qr-studio/releases/tag/v0.3.0
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

@@ -1,0 +1,32 @@
+name: Elegoo Cloud Bridge
+summary: Connects OrcaSlicer's built-in Elegoo Device page to a cloud-connected Centauri Carbon 2.
+description: >-
+  The bridge adapts the built-in Elegoo printer page so it can display live status, the camera, CANVAS slots, and files over Elegoo Cloud.
+  Running the plugin points your printer preset at its local bridge.
+  Upload sends the sliced file, and Upload and Print checks the printer and filament matches before starting it.
+  The plugin asks you to choose slots when a material and color match is unclear.
+  The printer must be linked to an Elegoo account with LAN-only mode off.
+repository: https://github.com/fcastel2002/elegoo-cloud-bridge
+categories:
+  - printer-connectivity
+status: experimental
+status_note: Upstream tested sign-in, status, camera, CANVAS, and upload on a real printer, but tested Upload and Print only in simulation.
+installation:
+  method: source
+  url: https://github.com/fcastel2002/elegoo-cloud-bridge#install
+  notes: Build the wheel with build.cmd using OrcaSlicer's bundled Python, then import the resulting wheel in Plugins.
+compatibility:
+  orca_slicer: OrcaSlicer 2.5.4 or newer.
+  platforms:
+    - windows
+  requires_custom_build: false
+  notes: Upstream tested a Centauri Carbon 2 with CANVAS on firmware 02.02.00.03.
+evidence:
+  - label: Installation, architecture, and physical test scope
+    url: https://github.com/fcastel2002/elegoo-cloud-bridge/blob/6b21564ac39c8274703e73a7fe08e0f2a24d6e02/README.md
+  - label: Windows build command
+    url: https://github.com/fcastel2002/elegoo-cloud-bridge/blob/6b21564ac39c8274703e73a7fe08e0f2a24d6e02/build.cmd
+  - label: Native bridge registration
+    url: https://github.com/fcastel2002/elegoo-cloud-bridge/blob/6b21564ac39c8274703e73a7fe08e0f2a24d6e02/src/elegoo_cloud_bridge/__init__.py
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"

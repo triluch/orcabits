@@ -14,8 +14,8 @@ status: available
 status_note: The README documents installable Python and wheel files and a working usage workflow.
 installation:
   method: wheel
-  url: https://github.com/joseto1298/orca-time-calculator/releases/latest
-  notes: Install calculadora_tiempo.py or the hora_de_finalizacion wheel from the releases page.
+  url: https://github.com/joseto1298/orca-time-calculator/blob/4f5b1b0eb34491823c0a8231eab5b0e7febe56ff/dist/hora_de_finalizacion-0.8.16-py3-none-any.whl
+  notes: Download the wheel from the repository's dist folder and install it through Plugins. The README also documents installing calculadora_tiempo.py.
 compatibility:
   orca_slicer: Nightly builds or releases after OrcaSlicer 2.4.2 with Python plugin support.
   platforms: []
@@ -23,6 +23,6 @@ compatibility:
   notes: Desktop platform support is not specified; OrcaSlicer manages the Python runtime.
 evidence:
   - label: README and installation
-    url: https://github.com/joseto1298/orca-time-calculator/blob/main/README.md
-updated_at: "2026-11-19"
-reviewed_at: "2026-11-19"
+    url: https://github.com/joseto1298/orca-time-calculator/blob/4f5b1b0eb34491823c0a8231eab5b0e7febe56ff/README.md
+updated_at: "2026-12-28"
+reviewed_at: "2026-12-28"
